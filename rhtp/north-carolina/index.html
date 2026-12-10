@@ -139,12 +139,26 @@ tr:last-child td{border-bottom:none}
 <section class="sec sec-alt">
   <div class="shell">
     <p class="sec-label">Zero-PII Public CMS Directory</p>
-    <h2>Independent rural hospitals in North Carolina</h2>
+    <h2 id="hosp-dir-north-carolina">Independent rural hospitals in North Carolina</h2>
     <p style="margin-top:8px;color:var(--muted)">Select any hospital below to view its public CMS financial, quality, and RHTP peer benchmark card in the Rural Health Desk Lookup tool.</p>
-    <div class="tbl-wrap">
+    <div tabindex="0" role="region" aria-labelledby="hosp-dir-north-carolina" class="tbl-wrap">
       <table>
-        <thead><tr><th>Hospital</th><th>City</th><th>Type</th><th>Beds</th><th>Primary EHR</th><th>RHTP Status</th></tr></thead>
+        <thead><tr><th scope="col">Hospital</th><th scope="col">City</th><th scope="col">Type</th><th scope="col">Beds</th><th scope="col">Primary EHR</th><th scope="col">RHTP Status</th></tr></thead>
         <tbody><tr><td><a href="/hospital/ashe-memorial-hospital-nc/">Ashe Memorial Hospital</a></td><td>Jefferson</td><td>Critical Access Hospital</td><td>25</td><td>-</td><td>Eligible</td></tr><tr><td><a href="/hospital/j-arthur-dosher-memorial-hospital-nc/">J Arthur Dosher Memorial Hospital</a></td><td>Southport</td><td>Critical Access Hospital</td><td>25</td><td>TruBridge</td><td>Eligible</td></tr><tr><td><a href="/hospital/cherokee-indian-hospital-authority-nc/">Cherokee Indian Hospital Authority</a></td><td>Cherokee</td><td>Rural Acute Hospital</td><td>34</td><td>Indian Health Service</td><td>Eligible</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="shell">
+    <p class="sec-label">Public IRS Form 990 Peer Cost Benchmarks</p>
+    <h2 id="irs990-north-carolina">Reported outside contractor spend across North Carolina rural hospitals</h2>
+    <p style="margin-top:8px;color:var(--muted)">Public IRS Form 990 Part VII Section B filings track $8.5M in large institutional outside contractor spend across North Carolina rural hospitals. Independent hospital CFOs use these public benchmarks to compare staffing, pharmacy, management, and IT contracts before renewing.</p>
+    <div tabindex="0" role="region" aria-labelledby="irs990-north-carolina" class="tbl-wrap">
+      <table>
+        <thead><tr><th scope="col">Rural Hospital</th><th scope="col">Outside Contractor (990)</th><th scope="col">Service Category</th><th scope="col">Tax Year</th><th scope="col">Reported Spend</th></tr></thead>
+        <tbody><tr><td>Chatham Hospital INC</td><td>360 Anesthesia Pllc</td><td>Anesthesia Services</td><td>2024</td><td>$1.86M</td></tr><tr><td>Ecu Health Roanoke Chowan Hospital</td><td>CA Lewis INC</td><td>Building General CR</td><td>2024</td><td>$1.49M</td></tr><tr><td>Ashe Memorial Hospital</td><td>Jefferson Emergency Services</td><td>ED Providers</td><td>2024</td><td>$1.22M</td></tr><tr><td>Ashe Memorial Hospital</td><td>Medstream Anesthesia Pllc</td><td>Anesthesia</td><td>2024</td><td>$787,881</td></tr><tr><td>Chatham Hospital INC</td><td>Sightpath Medical LLC</td><td>Ophthalmic Services</td><td>2024</td><td>$768,488</td></tr><tr><td>Ecu Health Roanoke Chowan Hospital</td><td>Ochin INC</td><td>Electronic Health</td><td>2024</td><td>$593,889</td></tr><tr><td>Chatham Hospital INC</td><td>Sodexo Management INC</td><td>Food &amp; Fac Mgmt Svcs</td><td>2024</td><td>$469,140</td></tr><tr><td>Ecu Health Roanoke Chowan Hospital</td><td>Harrelle&#x27;s Property Care INC</td><td>Janitorial Lawn Care</td><td>2024</td><td>$396,264</td></tr></tbody>
       </table>
     </div>
   </div>

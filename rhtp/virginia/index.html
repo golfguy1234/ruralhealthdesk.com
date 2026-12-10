@@ -139,12 +139,26 @@ tr:last-child td{border-bottom:none}
 <section class="sec sec-alt">
   <div class="shell">
     <p class="sec-label">Zero-PII Public CMS Directory</p>
-    <h2>Independent rural hospitals in Virginia</h2>
+    <h2 id="hosp-dir-virginia">Independent rural hospitals in Virginia</h2>
     <p style="margin-top:8px;color:var(--muted)">Select any hospital below to view its public CMS financial, quality, and RHTP peer benchmark card in the Rural Health Desk Lookup tool.</p>
-    <div class="tbl-wrap">
+    <div tabindex="0" role="region" aria-labelledby="hosp-dir-virginia" class="tbl-wrap">
       <table>
-        <thead><tr><th>Hospital</th><th>City</th><th>Type</th><th>Beds</th><th>Primary EHR</th><th>RHTP Status</th></tr></thead>
+        <thead><tr><th scope="col">Hospital</th><th scope="col">City</th><th scope="col">Type</th><th scope="col">Beds</th><th scope="col">Primary EHR</th><th scope="col">RHTP Status</th></tr></thead>
         <tbody><tr><td><a href="/hospital/bath-community-hospital-va/">Bath Community Hospital</a></td><td>Hot Springs</td><td>Critical Access Hospital</td><td>14</td><td>-</td><td>Eligible</td></tr><tr><td><a href="/hospital/shenandoah-memorial-hospital-va/">Shenandoah Memorial Hospital</a></td><td>Woodstock</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>Eligible</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="shell">
+    <p class="sec-label">Public IRS Form 990 Peer Cost Benchmarks</p>
+    <h2 id="irs990-virginia">Reported outside contractor spend across Virginia rural hospitals</h2>
+    <p style="margin-top:8px;color:var(--muted)">Public IRS Form 990 Part VII Section B filings track $1.6M in large institutional outside contractor spend across Virginia rural hospitals. Independent hospital CFOs use these public benchmarks to compare staffing, pharmacy, management, and IT contracts before renewing.</p>
+    <div tabindex="0" role="region" aria-labelledby="irs990-virginia" class="tbl-wrap">
+      <table>
+        <thead><tr><th scope="col">Rural Hospital</th><th scope="col">Outside Contractor (990)</th><th scope="col">Service Category</th><th scope="col">Tax Year</th><th scope="col">Reported Spend</th></tr></thead>
+        <tbody><tr><td>Carilion Tazewell Community Hospital</td><td>Direct Radiology Pllc</td><td>Physician Services</td><td>2024</td><td>$303,806</td></tr><tr><td>Carilion Tazewell Community Hospital</td><td>MR Ramakrishnan MD PC</td><td>Physician Services</td><td>2024</td><td>$275,000</td></tr><tr><td>Carilion Tazewell Community Hospital</td><td>Varney INC</td><td>Construction Services</td><td>2024</td><td>$206,666</td></tr><tr><td>Carilion Giles Community Hospital</td><td>Direct Radiology Pllc</td><td>Physician Services</td><td>2024</td><td>$203,787</td></tr><tr><td>Carilion Giles Community Hospital</td><td>Qualivis LLC</td><td>Temporary Staffing</td><td>2024</td><td>$175,442</td></tr><tr><td>Carilion Giles Community Hospital</td><td>Handcraft Linen Services</td><td>Laundry Services</td><td>2024</td><td>$154,447</td></tr><tr><td>Carilion Tazewell Community Hospital</td><td>F &amp; S Building Innovations INC</td><td>Construction Services</td><td>2024</td><td>$144,312</td></tr><tr><td>Carilion Giles Community Hospital</td><td>Odyssey Imaging LLC</td><td>Diagnostic Services</td><td>2024</td><td>$134,750</td></tr></tbody>
       </table>
     </div>
   </div>

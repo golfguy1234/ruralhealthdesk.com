@@ -139,12 +139,26 @@ tr:last-child td{border-bottom:none}
 <section class="sec sec-alt">
   <div class="shell">
     <p class="sec-label">Zero-PII Public CMS Directory</p>
-    <h2>Independent rural hospitals in Nevada</h2>
+    <h2 id="hosp-dir-nevada">Independent rural hospitals in Nevada</h2>
     <p style="margin-top:8px;color:var(--muted)">Select any hospital below to view its public CMS financial, quality, and RHTP peer benchmark card in the Rural Health Desk Lookup tool.</p>
-    <div class="tbl-wrap">
+    <div tabindex="0" role="region" aria-labelledby="hosp-dir-nevada" class="tbl-wrap">
       <table>
-        <thead><tr><th>Hospital</th><th>City</th><th>Type</th><th>Beds</th><th>Primary EHR</th><th>RHTP Status</th></tr></thead>
+        <thead><tr><th scope="col">Hospital</th><th scope="col">City</th><th scope="col">Type</th><th scope="col">Beds</th><th scope="col">Primary EHR</th><th scope="col">RHTP Status</th></tr></thead>
         <tbody><tr><td><a href="/hospital/humboldt-general-hospital-nv/">Humboldt General Hospital</a></td><td>Winnemucca</td><td>Critical Access Hospital</td><td>25</td><td>Oracle Health</td><td>$4.83M</td></tr><tr><td><a href="/hospital/pershing-general-hospital-nv/">Pershing General Hospital</a></td><td>Lovelock</td><td>Critical Access Hospital</td><td>13</td><td>-</td><td>$3.82M</td></tr><tr><td><a href="/hospital/boulder-city-hospital-nv/">Boulder City Hospital</a></td><td>Boulder City</td><td>Critical Access Hospital</td><td>25</td><td>Oracle Health</td><td>$2.65M</td></tr><tr><td><a href="/hospital/grover-c-dils-medical-center-nv/">Grover C Dils Medical Center</a></td><td>Caliente</td><td>Critical Access Hospital</td><td>4</td><td>-</td><td>Eligible</td></tr><tr><td><a href="/hospital/battle-mountain-general-hospital-nv/">Battle Mountain General Hospital</a></td><td>Batte Mtn</td><td>Critical Access Hospital</td><td>5</td><td>-</td><td>Eligible</td></tr><tr><td><a href="/hospital/mount-grant-general-hospital-nv/">Mount Grant General Hospital</a></td><td>Hawthorne</td><td>Critical Access Hospital</td><td>11</td><td>athenahealth</td><td>Eligible</td></tr><tr><td><a href="/hospital/south-lyon-medical-center-nv/">South Lyon Medical Center</a></td><td>Yerington</td><td>Critical Access Hospital</td><td>14</td><td>-</td><td>Eligible</td></tr><tr><td><a href="/hospital/william-bee-ririe-hospital-nv/">William Bee Ririe Hospital</a></td><td>Ely</td><td>Critical Access Hospital</td><td>25</td><td>MEDITECH</td><td>Eligible</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="shell">
+    <p class="sec-label">Public IRS Form 990 Peer Cost Benchmarks</p>
+    <h2 id="irs990-nevada">Reported outside contractor spend across Nevada rural hospitals</h2>
+    <p style="margin-top:8px;color:var(--muted)">Public IRS Form 990 Part VII Section B filings track $5.5M in large institutional outside contractor spend across Nevada rural hospitals. Independent hospital CFOs use these public benchmarks to compare staffing, pharmacy, management, and IT contracts before renewing.</p>
+    <div tabindex="0" role="region" aria-labelledby="irs990-nevada" class="tbl-wrap">
+      <table>
+        <thead><tr><th scope="col">Rural Hospital</th><th scope="col">Outside Contractor (990)</th><th scope="col">Service Category</th><th scope="col">Tax Year</th><th scope="col">Reported Spend</th></tr></thead>
+        <tbody><tr><td>South Lyon Medical Center</td><td>Medical Solutions</td><td>Nursing Locums Services</td><td>2024</td><td>$2.21M</td></tr><tr><td>South Lyon Medical Center</td><td>Western Healthcare LLC</td><td>Emergency Room Locums Services</td><td>2024</td><td>$1.57M</td></tr><tr><td>Boulder City Hospital</td><td>Horizon Health</td><td>Physic Department Managing Partner</td><td>2024</td><td>$1.35M</td></tr><tr><td>South Lyon Medical Center</td><td>Bluepeak Technology Solutions</td><td>IT Support</td><td>2024</td><td>$148,400</td></tr><tr><td>South Lyon Medical Center</td><td>NV Rural Hosp Partners</td><td>Mri and Consortium Services</td><td>2024</td><td>$142,808</td></tr><tr><td>South Lyon Medical Center</td><td>Stability Healthcare INC</td><td>Nursing Locums Services</td><td>2024</td><td>$130,320</td></tr></tbody>
       </table>
     </div>
   </div>

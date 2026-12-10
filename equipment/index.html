@@ -62,8 +62,18 @@ a:focus-visible{outline:3px solid #946A14;outline-offset:4px}
 .plain-list{list-style:none;padding:0;margin:14px 0 0;border-top:1px solid var(--line)}
 .plain-list li{padding:10px 0;border-bottom:1px solid var(--line);font-size:.93rem;line-height:1.55;color:#34483A}
 .plain-list strong{color:var(--ink)}
-.card-foot{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;background:var(--pale);border-top:1px solid var(--line);font-size:.86rem;font-weight:600;text-decoration:none}
-.card-foot:hover{background:#E2E8DC}
+.card-foot{display:flex;align-items:center;justify-content:center;padding:13px 20px;background:var(--wheat);color:var(--deep);border-top:1px solid var(--line);font-size:.9rem;font-weight:700;text-decoration:none;min-height:48px}
+.card-foot:hover{background:#F0D683}
+.calc-form{display:grid;gap:12px;margin-top:12px}
+.calc-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.calc-field{display:flex;flex-direction:column;gap:4px}
+.calc-field label{font-size:.76rem;font-weight:650;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.calc-field select,.calc-field input{font:inherit;font-size:max(1rem,1em);min-height:46px;padding:8px 10px;border:1px solid #9BA99C;border-radius:2px;background:var(--white);color:var(--ink);width:100%}
+.calc-field select:focus-visible,.calc-field input:focus-visible{outline:3px solid #946A14;outline-offset:2px}
+.calc-result{background:var(--pale);border:1px solid var(--line);border-left:3px solid var(--field);padding:12px 14px;border-radius:2px}
+.calc-result-label{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:650}
+.calc-result output{display:block;font-size:1.45rem;font-weight:700;color:var(--field);letter-spacing:-.02em;margin-top:2px}
+.calc-result-note{font-size:.82rem;color:var(--muted);margin-top:4px;line-height:1.45}
 .hero-baseline{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:18px 0;border-top:1px solid #3B5A4D;margin-top:46px;font-size:.84rem;color:#CFDBCF}
 .steps-section{padding-block:clamp(54px,6vw,88px);background:var(--white);border-bottom:1px solid var(--line)}
 .two-col{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);column-gap:clamp(40px,7vw,96px);row-gap:28px;align-items:start}
@@ -141,18 +151,52 @@ a:focus-visible{outline:3px solid #946A14;outline-offset:4px}
             <a class="button button-ghost" href="#how-it-works">See the 3 steps</a>
           </div>
         </div>
-        <aside class="intake-card" aria-labelledby="card-title">
-          <div class="card-top"><p>What vetted buyers purchase</p><span>Competing wholesale bids</span></div>
+        <aside class="intake-card" aria-labelledby="calc-title">
+          <div class="card-top"><p>Instant Wholesale Estimator</p><span>Zero hospital fee</span></div>
           <div class="card-body">
-            <h2 id="card-title">Common retiring hospital assets</h2>
-            <ul class="plain-list">
-              <li><strong>Imaging:</strong> C-arms, portable X-ray, ultrasound, CT, and mammography units.</li>
-              <li><strong>Clinical and OR:</strong> Patient monitors, anesthesia systems, surgical lights, and ICU beds.</li>
-              <li><strong>Lab and Dental:</strong> Clinical chemistry analyzers, autoclaves, centrifuges, and CBCT systems.</li>
-              <li><strong>Facility:</strong> Hospital standby generators, chillers, and patient room furniture.</li>
-            </ul>
+            <h2 id="calc-title">Estimate retiring equipment value</h2>
+            <form class="calc-form" id="rhd-calc-form" aria-labelledby="calc-title">
+              <div class="calc-field">
+                <label for="rhd-asset">Equipment Type</label>
+                <select id="rhd-asset" name="asset">
+                  <option value="carm">Surgical C-Arm (GE OEC 9900 / 9800 / Ziehm)</option>
+                  <option value="ct">CT Scanner (16 to 128-Slice GE / Siemens / Philips)</option>
+                  <option value="mri">MRI System (1.5T or 3.0T Magnet)</option>
+                  <option value="ultrasound">Ultrasound Cart &amp; Probes (GE LOGIQ / Philips EPIQ)</option>
+                  <option value="xray">Portable Digital X-Ray (Carestream / GE / Fujifilm)</option>
+                  <option value="anesthesia">Anesthesia Workstation (GE Aisys / Drager)</option>
+                  <option value="monitors">Patient Monitors (Philips IntelliVue / GE CARESCAPE)</option>
+                  <option value="beds">ICU / Med-Surg Beds (Stryker / Hillrom)</option>
+                  <option value="mammo">3D Mammography (Hologic Selenia / GE Pristina)</option>
+                  <option value="lab">Clinical Chemistry Analyzer (Beckman / Roche / Abbott)</option>
+                </select>
+              </div>
+              <div class="calc-row">
+                <div class="calc-field">
+                  <label for="rhd-age">Age (Years)</label>
+                  <input id="rhd-age" name="age" type="text" inputmode="numeric" pattern="[0-9]*" value="7" maxlength="2">
+                </div>
+                <div class="calc-field">
+                  <label for="rhd-qty">Units</label>
+                  <input id="rhd-qty" name="qty" type="text" inputmode="numeric" pattern="[0-9]*" value="1" maxlength="3">
+                </div>
+              </div>
+              <div class="calc-field">
+                <label for="rhd-cond">Current Status</label>
+                <select id="rhd-cond" name="cond">
+                  <option value="1.0">In clinical use / powers on cleanly</option>
+                  <option value="0.72">De-installed recently / complete</option>
+                  <option value="0.45">Needs tube, probe, or service work</option>
+                </select>
+              </div>
+              <div class="calc-result">
+                <div class="calc-result-label">Indicative Wholesale Range</div>
+                <output id="rhd-est-out" for="rhd-asset rhd-age rhd-qty rhd-cond" aria-live="polite">$18,000 to $42,000</output>
+                <p class="calc-result-note" id="rhd-est-note">Confirmed through competing bids from vetted national medical buyers. HIPAA wiping and rigging handled directly by the buyer.</p>
+              </div>
+            </form>
           </div>
-          <a class="card-foot" href="mailto:justin@ruralhealthdesk.com?subject=Retiring%20Hospital%20Equipment%20Valuation">Email your list to Justin &rarr;</a>
+          <a class="card-foot" id="rhd-calc-cta" href="mailto:justin@ruralhealthdesk.com?subject=Retiring%20Hospital%20Equipment%20Valuation">Email These Specs for Competing Bids &rarr;</a>
         </aside>
       </div>
       <div class="hero-baseline">
@@ -248,5 +292,46 @@ a:focus-visible{outline:3px solid #946A14;outline-offset:4px}
     <p class="copyright">&copy; 2026 Justin Brilliant. Informational planning resources only; not legal or audit advice.</p>
   </div>
 </footer>
+<script>
+(function(){
+  var BOOK={
+    carm:{lo:16000,hi:44000,label:"Surgical C-Arm"},
+    ct:{lo:28000,hi:135000,label:"Hospital CT Scanner"},
+    mri:{lo:38000,hi:195000,label:"Hospital MRI System"},
+    ultrasound:{lo:6500,hi:28000,label:"Ultrasound Cart & Probes"},
+    xray:{lo:14000,hi:38000,label:"Portable Digital X-Ray"},
+    anesthesia:{lo:7500,hi:22000,label:"Anesthesia Workstation"},
+    monitors:{lo:1400,hi:4200,label:"Patient Monitor"},
+    beds:{lo:1500,hi:4800,label:"ICU / Hospital Bed"},
+    mammo:{lo:24000,hi:78000,label:"3D Mammography System"},
+    lab:{lo:9000,hi:34000,label:"Clinical Chemistry Analyzer"}
+  };
+  var aEl=document.getElementById("rhd-asset");
+  var ageEl=document.getElementById("rhd-age");
+  var qtyEl=document.getElementById("rhd-qty");
+  var cEl=document.getElementById("rhd-cond");
+  var outEl=document.getElementById("rhd-est-out");
+  var ctaEl=document.getElementById("rhd-calc-cta");
+  if(!aEl||!outEl||!ctaEl)return;
+  function fmtUsd(n){var r=n>=10000?Math.round(n/500)*500:Math.round(n/100)*100;return "$"+Math.max(500,r).toLocaleString("en-US");}
+  function recalc(){
+    var item=BOOK[aEl.value]||BOOK.carm;
+    var age=Math.max(1,Math.min(25,parseInt(String(ageEl.value||"7").replace(/[^0-9]/g,""),10)||7));
+    var qty=Math.max(1,Math.min(200,parseInt(String(qtyEl.value||"1").replace(/[^0-9]/g,""),10)||1));
+    var cond=parseFloat(cEl.value||"1.0")||1.0;
+    var ageMult=Math.max(0.28,1.18-(age*0.048));
+    var lo=item.lo*ageMult*cond*qty;
+    var hi=item.hi*ageMult*cond*qty;
+    var rng=fmtUsd(lo)+" to "+fmtUsd(hi);
+    outEl.textContent=rng;
+    var subj="Retiring Equipment Quote: "+qty+"x "+item.label;
+    var body="Hi Justin,%0D%0A%0D%0AEquipment: "+qty+"x "+item.label+" (approx. "+age+" years old)%0D%0AEstimator Range Shown: "+rng+"%0D%0AHospital / Facility Name: %0D%0AModel / Serial Details: %0D%0A%0D%0APlease gather competing wholesale bids.";
+    ctaEl.href="mailto:justin@ruralhealthdesk.com?subject="+encodeURIComponent(subj)+"&body="+body;
+  }
+  [aEl,ageEl,qtyEl,cEl].forEach(function(el){el.addEventListener("input",recalc);el.addEventListener("change",recalc);});
+  ctaEl.addEventListener("click",function(){if(typeof gtag==="function"){gtag("event","quote_cta_click",{event_category:"calculator",page_path:location.pathname,link_label:aEl.value});}});
+  recalc();
+})();
+</script>
 </body>
 </html>

@@ -139,12 +139,26 @@ tr:last-child td{border-bottom:none}
 <section class="sec sec-alt">
   <div class="shell">
     <p class="sec-label">Zero-PII Public CMS Directory</p>
-    <h2>Independent rural hospitals in Connecticut</h2>
+    <h2 id="hosp-dir-connecticut">Independent rural hospitals in Connecticut</h2>
     <p style="margin-top:8px;color:var(--muted)">Select any hospital below to view its public CMS financial, quality, and RHTP peer benchmark card in the Rural Health Desk Lookup tool.</p>
-    <div class="tbl-wrap">
+    <div tabindex="0" role="region" aria-labelledby="hosp-dir-connecticut" class="tbl-wrap">
       <table>
-        <thead><tr><th>Hospital</th><th>City</th><th>Type</th><th>Beds</th><th>Primary EHR</th><th>RHTP Status</th></tr></thead>
+        <thead><tr><th scope="col">Hospital</th><th scope="col">City</th><th scope="col">Type</th><th scope="col">Beds</th><th scope="col">Primary EHR</th><th scope="col">RHTP Status</th></tr></thead>
         <tbody><tr><td><a href="/lookup/?ccn=070004">Sharon Hospital</a></td><td>Sharon</td><td>Rural Acute Hospital</td><td>36</td><td>Oracle Health</td><td>$13.12M</td></tr><tr><td><a href="/lookup/?ccn=070021">Windham Community Memorial Hospital</a></td><td>Willimantic</td><td>Rural Acute Hospital</td><td>46</td><td>Epic</td><td>Eligible</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="shell">
+    <p class="sec-label">Public IRS Form 990 Peer Cost Benchmarks</p>
+    <h2 id="irs990-connecticut">Reported outside contractor spend across Connecticut rural hospitals</h2>
+    <p style="margin-top:8px;color:var(--muted)">Public IRS Form 990 Part VII Section B filings track $6.5M in large institutional outside contractor spend across Connecticut rural hospitals. Independent hospital CFOs use these public benchmarks to compare staffing, pharmacy, management, and IT contracts before renewing.</p>
+    <div tabindex="0" role="region" aria-labelledby="irs990-connecticut" class="tbl-wrap">
+      <table>
+        <thead><tr><th scope="col">Rural Hospital</th><th scope="col">Outside Contractor (990)</th><th scope="col">Service Category</th><th scope="col">Tax Year</th><th scope="col">Reported Spend</th></tr></thead>
+        <tbody><tr><td>Windham Community Memorial Hospital</td><td>Shiftwise Inc</td><td>Staffing Service</td><td>2024</td><td>$2.41M</td></tr><tr><td>Windham Community Memorial Hospital</td><td>Anesthesia Associates of Willimantic PC</td><td>Medical Service</td><td>2024</td><td>$1.82M</td></tr><tr><td>Windham Community Memorial Hospital</td><td>Morrison Management SP Inc Acute Care</td><td>Food Service</td><td>2024</td><td>$986,137</td></tr><tr><td>Windham Community Memorial Hospital</td><td>Norwich Orthopedic Group PC</td><td>Medical Service</td><td>2024</td><td>$743,112</td></tr><tr><td>Windham Community Memorial Hospital</td><td>Alliance HealthCare Services Inc</td><td>Medical Service</td><td>2024</td><td>$570,904</td></tr></tbody>
       </table>
     </div>
   </div>

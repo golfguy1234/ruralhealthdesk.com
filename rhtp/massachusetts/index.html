@@ -139,12 +139,26 @@ tr:last-child td{border-bottom:none}
 <section class="sec sec-alt">
   <div class="shell">
     <p class="sec-label">Zero-PII Public CMS Directory</p>
-    <h2>Independent rural hospitals in Massachusetts</h2>
+    <h2 id="hosp-dir-massachusetts">Independent rural hospitals in Massachusetts</h2>
     <p style="margin-top:8px;color:var(--muted)">Select any hospital below to view its public CMS financial, quality, and RHTP peer benchmark card in the Rural Health Desk Lookup tool.</p>
-    <div class="tbl-wrap">
+    <div tabindex="0" role="region" aria-labelledby="hosp-dir-massachusetts" class="tbl-wrap">
       <table>
-        <thead><tr><th>Hospital</th><th>City</th><th>Type</th><th>Beds</th><th>Primary EHR</th><th>RHTP Status</th></tr></thead>
+        <thead><tr><th scope="col">Hospital</th><th scope="col">City</th><th scope="col">Type</th><th scope="col">Beds</th><th scope="col">Primary EHR</th><th scope="col">RHTP Status</th></tr></thead>
         <tbody><tr><td><a href="/lookup/?ccn=220177">Nantucket Cottage Hospital</a></td><td>Nantucket</td><td>Rural Acute Hospital</td><td>14</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=221304">North Adams Regional Hospital Corporation</a></td><td>North Adams</td><td>Critical Access Hospital</td><td>18</td><td>-</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=221303">Athol Memorial Hospital</a></td><td>Athol</td><td>Critical Access Hospital</td><td>21</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=221302">Fairview Hospital</a></td><td>Great Barrington</td><td>Critical Access Hospital</td><td>24</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=221300">Martha&#x27;s Vineyard Hospital INC</a></td><td>Oak Bluffs</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>Eligible</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="shell">
+    <p class="sec-label">Public IRS Form 990 Peer Cost Benchmarks</p>
+    <h2 id="irs990-massachusetts">Reported outside contractor spend across Massachusetts rural hospitals</h2>
+    <p style="margin-top:8px;color:var(--muted)">Public IRS Form 990 Part VII Section B filings track $5.2M in large institutional outside contractor spend across Massachusetts rural hospitals. Independent hospital CFOs use these public benchmarks to compare staffing, pharmacy, management, and IT contracts before renewing.</p>
+    <div tabindex="0" role="region" aria-labelledby="irs990-massachusetts" class="tbl-wrap">
+      <table>
+        <thead><tr><th scope="col">Rural Hospital</th><th scope="col">Outside Contractor (990)</th><th scope="col">Service Category</th><th scope="col">Tax Year</th><th scope="col">Reported Spend</th></tr></thead>
+        <tbody><tr><td>Athol Memorial Hospital</td><td>HMS Hospital Medical Solutions</td><td>Med Services</td><td>2024</td><td>$1.35M</td></tr><tr><td>Fairview Hospital</td><td>Community Health Program</td><td>Healthcare Svcs</td><td>2024</td><td>$687,763</td></tr><tr><td>Athol Memorial Hospital</td><td>Medefis Inc</td><td>Med Services</td><td>2024</td><td>$565,185</td></tr><tr><td>Athol Memorial Hospital</td><td>Clinical &amp; Support Options Inc</td><td>Med Services</td><td>2024</td><td>$352,830</td></tr><tr><td>Fairview Hospital</td><td>Medtigo Staffing</td><td>Healthcare Svcs</td><td>2024</td><td>$325,500</td></tr><tr><td>Fairview Hospital</td><td>Renau Construction CO INC</td><td>Construction Svcs</td><td>2024</td><td>$322,146</td></tr><tr><td>North Adams Regional Hospital Corporation</td><td>Comalli Group INC</td><td>Construction Services</td><td>2024</td><td>$251,467</td></tr><tr><td>North Adams Regional Hospital Corporation</td><td>Moresi &amp; Associates Development</td><td>Construction Services</td><td>2024</td><td>$243,784</td></tr></tbody>
       </table>
     </div>
   </div>
