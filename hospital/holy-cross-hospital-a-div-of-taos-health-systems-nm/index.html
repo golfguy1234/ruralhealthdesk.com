@@ -78,8 +78,32 @@ tr:last-child td{border-bottom:none}
 .footer-inner a{color:var(--hero-muted);text-decoration:none}
 .footer-inner a:hover{color:var(--wheat)}
 .copy{margin-left:auto}
-@media(max-width:860px){.kpi-strip,.grid-3{grid-template-columns:1fr 1fr}.copy{margin-left:0}}
-@media(max-width:560px){.kpi-strip,.grid-3{grid-template-columns:1fr}}
+.search-bar{margin-top:18px;background:var(--white);border:1px solid var(--line);padding:14px 16px;border-radius:2px}
+.search-bar label{display:block;font-size:.82rem;font-weight:650;color:var(--ink);margin-bottom:6px}
+.search-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.search-row input[type=search]{flex:1 1 280px;font:inherit;font-size:max(1rem,1em);min-height:48px;padding:10px 12px;border:1px solid #767676;border-radius:2px;background:var(--white);color:var(--ink)}
+.search-count{font-size:.86rem;color:var(--muted);font-weight:500}
+.lead-card{background:var(--white);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--wheat);padding:24px;border-radius:2px;margin-top:24px;max-width:760px}
+.lead-card h3{font-size:1.22rem;color:var(--ink);margin-bottom:6px}
+.lead-card .lf-sub{font-size:.93rem;color:var(--muted);margin-bottom:16px;max-width:none}
+.lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lf-field{display:flex;flex-direction:column;gap:.25rem;margin-block-end:.85rem}
+.lf-field.lf-full{grid-column:1/-1}
+.lf-field label{font-size:.84rem;font-weight:650;color:var(--ink)}
+.lf-field input,.lf-field textarea{width:100%;font:inherit;font-size:max(1rem,1em);min-height:48px;padding:10px 12px;border:1px solid #767676;border-radius:2px;background:var(--white);color:var(--ink)}
+.lf-field textarea{min-height:76px;resize:vertical}
+.lf-field input:focus-visible,.lf-field textarea:focus-visible,.search-row input:focus-visible,.btn:focus-visible{outline:3px solid var(--field);outline-offset:2px}
+.lf-err{display:none;font-size:.82rem;color:#B3261E;font-weight:500}
+:is(.lf-field input:user-invalid,.lf-field textarea:user-invalid){border-color:#B3261E}
+:is(.lf-field input:user-invalid,.lf-field textarea:user-invalid) ~ .lf-err{display:block}
+.lf-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:6px}
+.lf-btn{border:none;cursor:pointer;font:inherit;font-size:.94rem;font-weight:650}
+.lf-alt{font-size:.86rem;color:var(--muted)}
+.lf-status{display:block;margin-top:12px;font-size:.92rem;font-weight:600;color:var(--field)}
+.lf-status.is-err{color:#B3261E}
+.hp-field,.visually-hidden{position:absolute;clip-path:inset(50%);overflow:hidden;width:1px;height:1px;margin:-1px;padding:0;border:0;white-space:nowrap}
+@media(max-width:860px){.kpi-strip,.grid-3,.lf-grid{grid-template-columns:1fr}.copy{margin-left:0}}
+@media(max-width:560px){.kpi-strip,.grid-3,.lf-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -98,7 +122,7 @@ tr:last-child td{border-bottom:none}
     <h1>Holy Cross Hospital A Div of Taos Health Systems <span>RHTP &amp; CMS Benchmark.</span></h1>
     <p class="hero-intro">Zero-PII public profile for Holy Cross Hospital A Div of Taos Health Systems in Taos, New Mexico (Critical Access Hospital, CMS CCN 321310). Eligible to draw from New Mexico&#x27;s $422.5M federal RHTP allocation (100% remaining).</p>
     <div class="hero-actions">
-      <a class="btn btn-wheat" href="mailto:justin@ruralhealthdesk.com?subject=Holy Cross Hospital A Div of Taos Health Systems%20Free%204-Page%20RHTP%20Brief">Request free custom 4-page RHTP brief</a>
+      <a class="btn btn-wheat" href="#request-form">Request free custom 4-page RHTP brief</a>
       <a class="btn btn-ghost" href="/lookup/?ccn=321310">Open interactive peer comparison</a>
     </div>
     <div class="kpi-strip">
@@ -153,6 +177,53 @@ tr:last-child td{border-bottom:none}
     </div>
   </div>
 </section>
+<section class="cta-band">
+  <div class="shell">
+    <h2>Request the free 4-page RHTP brief for Holy Cross Hospital A Div of Taos Health Systems</h2>
+    <p>Enter your work email below and I will prepare a custom 4-page RHTP timeline, peer benchmark, and optional retiring equipment valuation for Holy Cross Hospital A Div of Taos Health Systems at zero cost to the hospital.</p>
+    
+    <div class="lead-card" id="request-form">
+      <h3 id="h-321310-h">Send the 4-page brief for Holy Cross Hospital A Div of Taos Health Systems</h3>
+      <p class="lf-sub">Zero hospital fees, zero subscriptions, and zero obligation.</p>
+      <form action="https://rhd-lead-inbox.jbrilliant97.workers.dev/api/lead" method="POST" data-lead-form aria-labelledby="h-321310-h">
+        <input type="hidden" name="site" value="rhd">
+        <input type="hidden" name="form_type" value="hospital_brief_nm">
+        <input type="hidden" name="page_path" value="/hospital/holy-cross-hospital-a-div-of-taos-health-systems-nm/">
+        <input type="hidden" name="return_url" value="https://ruralhealthdesk.com/hospital/holy-cross-hospital-a-div-of-taos-health-systems-nm/">
+        <input type="text" name="_hp" class="hp-field" tabindex="-1" aria-hidden="true" autocomplete="off">
+        <div class="lf-grid">
+          <div class="lf-field">
+            <label for="h-321310-org">Hospital name <span aria-hidden="true">*</span></label>
+            <input id="h-321310-org" name="organization" type="text" autocomplete="organization" maxlength="160" required aria-invalid="false" data-error="h-321310-org-err" value="Holy Cross Hospital A Div of Taos Health Systems">
+            <span id="h-321310-org-err" class="lf-err">Please enter your organization name.</span>
+          </div>
+          <div class="lf-field">
+            <label for="h-321310-email">Work email <span aria-hidden="true">*</span></label>
+            <input id="h-321310-email" name="email" type="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="160" required aria-invalid="false" data-error="h-321310-email-err">
+            <span id="h-321310-email-err" class="lf-err">Please enter a valid work email address.</span>
+          </div>
+          <div class="lf-field">
+            <label for="h-321310-name">Your name (optional)</label>
+            <input id="h-321310-name" name="contact_name" type="text" autocomplete="name" maxlength="120" aria-invalid="false">
+          </div>
+          <div class="lf-field">
+            <label for="h-321310-phone">Phone (optional)</label>
+            <input id="h-321310-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40" aria-invalid="false">
+          </div>
+          <div class="lf-field lf-full">
+            <label for="h-321310-notes">Optional notes (RHTP project, vendor category, or retiring equipment)</label>
+            <textarea id="h-321310-notes" name="notes" rows="2" maxlength="600" placeholder="e.g., RHTP application timeline, IT/clinical vendor quotes, or retiring imaging system" aria-invalid="false"></textarea>
+          </div>
+        </div>
+        <div class="lf-actions">
+          <button type="submit" class="btn btn-wheat lf-btn">Request Free 4-Page Brief</button>
+          <a class="lf-alt" href="mailto:justin@ruralhealthdesk.com?subject=Holy Cross Hospital A Div of Taos Health Systems%20Free%204-Page%20RHTP%20Brief">Prefer email? Open your email app</a>
+        </div>
+        <output class="lf-status" role="status" aria-live="polite"></output>
+      </form>
+    </div>
+  </div>
+</section>
 
 </main>
 <footer class="site-footer">
@@ -162,5 +233,83 @@ tr:last-child td{border-bottom:none}
     <span class="copy">Justin Brilliant | Public-data resource | Zero hospital or agency fees</span>
   </div>
 </footer>
+<script>(function(){
+document.querySelectorAll('[data-table-filter]').forEach(function(inp){
+  var tb=document.querySelector(inp.getAttribute('data-table-filter'));
+  var out=document.querySelector(inp.getAttribute('data-filter-status'));
+  if(!tb)return;
+  var rows=Array.prototype.slice.call(tb.querySelectorAll('tr'));
+  var total=rows.length;
+  var run=function(){
+    var q=(inp.value||'').trim().toLowerCase();
+    var shown=0;
+    rows.forEach(function(tr){
+      var txt=(tr.textContent||'').toLowerCase();
+      var ok=(!q)||txt.indexOf(q)!==-1;
+      tr.hidden=!ok;
+      if(ok)shown++;
+    });
+    if(out){out.textContent=q?('Showing '+shown+' of '+total+' hospitals'):('Showing all '+total+' hospitals');}
+  };
+  inp.addEventListener('input',run);
+  inp.addEventListener('search',run);
+});
+var forms=document.querySelectorAll('form[data-lead-form]');
+if(!forms.length)return;
+var linkErr=function(el,shown){
+  var eid=el.getAttribute('data-error');
+  if(!eid)return;
+  var ids=(el.getAttribute('aria-describedby')||'').split(/\s+/).filter(function(x){return x&&x!==eid;});
+  if(shown)ids.push(eid);
+  if(ids.length)el.setAttribute('aria-describedby',ids.join(' '));
+  else el.removeAttribute('aria-describedby');
+};
+var syncAria=function(el){
+  if(!el||!el.matches||!el.matches('input,textarea,select'))return;
+  var bad=false;
+  try{bad=el.matches(':user-invalid');}catch(e){bad=!el.validity.valid;}
+  el.setAttribute('aria-invalid',bad?'true':'false');
+  linkErr(el,bad);
+};
+forms.forEach(function(form){
+  form.addEventListener('blur',function(e){syncAria(e.target);},true);
+  form.addEventListener('input',function(e){if(e.target.getAttribute('aria-invalid')==='true')syncAria(e.target);});
+  form.addEventListener('invalid',function(e){syncAria(e.target);},true);
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){
+      var firstBad=form.querySelector(':invalid');
+      if(firstBad){syncAria(firstBad);firstBad.focus();}
+      return;
+    }
+    var btn=form.querySelector('button[type="submit"]');
+    var out=form.querySelector('.lf-status');
+    var origTxt=btn?btn.textContent:'';
+    if(btn){btn.disabled=true;btn.textContent='Sending...';}
+    if(out){out.classList.remove('is-err');out.textContent='Sending your request...';}
+    var fd=new FormData(form);
+    var payload={};
+    fd.forEach(function(v,k){payload[k]=String(v);});
+    fetch(form.action,{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify(payload)
+    }).then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});}).then(function(res){
+      if(res.ok&&res.j&&res.j.ok){
+        if(out){out.classList.remove('is-err');out.textContent=res.j.message||'Request received. Justin will reply directly.';}
+        if(typeof window.gtag==='function'){window.gtag('event','lead_form_submit',{event_category:'lead',page_path:location.pathname,form_type:payload.form_type||'lead'});}
+        form.reset();
+        form.querySelectorAll('input,textarea').forEach(function(el){el.setAttribute('aria-invalid','false');linkErr(el,false);});
+      }else{
+        if(out){out.classList.add('is-err');out.textContent=(res.j&&res.j.error)||'Could not send request. Please use the email link beside this button.';}
+      }
+    }).catch(function(){
+      if(out){out.classList.add('is-err');out.textContent='Network error. Please use the direct email link beside this button.';}
+    }).finally(function(){
+      if(btn){btn.disabled=false;btn.textContent=origTxt;}
+    });
+  });
+});
+})();</script>
 </body>
 </html>

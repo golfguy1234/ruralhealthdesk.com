@@ -78,8 +78,32 @@ tr:last-child td{border-bottom:none}
 .footer-inner a{color:var(--hero-muted);text-decoration:none}
 .footer-inner a:hover{color:var(--wheat)}
 .copy{margin-left:auto}
-@media(max-width:860px){.kpi-strip,.grid-3{grid-template-columns:1fr 1fr}.copy{margin-left:0}}
-@media(max-width:560px){.kpi-strip,.grid-3{grid-template-columns:1fr}}
+.search-bar{margin-top:18px;background:var(--white);border:1px solid var(--line);padding:14px 16px;border-radius:2px}
+.search-bar label{display:block;font-size:.82rem;font-weight:650;color:var(--ink);margin-bottom:6px}
+.search-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.search-row input[type=search]{flex:1 1 280px;font:inherit;font-size:max(1rem,1em);min-height:48px;padding:10px 12px;border:1px solid #767676;border-radius:2px;background:var(--white);color:var(--ink)}
+.search-count{font-size:.86rem;color:var(--muted);font-weight:500}
+.lead-card{background:var(--white);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--wheat);padding:24px;border-radius:2px;margin-top:24px;max-width:760px}
+.lead-card h3{font-size:1.22rem;color:var(--ink);margin-bottom:6px}
+.lead-card .lf-sub{font-size:.93rem;color:var(--muted);margin-bottom:16px;max-width:none}
+.lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lf-field{display:flex;flex-direction:column;gap:.25rem;margin-block-end:.85rem}
+.lf-field.lf-full{grid-column:1/-1}
+.lf-field label{font-size:.84rem;font-weight:650;color:var(--ink)}
+.lf-field input,.lf-field textarea{width:100%;font:inherit;font-size:max(1rem,1em);min-height:48px;padding:10px 12px;border:1px solid #767676;border-radius:2px;background:var(--white);color:var(--ink)}
+.lf-field textarea{min-height:76px;resize:vertical}
+.lf-field input:focus-visible,.lf-field textarea:focus-visible,.search-row input:focus-visible,.btn:focus-visible{outline:3px solid var(--field);outline-offset:2px}
+.lf-err{display:none;font-size:.82rem;color:#B3261E;font-weight:500}
+:is(.lf-field input:user-invalid,.lf-field textarea:user-invalid){border-color:#B3261E}
+:is(.lf-field input:user-invalid,.lf-field textarea:user-invalid) ~ .lf-err{display:block}
+.lf-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:6px}
+.lf-btn{border:none;cursor:pointer;font:inherit;font-size:.94rem;font-weight:650}
+.lf-alt{font-size:.86rem;color:var(--muted)}
+.lf-status{display:block;margin-top:12px;font-size:.92rem;font-weight:600;color:var(--field)}
+.lf-status.is-err{color:#B3261E}
+.hp-field,.visually-hidden{position:absolute;clip-path:inset(50%);overflow:hidden;width:1px;height:1px;margin:-1px;padding:0;border:0;white-space:nowrap}
+@media(max-width:860px){.kpi-strip,.grid-3,.lf-grid{grid-template-columns:1fr}.copy{margin-left:0}}
+@media(max-width:560px){.kpi-strip,.grid-3,.lf-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -115,5 +139,6 @@ tr:last-child td{border-bottom:none}
     <span class="copy">Justin Brilliant | Public-data resource | Zero hospital or agency fees</span>
   </div>
 </footer>
+
 </body>
 </html>
