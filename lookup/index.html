@@ -9,11 +9,15 @@
 <meta name="description" content="Free zero-login lookup of 1,839 rural hospitals across all 50 states using public CMS HCRIS, ONC CHPL, HRSA, and state RHTP records.">
 <meta name="author" content="Justin Brilliant">
 <link rel="canonical" href="https://ruralhealthdesk.com/lookup/">
+<meta property="og:site_name" content="Rural Health Desk">
 <meta property="og:title" content="50-State Rural Hospital Benchmark Lookup | Rural Health Desk">
 <meta property="og:description" content="Free zero-login lookup of 1,839 rural hospitals across all 50 states using public CMS HCRIS, ONC CHPL, HRSA, and state RHTP records.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ruralhealthdesk.com/lookup/">
 <meta property="og:image" content="https://ruralhealthdesk.com/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rural Health Desk">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/literata-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -25,7 +29,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7MLEQE8Z16"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-7MLEQE8Z16');</script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Rural Health Desk 50-State Hospital Benchmark Lookup", "url": "https://ruralhealthdesk.com/lookup/", "applicationCategory": "BusinessApplication", "operatingSystem": "All", "description": "Free zero-login lookup of 1,839 rural hospitals across all 50 states using public CMS HCRIS, ONC CHPL, HRSA, and state RHTP records."}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Rural Health Desk", "item": "https://ruralhealthdesk.com/"}, {"@type": "ListItem", "position": 2, "name": "Hospital Lookup", "item": "https://ruralhealthdesk.com/lookup/"}]}]</script>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site-6a4f0c47ee.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to main content</a>
@@ -75,7 +79,7 @@
     </search>
 
     <div class="lookup-grid">
-      <div class="panel">
+      <div class="panel lookup-list-panel">
         <h2>Matching Hospitals</h2>
         <div id="rhdCount" class="meta" role="status" aria-live="polite">Loading rural hospital index...</div>
         <ul id="rhdList" class="list"></ul>
@@ -89,6 +93,7 @@
   </div>
 </section>
 
+<div class="shell print-foot">Rural Health Desk | ruralhealthdesk.com | justin@ruralhealthdesk.com | (847) 989-1727 | Public datasets only; zero hospital fees.</div>
 </main>
 <footer class="site-footer">
   <div class="shell">
@@ -106,7 +111,7 @@
     </div>
   </div>
 </footer>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site-9d0e06a67a.js" defer></script>
 <script>
 (function(){
   var hospitals=[];
@@ -148,8 +153,9 @@
   function fmtDays(v){if(v===null||v===undefined)return 'Unreported';var n=Math.round(Number(v));return n.toLocaleString()+(n===1?' day':' days');}
   function fmtUsd(v){var n=Number(v||0);return n?'$'+Math.round(n).toLocaleString():'Eligible (state pool)';}
   function csvCell(v){
+    if(typeof v==='number'&&isFinite(v))return String(v);
     var s=(v===null||v===undefined)?'':String(v);
-    if(/^[=+\-@\t\r]/.test(s))s="'"+s;
+    if(/^[\s]*[=+\-@\t\r]/.test(s))s="'"+s;
     return '"'+s.replace(/"/g,'""')+'"';
   }
   function buildFilterUrl(){
@@ -208,8 +214,10 @@
     bodyEl.appendChild(rBox);
 
     var qBox=el('div','box');
-    qBox.appendChild(el('strong','','HRSA Shortage, Affiliation & Procurement Thresholds'));
-    qBox.appendChild(el('div','','Primary Care HPSA: '+(h.hpsa_pc!==null?h.hpsa_pc+'/25':'Unreported')+' | Mental Health HPSA: '+(h.hpsa_mh!==null?h.hpsa_mh+'/25':'Unreported')+' | MUA: '+(h.mua?'Yes':'No / Unreported')));
+    qBox.appendChild(el('strong','','HRSA Shortage, Quality, Affiliation & Procurement Thresholds'));
+    var starTxt=(h.star!==null&&h.star!==undefined)?(h.star+'/5'):'Unreported';
+    var obTxt=(h.ob===1||h.ob===true)?'Yes':((h.ob===0||h.ob===false)?'No':'Unreported');
+    qBox.appendChild(el('div','','CMS Star Rating: '+starTxt+' | OB / Maternity: '+obTxt+' | Primary Care HPSA: '+(h.hpsa_pc!==null?h.hpsa_pc+'/25':'Unreported')+' | MUA: '+(h.mua?'Yes':'No / Unreported')));
     qBox.appendChild(el('div','','Direct Filed RHTP Subaward: '+fmtUsd(h.rhtp_usd)+' | Public Hospital District: '+(h.pub?'Yes (check state bidding cap)':'No')+' | Affiliation: '+(h.ind?'Independent':'Health System / Affiliated')));
     qBox.appendChild(el('div','','Federal Uniform Guidance (eff. Oct 1, 2025): Micro-purchase ceiling $15,000; Simplified Acquisition ceiling $350,000 (verify stricter board or state limits).'));
     bodyEl.appendChild(qBox);
@@ -244,6 +252,10 @@
       stLink.href='/rhtp/'+slugify(st.name)+'/';
       actRow.appendChild(stLink);
     }
+    var prBtn=el('button','button button-line no-print','Print Snapshot');
+    prBtn.type='button';
+    prBtn.setAttribute('data-print-btn','1');
+    actRow.appendChild(prBtn);
     bodyEl.appendChild(actRow);
   }
 
@@ -281,7 +293,11 @@
       return (Number(b.rhtp_usd||0)-Number(a.rhtp_usd||0))||(Number(b.beds||0)-Number(a.beds||0));
     });
     lastMatches=matches;
-    cntEl.textContent=matches.length.toLocaleString()+' matching rural hospitals (showing top '+Math.min(matches.length,80)+')';
+    if(exportBtn)exportBtn.disabled=!matches.length;
+    var noun=matches.length===1?'matching rural hospital':'matching rural hospitals';
+    cntEl.textContent=matches.length>80
+      ?(matches.length.toLocaleString()+' '+noun+' (showing top 80)')
+      :(matches.length.toLocaleString()+' '+noun);
     listEl.textContent='';
     var shown=matches.slice(0,80);
     shown.forEach(function(h){
@@ -339,20 +355,26 @@
     if(initIndOff)indEl.checked=false;
     if(fundEl&&initFunded)fundEl.checked=true;
     if(/^[A-Z]{2}$/.test(initState)&&stEl.querySelector('option[value="'+initState+'"]'))stEl.value=initState;
-    if(ehrEl&&initEhr&&ehrEl.querySelector('option[value="'+initEhr.replace(/"/g,'')+'"]'))ehrEl.value=initEhr;
+    if(ehrEl&&initEhr&&Array.prototype.some.call(ehrEl.options,function(o){return o.value===initEhr;}))ehrEl.value=initEhr;
     if(sortEl&&/^(rhtp|margin|cash|beds|name)$/.test(initSort))sortEl.value=initSort;
-    renderList();
-    if(deepCcn){
-      var found=hospitals.find(function(h){return h.ccn===deepCcn;});
-      if(found){
-        if(!found.ind){indEl.checked=false;renderList();}
-        renderDetail(found);
+    var foundDeep=deepCcn?hospitals.find(function(h){return h.ccn===deepCcn;}):null;
+    if(foundDeep){
+      if(!foundDeep.ind)indEl.checked=false;
+      if(!initState&&foundDeep.state&&stEl.querySelector('option[value="'+foundDeep.state+'"]'))stEl.value=foundDeep.state;
+      selectedCcn=foundDeep.ccn;
+      renderList();
+      renderDetail(foundDeep);
+    }else{
+      renderList();
+      if(lastMatches.length){
+        selectedCcn=lastMatches[0].ccn;
+        renderDetail(lastMatches[0]);
+        var firstBtn=listEl.querySelector('button[data-ccn="'+selectedCcn+'"]');
+        if(firstBtn){firstBtn.classList.add('active');firstBtn.setAttribute('aria-pressed','true');}
+      }else if(hospitals.length){
+        var firstInd=hospitals.find(function(h){return h.ind;})||hospitals[0];
+        renderDetail(firstInd);
       }
-    }else if(lastMatches.length){
-      renderDetail(lastMatches[0]);
-    }else if(hospitals.length){
-      var firstInd=hospitals.find(function(h){return h.ind;})||hospitals[0];
-      renderDetail(firstInd);
     }
   }).catch(function(){
     cntEl.textContent='Unable to load hospital index.';
