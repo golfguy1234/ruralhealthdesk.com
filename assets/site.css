@@ -61,6 +61,15 @@ img{display:block;max-width:100%;height:auto}
 .btn-ghost:hover,.button-ghost:hover{background:var(--ghost-hover);border-color:var(--wheat)}
 .btn-line,.button-line{background:transparent;color:var(--ink);border-color:var(--border-cta)}
 .btn-line:hover,.button-line:hover{background:var(--pale);border-color:var(--field)}
+.btn-sm{min-height:42px;padding:8px 14px;font-size:.85rem}
+.detail-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.detail-actions .button{min-height:44px;padding:10px 14px;font-size:.88rem}
+.panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.hub-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px;background:var(--white);border:1px solid var(--line);padding:12px 14px;border-radius:2px}
+.hub-tools input[type=search],.hub-tools select{font:inherit;font-size:max(1rem,1em);min-height:44px;padding:8px 12px;border:1px solid #767676;border-radius:2px;background:var(--white);color:var(--ink)}
+.hub-tools input[type=search]{flex:1 1 240px}
+.hub-tools select{flex:0 1 240px}
+.lookup-actions{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .kpi-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px;padding-top:22px;border-top:1px solid var(--foot-border)}
 .kpi{background:rgba(255,255,255,.07);border:1px solid var(--foot-border);padding:14px 16px;border-radius:2px}
 .kpi-label{font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--scope)}
@@ -123,7 +132,7 @@ th,td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--line);vert
 thead{position:sticky;inset-block-start:0;z-index:1}
 th{background:var(--pale);font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink);font-weight:650}
 tr:last-child td{border-bottom:none}
-.state-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px;margin-top:20px}
+.state-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:10px;margin-top:20px}
 .state-pill{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 13px;background:var(--paper);border:1px solid var(--line);text-decoration:none;font-size:.88rem;font-weight:600;border-radius:2px;min-height:46px}
 .state-pill:hover{border-color:var(--field);background:var(--pale)}
 .state-pill span{font-size:.78rem;font-weight:500;color:var(--muted);white-space:nowrap}
@@ -230,3 +239,23 @@ tr:last-child td{border-bottom:none}
   .header-cta,.header-contact{display:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+@media print{
+  @page{margin:0.5in}
+  body{background:#fff!important;color:#111!important;font-size:9.5pt;line-height:1.42}
+  .skip,.site-header,.hero-actions,.search-bar,.hub-tools,.lookup-bar,.controls,.cta-band,.contact-section,.cta-box,.site-footer,.no-print,.detail-actions,.link-row{display:none!important}
+  .hero{background:#fff!important;color:#111!important;padding:0 0 10pt!important;border-bottom:2px solid #111}
+  .crumb,.scope-label,.hero-intro,.kpi-label,.kpi-sub{color:#333!important}
+  .hero h1{font-size:20pt!important;line-height:1.12!important}
+  .hero h1,.hero h1 span,.sec h2,.kpi-val{color:#111!important}
+  .kpi-strip{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8pt!important;border-top:1px solid #bbb;margin-top:10pt;padding-top:8pt}
+  .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8pt!important;margin-top:10pt!important}
+  .grid-2{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8pt!important}
+  .kpi,.card,.card-accent,.faq-item,.box,.kpi-card{background:#fff!important;border:1px solid #bbb!important;padding:8pt 10pt!important;break-inside:avoid;box-shadow:none!important}
+  .sec,.sec-alt{background:#fff!important;padding:10pt 0!important;border-bottom:1px solid #ddd}
+  .tbl-wrap{border:1px solid #bbb;overflow:visible!important;margin-top:8pt!important}
+  th,td{padding:5pt 7pt!important;font-size:8.5pt!important}
+  thead{position:static!important}
+  th{background:#f0f0f0!important;color:#111!important}
+  tr{break-inside:avoid}
+  a{color:#111!important;text-decoration:none!important}
+}

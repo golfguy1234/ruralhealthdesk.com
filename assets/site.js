@@ -32,10 +32,49 @@ if(header&&inner&&menu){
   syncNav();
 }
 document.addEventListener('click',function(e){
+  var pBtn=e.target&&e.target.closest?e.target.closest('[data-print-btn]'):null;
+  if(pBtn){
+    e.preventDefault();
+    if(typeof window.gtag==='function'){
+      window.gtag('event','print_board_pdf',{event_category:'engagement',page_path:location.pathname});
+    }
+    window.print();
+    return;
+  }
   var a=e.target&&e.target.closest?e.target.closest('a[href^="mailto:"]'):null;
   if(a&&typeof window.gtag==='function'){
     window.gtag('event','quote_cta_click',{event_category:'lead',page_path:location.pathname,link_label:(a.textContent||'').trim().slice(0,60)});
   }
+});
+document.querySelectorAll('[data-grid-filter]').forEach(function(inp){
+  var grid=document.querySelector(inp.getAttribute('data-grid-filter'));
+  var sortEl=document.querySelector(inp.getAttribute('data-grid-sort')||'');
+  var out=document.querySelector(inp.getAttribute('data-filter-status')||'');
+  if(!grid)return;
+  var items=Array.prototype.slice.call(grid.querySelectorAll('.state-pill'));
+  var total=items.length;
+  var run=function(){
+    var q=(inp.value||'').trim().toLowerCase();
+    var mode=sortEl?(sortEl.value||'name'):'name';
+    items.sort(function(a,b){
+      if(mode==='name')return String(a.getAttribute('data-name')||'').localeCompare(String(b.getAttribute('data-name')||''));
+      var av=Number(a.getAttribute('data-'+mode)||0);
+      var bv=Number(b.getAttribute('data-'+mode)||0);
+      return (bv-av)||String(a.getAttribute('data-name')||'').localeCompare(String(b.getAttribute('data-name')||''));
+    });
+    var shown=0;
+    items.forEach(function(el){
+      var txt=(el.textContent||'').toLowerCase();
+      var ok=(!q)||txt.indexOf(q)!==-1;
+      el.hidden=!ok;
+      grid.appendChild(el);
+      if(ok)shown++;
+    });
+    if(out){out.textContent=q?('Showing '+shown+' of '+total+' states'):('Showing all '+total+' states');}
+  };
+  inp.addEventListener('input',run);
+  inp.addEventListener('search',run);
+  if(sortEl){sortEl.addEventListener('change',run);}
 });
 document.querySelectorAll('[data-table-filter]').forEach(function(inp){
   var sel=inp.getAttribute('data-table-filter');

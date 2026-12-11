@@ -66,6 +66,10 @@
         <div class="lookup-toggles">
           <label><input id="rhdInd" type="checkbox" checked> Independent only</label>
           <label><input id="rhdFunded" type="checkbox"> Direct RHTP funded only</label>
+          <div class="lookup-actions">
+            <button id="rhdCopyFilter" type="button" class="button button-line btn-sm">Copy Filter Link</button>
+            <button id="rhdExportCsv" type="button" class="button button-line btn-sm">Download CSV</button>
+          </div>
         </div>
       </div>
     </search>
@@ -98,8 +102,6 @@
         <a href="mailto:justin@ruralhealthdesk.com?subject=Rural%20Health%20Desk%20Inquiry">justin@ruralhealthdesk.com</a>
         <span aria-hidden="true">|</span>
         <a href="tel:+18479891727">(847) 989-1727</a>
-        <span aria-hidden="true">|</span>
-        <span>Glenview, IL</span>
       </div>
     </div>
   </div>
@@ -109,8 +111,16 @@
 (function(){
   var hospitals=[];
   var states={};
+  var lastMatches=[];
   var asOfDefault="December 2026";
-  var deepCcn=(new URLSearchParams(window.location.search).get('ccn')||'').trim();
+  var initParams=new URLSearchParams(window.location.search);
+  var deepCcn=(initParams.get('ccn')||'').trim();
+  var initState=(initParams.get('state')||'').trim().toUpperCase();
+  var initEhr=(initParams.get('ehr')||'').trim();
+  var initSort=(initParams.get('sort')||'').trim().toLowerCase();
+  var initQ=(initParams.get('q')||'').trim();
+  var initFunded=initParams.get('funded')==='1';
+  var initIndOff=initParams.get('ind')==='0';
   var selectedCcn=deepCcn;
 
   var qEl=document.getElementById('rhdQ');
@@ -119,6 +129,8 @@
   var sortEl=document.getElementById('rhdSort');
   var indEl=document.getElementById('rhdInd');
   var fundEl=document.getElementById('rhdFunded');
+  var copyFilterBtn=document.getElementById('rhdCopyFilter');
+  var exportBtn=document.getElementById('rhdExportCsv');
   var listEl=document.getElementById('rhdList');
   var cntEl=document.getElementById('rhdCount');
   var titleEl=document.getElementById('rhdTitle');
@@ -135,6 +147,27 @@
   function fmtPct(v){return (v===null||v===undefined)?'Unreported':Number(v).toFixed(1)+'%';}
   function fmtDays(v){if(v===null||v===undefined)return 'Unreported';var n=Math.round(Number(v));return n.toLocaleString()+(n===1?' day':' days');}
   function fmtUsd(v){var n=Number(v||0);return n?'$'+Math.round(n).toLocaleString():'Eligible (state pool)';}
+  function csvCell(v){
+    var s=(v===null||v===undefined)?'':String(v);
+    if(/^[=+\-@\t\r]/.test(s))s="'"+s;
+    return '"'+s.replace(/"/g,'""')+'"';
+  }
+  function buildFilterUrl(){
+    var p=new URLSearchParams();
+    if(stEl.value)p.set('state',stEl.value);
+    if(ehrEl&&ehrEl.value)p.set('ehr',ehrEl.value);
+    if(sortEl&&sortEl.value&&sortEl.value!=='rhtp')p.set('sort',sortEl.value);
+    if(fundEl&&fundEl.checked)p.set('funded','1');
+    if(!indEl.checked)p.set('ind','0');
+    if((qEl.value||'').trim())p.set('q',(qEl.value||'').trim());
+    var qs=p.toString();
+    return window.location.origin+window.location.pathname+(qs?('?'+qs):'');
+  }
+  function syncUrl(){
+    if(!window.history||!window.history.replaceState)return;
+    var u=buildFilterUrl();
+    if(u!==window.location.href){try{window.history.replaceState(null,'',u);}catch(e){}}
+  }
 
   function renderDetail(h){
     selectedCcn=h.ccn;
@@ -181,33 +214,33 @@
     qBox.appendChild(el('div','','Federal Uniform Guidance (eff. Oct 1, 2025): Micro-purchase ceiling $15,000; Simplified Acquisition ceiling $350,000 (verify stricter board or state limits).'));
     bodyEl.appendChild(qBox);
 
-    var actRow=el('div','hero-actions');
+    var actRow=el('div','detail-actions');
     var subj=encodeURIComponent('4-Page RHTP Brief Request: '+h.name+' (CCN '+h.ccn+', '+h.state+')');
     var body=encodeURIComponent('Hi Justin,\n\nPlease send the free 4-page RHTP brief for '+h.name+' (CCN '+h.ccn+', '+h.state+').\n');
-    var cta=el('a','button button-wheat','Request 4-page brief for '+h.name);
+    var cta=el('a','button button-wheat','Request Free Brief ($0)');
     cta.href='mailto:justin@ruralhealthdesk.com?subject='+subj+'&body='+body;
     actRow.appendChild(cta);
 
-    var copyBtn=el('button','button button-line','Copy hospital link');
+    var copyBtn=el('button','button button-line','Copy Hospital Link');
     copyBtn.type='button';
     copyBtn.addEventListener('click',function(){
       var shareUrl=window.location.origin+window.location.pathname+'?ccn='+encodeURIComponent(h.ccn);
       if(navigator.clipboard&&navigator.clipboard.writeText){
         navigator.clipboard.writeText(shareUrl).then(function(){
           copyBtn.textContent='Link copied';
-          setTimeout(function(){copyBtn.textContent='Copy hospital link';},2500);
+          setTimeout(function(){copyBtn.textContent='Copy Hospital Link';},2500);
         }).catch(function(){
           copyBtn.textContent='Copy unavailable';
-          setTimeout(function(){copyBtn.textContent='Copy hospital link';},2500);
+          setTimeout(function(){copyBtn.textContent='Copy Hospital Link';},2500);
         });
       }else{
         copyBtn.textContent='Copy unavailable';
-        setTimeout(function(){copyBtn.textContent='Copy hospital link';},2500);
+        setTimeout(function(){copyBtn.textContent='Copy Hospital Link';},2500);
       }
     });
     actRow.appendChild(copyBtn);
     if(st&&st.name){
-      var stLink=el('a','button button-line','Open '+st.name+' RHTP Guide');
+      var stLink=el('a','button button-line','Open '+st.name+' Guide');
       stLink.href='/rhtp/'+slugify(st.name)+'/';
       actRow.appendChild(stLink);
     }
@@ -247,6 +280,7 @@
       if(sortBy==='name')return String(a.name||'').localeCompare(String(b.name||''));
       return (Number(b.rhtp_usd||0)-Number(a.rhtp_usd||0))||(Number(b.beds||0)-Number(a.beds||0));
     });
+    lastMatches=matches;
     cntEl.textContent=matches.length.toLocaleString()+' matching rural hospitals (showing top '+Math.min(matches.length,80)+')';
     listEl.textContent='';
     var shown=matches.slice(0,80);
@@ -301,27 +335,73 @@
         ehrEl.appendChild(o);
       });
     }
+    if(initQ)qEl.value=initQ;
+    if(initIndOff)indEl.checked=false;
+    if(fundEl&&initFunded)fundEl.checked=true;
+    if(/^[A-Z]{2}$/.test(initState)&&stEl.querySelector('option[value="'+initState+'"]'))stEl.value=initState;
+    if(ehrEl&&initEhr&&ehrEl.querySelector('option[value="'+initEhr.replace(/"/g,'')+'"]'))ehrEl.value=initEhr;
+    if(sortEl&&/^(rhtp|margin|cash|beds|name)$/.test(initSort))sortEl.value=initSort;
+    renderList();
     if(deepCcn){
       var found=hospitals.find(function(h){return h.ccn===deepCcn;});
       if(found){
-        if(!found.ind)indEl.checked=false;
+        if(!found.ind){indEl.checked=false;renderList();}
         renderDetail(found);
       }
+    }else if(lastMatches.length){
+      renderDetail(lastMatches[0]);
     }else if(hospitals.length){
       var firstInd=hospitals.find(function(h){return h.ind;})||hospitals[0];
       renderDetail(firstInd);
     }
-    renderList();
   }).catch(function(){
     cntEl.textContent='Unable to load hospital index.';
   });
 
-  qEl.addEventListener('input',renderList);
-  stEl.addEventListener('change',renderList);
-  if(ehrEl)ehrEl.addEventListener('change',renderList);
-  if(sortEl)sortEl.addEventListener('change',renderList);
-  indEl.addEventListener('change',renderList);
-  if(fundEl)fundEl.addEventListener('change',renderList);
+  if(copyFilterBtn){
+    copyFilterBtn.addEventListener('click',function(){
+      var shareUrl=buildFilterUrl();
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(shareUrl).then(function(){
+          copyFilterBtn.textContent='Link copied';
+          setTimeout(function(){copyFilterBtn.textContent='Copy Filter Link';},2500);
+        }).catch(function(){
+          copyFilterBtn.textContent='Copy unavailable';
+          setTimeout(function(){copyFilterBtn.textContent='Copy Filter Link';},2500);
+        });
+      }else{
+        copyFilterBtn.textContent='Copy unavailable';
+        setTimeout(function(){copyFilterBtn.textContent='Copy Filter Link';},2500);
+      }
+    });
+  }
+  if(exportBtn){
+    exportBtn.addEventListener('click',function(){
+      if(!lastMatches.length)return;
+      var lines=[['Hospital','City','State','County','CCN','Affiliation','Beds','FTEs','Operating Margin Pct','Days Cash','Certified EHR','Direct RHTP Subaward USD','Source'].map(csvCell).join(',')];
+      lastMatches.forEach(function(h){
+        lines.push([h.name,h.city,h.state,h.county||'',h.ccn,h.ind?'Independent':'System',h.beds||'',h.ftes||'',h.margin!==null&&h.margin!==undefined?h.margin:'',h.cash!==null&&h.cash!==undefined?h.cash:'',h.ehr||'',h.rhtp_usd||0,'ruralhealthdesk.com'].map(csvCell).join(','));
+      });
+      var blob=new Blob([lines.join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'});
+      var url=URL.createObjectURL(blob);
+      var a=document.createElement('a');
+      a.href=url;
+      a.download='ruralhealthdesk-'+(stEl.value||'50-states').toLowerCase()+'-hospitals.csv';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function(){URL.revokeObjectURL(url);},1000);
+      if(typeof window.gtag==='function'){window.gtag('event','csv_export',{event_category:'engagement',page_path:location.pathname,rows:lastMatches.length});}
+    });
+  }
+
+  var onFilterChange=function(){renderList();syncUrl();};
+  qEl.addEventListener('input',onFilterChange);
+  stEl.addEventListener('change',onFilterChange);
+  if(ehrEl)ehrEl.addEventListener('change',onFilterChange);
+  if(sortEl)sortEl.addEventListener('change',onFilterChange);
+  indEl.addEventListener('change',onFilterChange);
+  if(fundEl)fundEl.addEventListener('change',onFilterChange);
 })();
 </script>
 </body>
