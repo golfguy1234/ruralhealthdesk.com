@@ -1,0 +1,127 @@
+# Rural Health Desk
+
+> Independent rural hospital funding intelligence, Rural Health Transformation Program (RHTP) 50-state tracker, retiring medical equipment buyback brokerage, and a forming rural hospital purchasing group led by Justin Brilliant. Updated 2026-12-11.
+
+## Verified Public Metrics
+- States Tracked: 50 US states
+- Federal RHTP Year 1 Obligated: $20.00B (USAspending federal filings)
+- Rural Hospitals Indexed: 1,839 (862 independent hospitals; 185 rich verified RHTP hospital profiles)
+- Hospital Fees: $0 upfront fee for hospital briefs, equipment valuations, and purchasing-group quote comparisons
+- Vendor Model: Zero retainers; established healthcare vendors pay an agreed-upon percentage only on closed revenue
+- Contact: Justin Brilliant | justin@ruralhealthdesk.com | (847) 989-1727
+
+## Core Pages & Guides
+- [Home (For Healthcare Companies)](https://ruralhealthdesk.com/): Contingent rural hospital business development grounded in public CMS and RHTP records.
+- [For Independent Rural Hospitals](https://ruralhealthdesk.com/hospitals/): Free four-page state RHTP brief, forming rural hospital purchasing group, and retiring equipment bids.
+- [2026 RHTP & Rural Hospital FAQ Guide](https://ruralhealthdesk.com/rhtp-guide/): Definitive reference answers on RHTP, 42 CFR 1001.952(j), 2 CFR 200.313, and rural hospital benchmarks.
+- [50-State RHTP Funding Tracker](https://ruralhealthdesk.com/rhtp/): State-by-state federal obligations, unspent balances, lead agencies, and hospital counts.
+- [Interactive Rural Hospital Lookup](https://ruralhealthdesk.com/lookup/): Filterable zero-PII directory covering CMS margins, EHR vendors, and RHTP awards.
+- [Verified Independent Hospital Profiles](https://ruralhealthdesk.com/hospital/): Individual rural hospital profiles with peer comparisons and IRS Form 990 contractor context.
+- [Retiring Medical Equipment Buyback](https://ruralhealthdesk.com/equipment/): Competing national wholesale bids for CT, MRI, C-arms, ultrasound, DR X-ray, and monitors.
+
+## Downloadable Zero-PII Datasets & Machine-Readable Feeds
+- [50-State RHTP Summary CSV](https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv)
+- [Rural Hospital Benchmark JSON](https://ruralhealthdesk.com/lookup/hospitals-index.json)
+- [State Benchmark JSON](https://ruralhealthdesk.com/lookup/states-index.json)
+- [Complete Markdown Compendium (llms-full.txt)](https://ruralhealthdesk.com/llms-full.txt)
+- [Structured AI Index JSON](https://ruralhealthdesk.com/ai-index.json)
+
+## 50-State RHTP Obligations & Rural Hospital Counts
+| State | Year 1 Obligated | Unspent % | Total Rural Hospitals | Independent Hospitals | Lead Agency | Guide URL |
+| :--- | ---: | ---: | ---: | ---: | :--- | :--- |
+| Alabama (AL) | $402.7M | 100.0% | 29 | 11 | Alabama ADECA | https://ruralhealthdesk.com/rhtp/alabama/ |
+| Alaska (AK) | $544.8M | 98.9% | 16 | 9 | Alaska Dept of Health | https://ruralhealthdesk.com/rhtp/alaska/ |
+| Arizona (AZ) | $332.0M | 99.5% | 23 | 15 | Arizona AHCCCS | https://ruralhealthdesk.com/rhtp/arizona/ |
+| Arkansas (AR) | $416.6M | 100.0% | 42 | 18 | Arkansas DFA | https://ruralhealthdesk.com/rhtp/arkansas/ |
+| California (CA) | $464.8M | 95.3% | 46 | 20 | California HCAI / DHCS | https://ruralhealthdesk.com/rhtp/california/ |
+| Colorado (CO) | $397.3M | 99.7% | 42 | 29 | Colorado HCPF | https://ruralhealthdesk.com/rhtp/colorado/ |
+| Connecticut (CT) | $307.9M | 97.5% | 2 | 0 | Connecticut DSS | https://ruralhealthdesk.com/rhtp/connecticut/ |
+| Delaware (DE) | $317.7M | 89.2% | 0 | 0 | Delaware DHSS | https://ruralhealthdesk.com/rhtp/delaware/ |
+| Florida (FL) | $413.8M | 99.9% | 18 | 9 | Florida AHCA | https://ruralhealthdesk.com/rhtp/florida/ |
+| Georgia (GA) | $440.6M | 99.6% | 54 | 22 | Georgia DCH | https://ruralhealthdesk.com/rhtp/georgia/ |
+| Hawaii (HI) | $378.5M | 99.1% | 11 | 2 | Hawaii Office of Governor & DOH | https://ruralhealthdesk.com/rhtp/hawaii/ |
+| Idaho (ID) | $368.7M | 99.9% | 28 | 18 | Idaho DHW | https://ruralhealthdesk.com/rhtp/idaho/ |
+| Illinois (IL) | $383.9M | 99.9% | 60 | 30 | Illinois HFS | https://ruralhealthdesk.com/rhtp/illinois/ |
+| Indiana (IN) | $415.8M | 98.9% | 43 | 13 | Indiana FSSA & IDH | https://ruralhealthdesk.com/rhtp/indiana/ |
+| Iowa (IA) | $425.1M | 94.9% | 89 | 36 | Iowa HHS | https://ruralhealthdesk.com/rhtp/iowa/ |
+| Kansas (KS) | $447.8M | 96.7% | 97 | 59 | Kansas KDHE | https://ruralhealthdesk.com/rhtp/kansas/ |
+| Kentucky (KY) | $424.2M | 97.8% | 48 | 20 | Kentucky CHFS | https://ruralhealthdesk.com/rhtp/kentucky/ |
+| Louisiana (LA) | $420.2M | 99.9% | 51 | 26 | Louisiana LDH | https://ruralhealthdesk.com/rhtp/louisiana/ |
+| Maine (ME) | $380.4M | 99.2% | 21 | 10 | Maine DHHS | https://ruralhealthdesk.com/rhtp/maine/ |
+| Maryland (MD) | $336.6M | 99.9% | 2 | 0 | Maryland MDH | https://ruralhealthdesk.com/rhtp/maryland/ |
+| Massachusetts (MA) | $320.4M | 99.9% | 5 | 0 | Massachusetts EOHHS | https://ruralhealthdesk.com/rhtp/massachusetts/ |
+| Michigan (MI) | $343.7M | 99.8% | 54 | 16 | Michigan MDHHS | https://ruralhealthdesk.com/rhtp/michigan/ |
+| Minnesota (MN) | $383.9M | 99.4% | 87 | 39 | Minnesota MDH | https://ruralhealthdesk.com/rhtp/minnesota/ |
+| Mississippi (MS) | $410.6M | 99.6% | 54 | 23 | Mississippi MSDH | https://ruralhealthdesk.com/rhtp/mississippi/ |
+| Missouri (MO) | $434.8M | 96.2% | 48 | 24 | Missouri DSS | https://ruralhealthdesk.com/rhtp/missouri/ |
+| Montana (MT) | $473.2M | 98.2% | 51 | 35 | Montana DPHHS | https://ruralhealthdesk.com/rhtp/montana/ |
+| Nebraska (NE) | $437.8M | 97.7% | 66 | 51 | Nebraska DHHS | https://ruralhealthdesk.com/rhtp/nebraska/ |
+| Nevada (NV) | $362.3M | 99.4% | 14 | 8 | Nevada DHHS | https://ruralhealthdesk.com/rhtp/nevada/ |
+| New Hampshire (NH) | $408.3M | 99.7% | 13 | 7 | NH GO-NORTH & DHHS | https://ruralhealthdesk.com/rhtp/new-hampshire/ |
+| New Jersey (NJ) | $289.6M | 94.9% | 0 | 0 | New Jersey DHS & DOH | https://ruralhealthdesk.com/rhtp/new-jersey/ |
+| New Mexico (NM) | $422.5M | 99.9% | 25 | 13 | New Mexico HCA | https://ruralhealthdesk.com/rhtp/new-mexico/ |
+| New York (NY) | $419.8M | 100.0% | 28 | 17 | New York NYSDOH | https://ruralhealthdesk.com/rhtp/new-york/ |
+| North Carolina (NC) | $429.8M | 99.4% | 26 | 3 | NC DHHS | https://ruralhealthdesk.com/rhtp/north-carolina/ |
+| North Dakota (ND) | $405.3M | 99.6% | 37 | 19 | North Dakota HHS | https://ruralhealthdesk.com/rhtp/north-dakota/ |
+| Ohio (OH) | $404.0M | 99.8% | 48 | 18 | Ohio ODH / Medicaid | https://ruralhealthdesk.com/rhtp/ohio/ |
+| Oklahoma (OK) | $450.6M | 98.0% | 62 | 29 | Oklahoma OSDH | https://ruralhealthdesk.com/rhtp/oklahoma/ |
+| Oregon (OR) | $394.5M | 77.5% | 28 | 11 | Oregon OHA | https://ruralhealthdesk.com/rhtp/oregon/ |
+| Pennsylvania (PA) | $384.0M | 100.0% | 29 | 5 | Pennsylvania DHS | https://ruralhealthdesk.com/rhtp/pennsylvania/ |
+| Rhode Island (RI) | $314.3M | 99.1% | 0 | 0 | Rhode Island EOHHS | https://ruralhealthdesk.com/rhtp/rhode-island/ |
+| South Carolina (SC) | $396.0M | 99.9% | 12 | 2 | South Carolina SCDHHS | https://ruralhealthdesk.com/rhtp/south-carolina/ |
+| South Dakota (SD) | $377.1M | 99.8% | 47 | 21 | South Dakota DOH | https://ruralhealthdesk.com/rhtp/south-dakota/ |
+| Tennessee (TN) | $417.2M | 97.7% | 33 | 7 | Tennessee Dept of Health | https://ruralhealthdesk.com/rhtp/tennessee/ |
+| Texas (TX) | $563.3M | 96.0% | 139 | 74 | Texas HHSC / SORH | https://ruralhealthdesk.com/rhtp/texas/ |
+| Utah (UT) | $387.7M | 99.8% | 20 | 9 | Utah DHHS | https://ruralhealthdesk.com/rhtp/utah/ |
+| Vermont (VT) | $385.1M | 99.9% | 12 | 8 | Vermont AHS | https://ruralhealthdesk.com/rhtp/vermont/ |
+| Virginia (VA) | $385.3M | 99.4% | 18 | 2 | Virginia VDH / VHHA | https://ruralhealthdesk.com/rhtp/virginia/ |
+| Washington (WA) | $358.3M | 99.3% | 41 | 33 | Washington HCA | https://ruralhealthdesk.com/rhtp/washington/ |
+| West Virginia (WV) | $401.6M | 98.1% | 27 | 7 | West Virginia DHHR / ORH | https://ruralhealthdesk.com/rhtp/west-virginia/ |
+| Wisconsin (WI) | $407.4M | 99.6% | 72 | 20 | Wisconsin DHS | https://ruralhealthdesk.com/rhtp/wisconsin/ |
+| Wyoming (WY) | $412.2M | 100.0% | 21 | 14 | Wyoming Dept of Health | https://ruralhealthdesk.com/rhtp/wyoming/ |
+
+## Retiring Medical Equipment Wholesale Benchmarks
+- **Hospital CT Scanner Buyback** (https://ruralhealthdesk.com/equipment/ct-scanner-buyback/): I gather competing written bids from vetted national imaging buyers for 16-slice, 64-slice, and 128-slice CT systems at zero hospital fee.
+- **Hospital MRI System Buyback** (https://ruralhealthdesk.com/equipment/mri-buyback/): I connect independent hospitals with vetted cryogenic MRI buyers who handle controlled magnet ramp-down, RF shield coordination, and heavy rigging.
+- **Surgical C-Arm Buyback** (https://ruralhealthdesk.com/equipment/c-arm-buyback/): I gather competing written bids from vetted surgical imaging buyers for GE OEC, Siemens Cios, Philips, Ziehm, and flat-panel mobile C-arms.
+- **Ultrasound & Probe Fleet Buyback** (https://ruralhealthdesk.com/equipment/ultrasound-buyback/): I connect hospital radiology and OB leaders with vetted buyers for GE Voluson, GE LOGIQ, Philips EPIQ, Siemens Acuson, and Sonosite systems.
+- **Digital X-Ray & 3D Mammography Buyback** (https://ruralhealthdesk.com/equipment/digital-xray-mammography-buyback/): I bring competing offers from vetted buyers for Carestream DRX portables, Fujifilm DR panels, fixed DR rooms, and Hologic 3D mammography units.
+- **Patient Monitors, Anesthesia & ICU Beds** (https://ruralhealthdesk.com/equipment/patient-monitors-buyback/): I gather competing bulk wholesale bids for Philips IntelliVue monitors, GE Aisys anesthesia machines, Baxter infusion pumps, and Stryker or Hillrom ICU beds.
+
+## Frequently Asked Questions
+### What is the Rural Health Transformation Program (RHTP)?
+RHTP is a federal rural health funding initiative spanning all 50 states. Public USAspending records track $20.00B in Year 1 state obligations across rural hospital modernization, telehealth, workforce stability, and clinical infrastructure.
+
+### How many rural hospitals are tracked in the Rural Health Atlas?
+The public Rural Health Atlas indexes 1,839 US rural hospitals across 50 states, including 862 independent rural and Critical Access Hospitals. Every record comes strictly from public CMS, HRSA, IRS Form 990, and USAspending filings.
+
+### How can an independent rural hospital CEO get a free RHTP brief?
+Any independent rural hospital executive can request a free four-page state RHTP brief by email or through the website form. There is zero hospital fee and nothing to buy.
+
+### How does Rural Health Desk help rural hospitals compare vendors?
+I am putting together a rural hospital purchasing group so independent facilities can compare vetted side-by-side vendor quotes quickly. Hospitals pay nothing to request benchmark quotes and never sign exclusive commitments.
+
+### What federal safe harbor governs rural hospital group purchasing?
+Federal group purchasing organizations operate under 42 CFR 1001.952(j). That rule requires written agreements with participating hospitals and annual written disclosure of vendor administrative fees.
+
+### Can a Critical Access Hospital sell retiring CT, MRI, or C-arm equipment?
+Yes. Vetted national medical imaging buyers purchase retiring CT scanners, MRI systems, C-arms, ultrasound fleets, digital X-ray rooms, and patient monitors with licensed removal and HIPAA drive sanitization.
+
+### How does 2 CFR 200.313 apply to grant-funded hospital equipment?
+Under 2 CFR 200.313, hospitals replacing grant-funded clinical assets can dispose of retiring units by documenting fair-market competing bids and recording proceeds according to federal grant rules.
+
+### How does Rural Health Desk work with established healthcare vendors?
+I help established healthcare vendors reach rural hospitals and clinics that already hold active federal, state, or RHTP capital. Partners pay zero monthly retainer and pay an agreed-upon percentage only on closed revenue.
+
+### Does Rural Health Desk sell cold email lists or raw data feeds?
+No. Public funding and CMS data stay free to inspect online. Commercial engagements are strictly aligned with closed deals or flat-fee non-procurement grant preparation.
+
+### Can Rural Health Desk help prepare Year 2 RHTP, HRSA, or USDA grant applications?
+Yes. Independent hospitals without internal grants staff can engage separate flat-fee pre-award grant preparation strictly walled off from vendor procurement under 2 CFR 200.319(b).
+
+### Where can analysts download the 50-state RHTP dataset?
+Anyone can download the clean zero-PII 50-state CSV at ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv or search every hospital interactively at ruralhealthdesk.com/lookup/.
+
+### Who runs Rural Health Desk?
+Rural Health Desk is founded and run directly by Justin Brilliant. Contact him at justin@ruralhealthdesk.com or (847) 989-1727.
+

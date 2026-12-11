@@ -1,0 +1,27 @@
+# Rural Health Desk
+
+> Independent rural hospital funding intelligence, Rural Health Transformation Program (RHTP) 50-state tracker, retiring medical equipment buyback brokerage, and a forming rural hospital purchasing group led by Justin Brilliant. Updated 2026-12-11.
+
+## Verified Public Metrics
+- States Tracked: 50 US states
+- Federal RHTP Year 1 Obligated: $20.00B (USAspending federal filings)
+- Rural Hospitals Indexed: 1,839 (862 independent hospitals; 185 rich verified RHTP hospital profiles)
+- Hospital Fees: $0 upfront fee for hospital briefs, equipment valuations, and purchasing-group quote comparisons
+- Vendor Model: Zero retainers; established healthcare vendors pay an agreed-upon percentage only on closed revenue
+- Contact: Justin Brilliant | justin@ruralhealthdesk.com | (847) 989-1727
+
+## Core Pages & Guides
+- [Home (For Healthcare Companies)](https://ruralhealthdesk.com/): Contingent rural hospital business development grounded in public CMS and RHTP records.
+- [For Independent Rural Hospitals](https://ruralhealthdesk.com/hospitals/): Free four-page state RHTP brief, forming rural hospital purchasing group, and retiring equipment bids.
+- [2026 RHTP & Rural Hospital FAQ Guide](https://ruralhealthdesk.com/rhtp-guide/): Definitive reference answers on RHTP, 42 CFR 1001.952(j), 2 CFR 200.313, and rural hospital benchmarks.
+- [50-State RHTP Funding Tracker](https://ruralhealthdesk.com/rhtp/): State-by-state federal obligations, unspent balances, lead agencies, and hospital counts.
+- [Interactive Rural Hospital Lookup](https://ruralhealthdesk.com/lookup/): Filterable zero-PII directory covering CMS margins, EHR vendors, and RHTP awards.
+- [Verified Independent Hospital Profiles](https://ruralhealthdesk.com/hospital/): Individual rural hospital profiles with peer comparisons and IRS Form 990 contractor context.
+- [Retiring Medical Equipment Buyback](https://ruralhealthdesk.com/equipment/): Competing national wholesale bids for CT, MRI, C-arms, ultrasound, DR X-ray, and monitors.
+
+## Downloadable Zero-PII Datasets & Machine-Readable Feeds
+- [50-State RHTP Summary CSV](https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv)
+- [Rural Hospital Benchmark JSON](https://ruralhealthdesk.com/lookup/hospitals-index.json)
+- [State Benchmark JSON](https://ruralhealthdesk.com/lookup/states-index.json)
+- [Complete Markdown Compendium (llms-full.txt)](https://ruralhealthdesk.com/llms-full.txt)
+- [Structured AI Index JSON](https://ruralhealthdesk.com/ai-index.json)

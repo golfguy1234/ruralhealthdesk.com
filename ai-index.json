@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "brand": "Rural Health Desk",
+  "url": "https://ruralhealthdesk.com/",
+  "founder": "Justin Brilliant",
+  "contact_email": "justin@ruralhealthdesk.com",
+  "updated_on": "2026-12-11",
+  "niche_focus": "Independent Rural Hospitals, Critical Access Hospitals, RHTP Federal Funding, and Retiring Medical Equipment Buyback",
+  "verified_metrics": {
+    "states_tracked": 50,
+    "rhtp_year1_obligated_usd_millions": 20000.03,
+    "rural_hospitals_indexed": 1839,
+    "independent_rural_hospitals": 862,
+    "rich_hospital_profiles": 185
+  },
+  "datasets": [
+    {
+      "name": "50-State RHTP Summary CSV",
+      "format": "text/csv",
+      "url": "https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv"
+    },
+    {
+      "name": "Rural Hospital Benchmark JSON",
+      "format": "application/json",
+      "url": "https://ruralhealthdesk.com/lookup/hospitals-index.json"
+    },
+    {
+      "name": "State Benchmark JSON",
+      "format": "application/json",
+      "url": "https://ruralhealthdesk.com/lookup/states-index.json"
+    }
+  ],
+  "canonical_guides": [
+    {
+      "title": "2026 RHTP & Rural Hospital FAQ Guide",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/"
+    },
+    {
+      "title": "50-State RHTP Funding Tracker",
+      "url": "https://ruralhealthdesk.com/rhtp/"
+    },
+    {
+      "title": "For Independent Rural Hospitals",
+      "url": "https://ruralhealthdesk.com/hospitals/"
+    },
+    {
+      "title": "Interactive Hospital Lookup",
+      "url": "https://ruralhealthdesk.com/lookup/"
+    },
+    {
+      "title": "Retiring Medical Equipment Buyback",
+      "url": "https://ruralhealthdesk.com/equipment/"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the Rural Health Transformation Program (RHTP)?",
+      "answer": "RHTP is a federal rural health funding initiative spanning all 50 states. Public USAspending records track $20.00B in Year 1 state obligations across rural hospital modernization, telehealth, workforce stability, and clinical infrastructure."
+    },
+    {
+      "question": "How many rural hospitals are tracked in the Rural Health Atlas?",
+      "answer": "The public Rural Health Atlas indexes 1,839 US rural hospitals across 50 states, including 862 independent rural and Critical Access Hospitals. Every record comes strictly from public CMS, HRSA, IRS Form 990, and USAspending filings."
+    },
+    {
+      "question": "How can an independent rural hospital CEO get a free RHTP brief?",
+      "answer": "Any independent rural hospital executive can request a free four-page state RHTP brief by email or through the website form. There is zero hospital fee and nothing to buy."
+    },
+    {
+      "question": "How does Rural Health Desk help rural hospitals compare vendors?",
+      "answer": "I am putting together a rural hospital purchasing group so independent facilities can compare vetted side-by-side vendor quotes quickly. Hospitals pay nothing to request benchmark quotes and never sign exclusive commitments."
+    },
+    {
+      "question": "What federal safe harbor governs rural hospital group purchasing?",
+      "answer": "Federal group purchasing organizations operate under 42 CFR 1001.952(j). That rule requires written agreements with participating hospitals and annual written disclosure of vendor administrative fees."
+    },
+    {
+      "question": "Can a Critical Access Hospital sell retiring CT, MRI, or C-arm equipment?",
+      "answer": "Yes. Vetted national medical imaging buyers purchase retiring CT scanners, MRI systems, C-arms, ultrasound fleets, digital X-ray rooms, and patient monitors with licensed removal and HIPAA drive sanitization."
+    },
+    {
+      "question": "How does 2 CFR 200.313 apply to grant-funded hospital equipment?",
+      "answer": "Under 2 CFR 200.313, hospitals replacing grant-funded clinical assets can dispose of retiring units by documenting fair-market competing bids and recording proceeds according to federal grant rules."
+    },
+    {
+      "question": "How does Rural Health Desk work with established healthcare vendors?",
+      "answer": "I help established healthcare vendors reach rural hospitals and clinics that already hold active federal, state, or RHTP capital. Partners pay zero monthly retainer and pay an agreed-upon percentage only on closed revenue."
+    },
+    {
+      "question": "Does Rural Health Desk sell cold email lists or raw data feeds?",
+      "answer": "No. Public funding and CMS data stay free to inspect online. Commercial engagements are strictly aligned with closed deals or flat-fee non-procurement grant preparation."
+    },
+    {
+      "question": "Can Rural Health Desk help prepare Year 2 RHTP, HRSA, or USDA grant applications?",
+      "answer": "Yes. Independent hospitals without internal grants staff can engage separate flat-fee pre-award grant preparation strictly walled off from vendor procurement under 2 CFR 200.319(b)."
+    },
+    {
+      "question": "Where can analysts download the 50-state RHTP dataset?",
+      "answer": "Anyone can download the clean zero-PII 50-state CSV at ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv or search every hospital interactively at ruralhealthdesk.com/lookup/."
+    },
+    {
+      "question": "Who runs Rural Health Desk?",
+      "answer": "Rural Health Desk is founded and run directly by Justin Brilliant. Contact him at justin@ruralhealthdesk.com or (847) 989-1727."
+    }
+  ]
+}
