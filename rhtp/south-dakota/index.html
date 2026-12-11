@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#193B30">
-<title>South Dakota RHTP Funding &amp; Rural Health Guide | Rural Health Desk</title>
+<title>South Dakota RHTP &amp; Rural Hospital Guide | Rural Health Desk</title>
 <meta name="description" content="South Dakota RHTP funding tracker as of December 2026: $377.1M federal allocation, 99.8% unspent, lead agency, and 47 rural hospitals.">
 <meta name="author" content="Justin Brilliant">
 <link rel="canonical" href="https://ruralhealthdesk.com/rhtp/south-dakota/">
-<meta property="og:title" content="South Dakota RHTP Funding &amp; Rural Health Guide | Rural Health Desk">
+<meta property="og:title" content="South Dakota RHTP &amp; Rural Hospital Guide | Rural Health Desk">
 <meta property="og:description" content="South Dakota RHTP funding tracker as of December 2026: $377.1M federal allocation, 99.8% unspent, lead agency, and 47 rural hospitals.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ruralhealthdesk.com/rhtp/south-dakota/">
@@ -24,7 +24,7 @@
 <meta name="google-site-verification" content="Z7hBIf5_K8ElpzdORfXehEKrVz6b_HK7HqtACXQOsw8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7MLEQE8Z16"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-7MLEQE8Z16');</script>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "South Dakota RHTP Funding & Rural Health Guide", "url": "https://ruralhealthdesk.com/rhtp/south-dakota/", "description": "South Dakota RHTP funding tracker as of December 2026: $377.1M federal allocation, 99.8% unspent, lead agency, and 47 rural hospitals."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much federal RHTP funding is allocated to South Dakota?", "acceptedAnswer": {"@type": "Answer", "text": "USAspending records as of December 2026 show $377.1M obligated for South Dakota under the Rural Health Transformation Program, with roughly 99.8% unspent ahead of 2027-09-30."}}, {"@type": "Question", "name": "Who administers RHTP funding in South Dakota?", "acceptedAnswer": {"@type": "Answer", "text": "Primary coordination runs through South Dakota DOH. Independent rural hospitals can request a free custom 4-page RHTP brief straight from Rural Health Desk."}}, {"@type": "Question", "name": "Can South Dakota hospitals recover funds from retiring imaging systems?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I gather competing written bids for South Dakota hospitals from vetted national wholesale buyers who coordinate de-installation, HIPAA sanitization, and direct payment at zero hospital fee."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "South Dakota RHTP Funding & Rural Health Guide", "url": "https://ruralhealthdesk.com/rhtp/south-dakota/", "description": "South Dakota RHTP funding tracker as of December 2026: $377.1M federal allocation, 99.8% unspent, lead agency, and 47 rural hospitals."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much federal RHTP funding is allocated to South Dakota?", "acceptedAnswer": {"@type": "Answer", "text": "USAspending records as of December 2026 show $377.1M obligated for South Dakota under the Rural Health Transformation Program, with roughly 99.8% unspent ahead of 2027-09-30."}}, {"@type": "Question", "name": "Who administers RHTP funding in South Dakota?", "acceptedAnswer": {"@type": "Answer", "text": "Primary coordination runs through South Dakota DOH. Independent rural hospitals can request a free custom 4-page RHTP brief straight from Rural Health Desk."}}, {"@type": "Question", "name": "Can South Dakota hospitals recover funds from retiring imaging systems?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I gather competing written bids for South Dakota hospitals from vetted national wholesale buyers who coordinate de-installation, HIPAA sanitization, and direct payment at zero hospital fee."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Rural Health Desk", "item": "https://ruralhealthdesk.com/"}, {"@type": "ListItem", "position": 2, "name": "50-State RHTP", "item": "https://ruralhealthdesk.com/rhtp/"}, {"@type": "ListItem", "position": 3, "name": "South Dakota", "item": "https://ruralhealthdesk.com/rhtp/south-dakota/"}]}]</script>
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body id="top">
@@ -79,14 +79,15 @@
     <div class="search-bar">
       <label for="st-filter">Filter hospitals in South Dakota by name, city, or EHR</label>
       <div class="search-row">
-        <input id="st-filter" type="search" data-table-filter="#hosp-tbody" data-filter-status="#st-filter-cnt" data-filter-noun="hospitals" placeholder="Type hospital name, city, or EHR (e.g. Epic, MEDITECH)...">
+        <input id="st-filter" type="search" data-table-filter="#hosp-tbody" data-filter-status="#st-filter-cnt" data-filter-noun="hospitals" data-filter-flag="#st-funded-only" placeholder="Type hospital name, city, or EHR (e.g. Epic, MEDITECH)...">
+        <label class="filter-check"><input id="st-funded-only" type="checkbox"> Direct RHTP funded only</label>
         <span id="st-filter-cnt" class="search-count" role="status" aria-live="polite">Showing all 21 hospitals</span>
       </div>
     </div>
     <div tabindex="0" role="region" aria-labelledby="st-hosps" class="tbl-wrap">
       <table>
         <thead><tr><th scope="col">Hospital</th><th scope="col">City</th><th scope="col">Type</th><th scope="col">Beds</th><th scope="col">Primary EHR</th><th scope="col">RHTP Subaward</th></tr></thead>
-        <tbody id="hosp-tbody"><tr><td><a href="/hospital/mobridge-regional-hospital-cah-sd/">Mobridge Regional Hospital - CAH</a></td><td>Mobridge</td><td>Critical Access Hospital</td><td>25</td><td>Oracle Health</td><td>$6.38M</td></tr><tr><td><a href="/hospital/madison-regional-health-system-sd/">Madison Regional Health System</a></td><td>Madison</td><td>Critical Access Hospital</td><td>22</td><td>TruBridge</td><td>$3.50M</td></tr><tr><td><a href="/hospital/brookings-health-system-sd/">Brookings Health System</a></td><td>Brookings</td><td>Rural Acute Hospital</td><td>49</td><td>MEDITECH</td><td>$3.27M</td></tr><tr><td><a href="/hospital/community-memorial-hospital-sd/">Community Memorial Hospital</a></td><td>Redfield</td><td>Critical Access Hospital</td><td>25</td><td>MEDITECH</td><td>$2.89M</td></tr><tr><td><a href="/lookup/?ccn=431335">Huron Regional Medical Center</a></td><td>Huron</td><td>Critical Access Hospital</td><td>25</td><td>Oracle Health</td><td>$2.86M</td></tr><tr><td><a href="/hospital/fall-river-hospital-cah-sd/">Fall River Hospital - CAH</a></td><td>Hot Springs</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>$2.70M</td></tr><tr><td><a href="/hospital/platte-health-center-sd/">Platte Health Center</a></td><td>Platte</td><td>Critical Access Hospital</td><td>17</td><td>MEDITECH</td><td>$2.53M</td></tr><tr><td><a href="/hospital/pioneer-memorial-hospital-cah-sd/">Pioneer Memorial Hospital - CAH</a></td><td>Viborg</td><td>Critical Access Hospital</td><td>12</td><td>Epic</td><td>$2.34M</td></tr><tr><td><a href="/hospital/coteau-des-prairies-health-care-system-sd/">Coteau Des Prairies Health Care System</a></td><td>Sisseton</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>$1.64M</td></tr><tr><td><a href="/hospital/winner-regional-healthcare-center-cah-sd/">Winner Regional Healthcare Center - CAH</a></td><td>Winner</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>$1.15M</td></tr><tr><td><a href="/hospital/bennett-county-hospital-and-nursing-home-cah-sd/">Bennett County Hospital and Nursing Home - CAH</a></td><td>Martin</td><td>Critical Access Hospital</td><td>14</td><td>TruBridge</td><td>$470,402</td></tr><tr><td><a href="/lookup/?ccn=431301">Faulkton Area Medical Center</a></td><td>Faulkton</td><td>Critical Access Hospital</td><td>12</td><td>Oracle Health</td><td>$115,432</td></tr><tr><td><a href="/lookup/?ccn=430098">Pine Ridge IHS Hospital</a></td><td>Pine Ridge</td><td>Rural Acute Hospital</td><td>45</td><td>Indian Health Service</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=430084">Phs Indian Hospital at Rosebud</a></td><td>Rosebud</td><td>Rural Acute Hospital</td><td>35</td><td>Indian Health Service</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431313">Freeman Medical Center - CAH</a></td><td>Freeman</td><td>Critical Access Hospital</td><td>25</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431319">Hans P Peterson Memorial Hospital - CAH</a></td><td>Philip</td><td>Critical Access Hospital</td><td>18</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431309">Community Memorial Hospital</a></td><td>Burke</td><td>Critical Access Hospital</td><td>16</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431315">Wagner Community Memorial Hospital - CAH</a></td><td>Wagner</td><td>Critical Access Hospital</td><td>15</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431318">Bowdle Hospital - CAH</a></td><td>Bowdle</td><td>Critical Access Hospital</td><td>12</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431305">Douglas County Memorial Hospital-CAH</a></td><td>Armour</td><td>Critical Access Hospital</td><td>11</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431383">Eagle Butte Indian Health Service Hospital</a></td><td>Eagle Butte</td><td>Critical Access Hospital</td><td>8</td><td>Indian Health Service</td><td>Eligible</td></tr></tbody>
+        <tbody id="hosp-tbody"><tr data-funded="1"><td><a href="/hospital/mobridge-regional-hospital-cah-sd/">Mobridge Regional Hospital - CAH</a></td><td>Mobridge</td><td>Critical Access Hospital</td><td>25</td><td>Oracle Health</td><td>$6.38M</td></tr><tr data-funded="1"><td><a href="/hospital/madison-regional-health-system-sd/">Madison Regional Health System</a></td><td>Madison</td><td>Critical Access Hospital</td><td>22</td><td>TruBridge</td><td>$3.50M</td></tr><tr data-funded="1"><td><a href="/hospital/brookings-health-system-sd/">Brookings Health System</a></td><td>Brookings</td><td>Rural Acute Hospital</td><td>49</td><td>MEDITECH</td><td>$3.27M</td></tr><tr data-funded="1"><td><a href="/hospital/community-memorial-hospital-sd/">Community Memorial Hospital</a></td><td>Redfield</td><td>Critical Access Hospital</td><td>25</td><td>MEDITECH</td><td>$2.89M</td></tr><tr data-funded="1"><td><a href="/lookup/?ccn=431335">Huron Regional Medical Center</a></td><td>Huron</td><td>Critical Access Hospital</td><td>25</td><td>Oracle Health</td><td>$2.86M</td></tr><tr data-funded="1"><td><a href="/hospital/fall-river-hospital-cah-sd/">Fall River Hospital - CAH</a></td><td>Hot Springs</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>$2.70M</td></tr><tr data-funded="1"><td><a href="/hospital/platte-health-center-sd/">Platte Health Center</a></td><td>Platte</td><td>Critical Access Hospital</td><td>17</td><td>MEDITECH</td><td>$2.53M</td></tr><tr data-funded="1"><td><a href="/hospital/pioneer-memorial-hospital-cah-sd/">Pioneer Memorial Hospital - CAH</a></td><td>Viborg</td><td>Critical Access Hospital</td><td>12</td><td>Epic</td><td>$2.34M</td></tr><tr data-funded="1"><td><a href="/hospital/coteau-des-prairies-health-care-system-sd/">Coteau Des Prairies Health Care System</a></td><td>Sisseton</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>$1.64M</td></tr><tr data-funded="1"><td><a href="/hospital/winner-regional-healthcare-center-cah-sd/">Winner Regional Healthcare Center - CAH</a></td><td>Winner</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>$1.15M</td></tr><tr data-funded="1"><td><a href="/hospital/bennett-county-hospital-and-nursing-home-cah-sd/">Bennett County Hospital and Nursing Home - CAH</a></td><td>Martin</td><td>Critical Access Hospital</td><td>14</td><td>TruBridge</td><td>$470,402</td></tr><tr data-funded="1"><td><a href="/lookup/?ccn=431301">Faulkton Area Medical Center</a></td><td>Faulkton</td><td>Critical Access Hospital</td><td>12</td><td>Oracle Health</td><td>$115,432</td></tr><tr><td><a href="/lookup/?ccn=430098">Pine Ridge IHS Hospital</a></td><td>Pine Ridge</td><td>Rural Acute Hospital</td><td>45</td><td>Indian Health Service</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=430084">PHS Indian Hospital at Rosebud</a></td><td>Rosebud</td><td>Rural Acute Hospital</td><td>35</td><td>Indian Health Service</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431313">Freeman Medical Center - CAH</a></td><td>Freeman</td><td>Critical Access Hospital</td><td>25</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431319">Hans P Peterson Memorial Hospital - CAH</a></td><td>Philip</td><td>Critical Access Hospital</td><td>18</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431309">Community Memorial Hospital</a></td><td>Burke</td><td>Critical Access Hospital</td><td>16</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431315">Wagner Community Memorial Hospital - CAH</a></td><td>Wagner</td><td>Critical Access Hospital</td><td>15</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431318">Bowdle Hospital - CAH</a></td><td>Bowdle</td><td>Critical Access Hospital</td><td>12</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431305">Douglas County Memorial Hospital-CAH</a></td><td>Armour</td><td>Critical Access Hospital</td><td>11</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=431383">Eagle Butte Indian Health Service Hospital</a></td><td>Eagle Butte</td><td>Critical Access Hospital</td><td>8</td><td>Indian Health Service</td><td>Eligible</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -95,12 +96,12 @@
 <section class="sec sec-alt">
   <div class="shell">
     <p class="sec-label">Public IRS Form 990 Outsourced Spend</p>
-    <h2 id="st-990">Largest hospital vendor contracts in South Dakota ($47.4M tracked)</h2>
+    <h2 id="st-990">Largest hospital vendor contracts in South Dakota ($46.5M tracked)</h2>
     <p class="hero-intro muted">Public IRS Form 990 Part VII Section B disclosures (over $100K per contractor) showing common clinical and infrastructure outlays.</p>
     <div tabindex="0" role="region" aria-labelledby="st-990" class="tbl-wrap">
       <table>
         <thead><tr><th scope="col">Hospital</th><th scope="col">External Contractor</th><th scope="col">Service Category</th><th scope="col">Tax Year</th><th scope="col">Reported Spend</th></tr></thead>
-        <tbody><tr><td>Avera Queen of Peace</td><td>Avera Health</td><td>Shared Services</td><td>2024</td><td>$11,993,759</td></tr><tr><td>Mobridge Regional Hospital - CAH</td><td>Kraus-Anderson Construction Company</td><td>Construction Services</td><td>2024</td><td>$8,786,810</td></tr><tr><td>Avera Queen of Peace</td><td>AMN Healthcare Inc</td><td>Contract Labor</td><td>2024</td><td>$3,068,047</td></tr><tr><td>Freeman Medical Center - CAH</td><td>Avera McKennan Hospital</td><td>Physician Services</td><td>2024</td><td>$2,340,279</td></tr><tr><td>Fall River Hospital - CAH</td><td>Hot Springs Emergency Services</td><td>ER Coverage</td><td>2025</td><td>$2,166,619</td></tr><tr><td>Winner Regional Healthcare Center - CAH</td><td>Rock Medical Group</td><td>Contracted Nursing</td><td>2024</td><td>$1,395,935</td></tr><tr><td>Winner Regional Healthcare Center - CAH</td><td>Sanford Health</td><td>Management Fees/Salary Reimb/IT Support</td><td>2024</td><td>$962,177</td></tr><tr><td>Community Memorial Hospital</td><td>Sanford Health</td><td>Management &amp; Other Services</td><td>2025</td><td>$943,469</td></tr></tbody>
+        <tbody><tr><td>Avera Queen of Peace</td><td>Avera Health</td><td>Shared Services</td><td>2024</td><td>$11,993,759</td></tr><tr><td>Mobridge Regional Hospital - CAH</td><td>Kraus-Anderson Construction Company</td><td>Construction Services</td><td>2024</td><td>$8,786,810</td></tr><tr><td>Avera Queen of Peace</td><td>AMN Healthcare Inc</td><td>Contract Labor</td><td>2024</td><td>$3,068,047</td></tr><tr><td>Freeman Medical Center - CAH</td><td>Avera McKennan Hospital</td><td>Physician Services</td><td>2024</td><td>$2,340,279</td></tr><tr><td>Fall River Hospital - CAH</td><td>Hot Springs Emergency Services</td><td>ER Coverage</td><td>2025</td><td>$2,166,619</td></tr><tr><td>Winner Regional Healthcare Center - CAH</td><td>Rock Medical Group</td><td>Contracted Nursing</td><td>2024</td><td>$1,395,935</td></tr><tr><td>Winner Regional Healthcare Center - CAH</td><td>Sanford Health</td><td>Management Fees/Salary Reimbursement &amp; IT Support</td><td>2024</td><td>$962,177</td></tr><tr><td>Community Memorial Hospital</td><td>Sanford Health</td><td>Management &amp; Other Services</td><td>2025</td><td>$943,469</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -116,11 +117,18 @@
   </div>
 </section>
 
+
 <section class="cta-band">
-  <div class="shell">
-    <h2>Request your free South Dakota brief or equipment quote</h2>
-    <p>Send a quick note below for a free public-data four-page brief tailored to your organization, or to compare competing bids on retiring imaging gear.</p>
-    
+  <div class="shell cta-grid">
+    <div class="cta-copy">
+      <h2>Request your free South Dakota brief or equipment quote</h2>
+      <p>Send a quick note below for a free public-data four-page brief tailored to your organization, or to compare competing bids on retiring imaging gear.</p>
+      <address>
+        <a href="mailto:justin@ruralhealthdesk.com?subject=South%20Dakota%20RHTP%20Brief%20Request">justin@ruralhealthdesk.com</a>
+        <a href="tel:+18479891727">(847) 989-1727</a>
+      </address>
+    </div>
+    <div>
     <div class="lead-card" id="request-form">
       <p class="lf-title" id="rhd-south-dakota-h">South Dakota brief or equipment quote ($0 fee)</p>
       <p class="lf-sub">Zero facility fee. No sales pitch and no login required.</p>
@@ -160,16 +168,27 @@
         </div>
         <output class="lf-status" role="status" aria-live="polite"></output>
       </form>
-    </div>
+    </div></div>
   </div>
 </section>
 
 </main>
 <footer class="site-footer">
-  <div class="shell footer-inner">
-    <a class="footer-brand" href="/">Rural Health Desk<span aria-hidden="true">.</span></a>
-    <div class="footer-links"><a href="/">Home</a><a href="/hospitals/">For Hospitals</a><a href="/rhtp/">50-State RHTP</a><a href="/lookup/">Hospital Lookup</a><a href="/equipment/">Equipment Buyback</a><a href="/privacy/">Privacy</a><a href="https://brilliantsalespartners.com/">Public Sector (BSP)</a></div>
-    <p class="copyright">&copy; 2026 Justin Brilliant. Public federal and state datasets only; zero hospital fees.</p>
+  <div class="shell">
+    <div class="footer-top">
+      <a class="footer-brand" href="/">Rural Health Desk<span aria-hidden="true">.</span></a>
+      <div class="footer-links"><a href="/">Home</a><a href="/hospitals/">For Hospitals</a><a href="/rhtp/">50-State RHTP</a><a href="/lookup/">Hospital Lookup</a><a href="/equipment/">Equipment Buyback</a><a href="/privacy/">Privacy</a><a href="https://brilliantsalespartners.com/">Public Sector (BSP)</a></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 Justin Brilliant. Public federal and state datasets only; zero hospital fees.</p>
+      <div class="footer-contact">
+        <a href="mailto:justin@ruralhealthdesk.com?subject=Rural%20Health%20Desk%20Inquiry">justin@ruralhealthdesk.com</a>
+        <span aria-hidden="true">|</span>
+        <a href="tel:+18479891727">(847) 989-1727</a>
+        <span aria-hidden="true">|</span>
+        <span>Glenview, IL</span>
+      </div>
+    </div>
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>

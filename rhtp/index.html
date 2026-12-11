@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#193B30">
-<title>50-State RHTP Funding &amp; Rural Hospital Guides | Rural Health Desk</title>
-<meta name="description" content="50-state Rural Health Transformation Program (RHTP) tracker as of December 2026 with federal allocations, lead agencies, and 1,839 rural hospital benchmarks.">
+<title>50-State RHTP Funding &amp; Hospital Guides | Rural Health Desk</title>
+<meta name="description" content="50-state Rural Health Transformation Program (RHTP) tracker as of December 2026 with federal totals, lead agencies, and 1,839 hospital benchmarks.">
 <meta name="author" content="Justin Brilliant">
 <link rel="canonical" href="https://ruralhealthdesk.com/rhtp/">
-<meta property="og:title" content="50-State RHTP Funding &amp; Rural Hospital Guides | Rural Health Desk">
-<meta property="og:description" content="50-state Rural Health Transformation Program (RHTP) tracker as of December 2026 with federal allocations, lead agencies, and 1,839 rural hospital benchmarks.">
+<meta property="og:title" content="50-State RHTP Funding &amp; Hospital Guides | Rural Health Desk">
+<meta property="og:description" content="50-state Rural Health Transformation Program (RHTP) tracker as of December 2026 with federal totals, lead agencies, and 1,839 hospital benchmarks.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ruralhealthdesk.com/rhtp/">
 <meta property="og:image" content="https://ruralhealthdesk.com/assets/og-card.png">
@@ -24,7 +24,7 @@
 <meta name="google-site-verification" content="Z7hBIf5_K8ElpzdORfXehEKrVz6b_HK7HqtACXQOsw8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7MLEQE8Z16"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-7MLEQE8Z16');</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "50-State RHTP Funding Guides", "url": "https://ruralhealthdesk.com/rhtp/"}</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "50-State RHTP Funding Guides", "url": "https://ruralhealthdesk.com/rhtp/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Rural Health Desk", "item": "https://ruralhealthdesk.com/"}, {"@type": "ListItem", "position": 2, "name": "50-State RHTP Guides", "item": "https://ruralhealthdesk.com/rhtp/"}]}]</script>
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body id="top">
@@ -64,7 +64,7 @@
 <section class="sec sec-alt">
   <div class="shell">
     <p class="sec-label">Verified RHTP-Funded Hospital Directory</p>
-    <h2>80 verified direct RHTP hospital profiles</h2>
+    <h2>81 verified direct RHTP hospital profiles</h2>
     <p class="mt-sm muted">Explore profiles for independent hospitals with verified direct RHTP awards and cost filings. Or search all 1,839 rural hospitals in the interactive lookup.</p>
     <div class="link-row">
       <a class="text-link" href="/hospital/">Browse verified RHTP hospital profiles</a>
@@ -73,12 +73,77 @@
   </div>
 </section>
 
+<section class="cta-band">
+  <div class="shell cta-grid">
+    <div class="cta-copy">
+      <h2>Need a free four-page state or hospital RHTP brief?</h2>
+      <p>Send your hospital name or target states below. Hospital briefs are $0, and partner territories run on an agreed-upon percentage of closed deals.</p>
+      <address>
+        <a href="mailto:justin@ruralhealthdesk.com?subject=50-State%20RHTP%20Brief%20Inquiry">justin@ruralhealthdesk.com</a>
+        <a href="tel:+18479891727">(847) 989-1727</a>
+      </address>
+    </div>
+    <div>
+    <div class="lead-card" id="request-form">
+      <p class="lf-title" id="rhd-rhtp-hub-h">RHTP brief or territory check</p>
+      <p class="lf-sub">Zero hospital fee. Zero partner retainer.</p>
+      <form action="https://rhd-lead-inbox.jbrilliant97.workers.dev/api/lead" method="POST" data-lead-form novalidate aria-labelledby="rhd-rhtp-hub-h">
+        <input type="hidden" name="site" value="rhd">
+        <input type="hidden" name="form_type" value="rhd_rhtp_hub">
+        <input type="hidden" name="page_path" value="/rhtp/">
+        <input type="hidden" name="return_url" value="https://ruralhealthdesk.com/rhtp/">
+        <input type="text" name="_hp" class="hp-field" tabindex="-1" aria-hidden="true" autocomplete="off">
+        <div class="lf-grid">
+          <div class="lf-field">
+            <label for="rhd-rhtp-hub-org">Hospital or healthcare company <span aria-hidden="true">*</span></label>
+            <input id="rhd-rhtp-hub-org" name="organization" type="text" autocomplete="organization" maxlength="160" required aria-invalid="false" data-error="rhd-rhtp-hub-org-err">
+            <span id="rhd-rhtp-hub-org-err" class="lf-err">Please enter your organization name.</span>
+          </div>
+          <div class="lf-field">
+            <label for="rhd-rhtp-hub-email">Work email <span aria-hidden="true">*</span></label>
+            <input id="rhd-rhtp-hub-email" name="email" type="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="160" required aria-invalid="false" data-error="rhd-rhtp-hub-email-err">
+            <span id="rhd-rhtp-hub-email-err" class="lf-err">Please enter a valid work email address.</span>
+          </div>
+          <div class="lf-field">
+            <label for="rhd-rhtp-hub-name">Your name (optional)</label>
+            <input id="rhd-rhtp-hub-name" name="contact_name" type="text" autocomplete="name" maxlength="120" aria-invalid="false">
+          </div>
+          <div class="lf-field">
+            <label for="rhd-rhtp-hub-phone">Phone (optional)</label>
+            <input id="rhd-rhtp-hub-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40" aria-invalid="false">
+          </div>
+          <div class="lf-field lf-full">
+            <label for="rhd-rhtp-hub-notes">State or hospital name (optional)</label>
+            <textarea id="rhd-rhtp-hub-notes" name="notes" rows="2" maxlength="600" placeholder="e.g., Critical Access Hospital brief in KS, or partner territory check across IA/NE" aria-invalid="false"></textarea>
+          </div>
+        </div>
+        <div class="lf-actions">
+          <button type="submit" class="btn btn-wheat lf-btn">Send Request</button>
+          <a class="lf-alt" href="mailto:justin@ruralhealthdesk.com?subject=50-State%20RHTP%20Brief%20Inquiry">Prefer email? Open your email app</a>
+        </div>
+        <output class="lf-status" role="status" aria-live="polite"></output>
+      </form>
+    </div></div>
+  </div>
+</section>
+
 </main>
 <footer class="site-footer">
-  <div class="shell footer-inner">
-    <a class="footer-brand" href="/">Rural Health Desk<span aria-hidden="true">.</span></a>
-    <div class="footer-links"><a href="/">Home</a><a href="/hospitals/">For Hospitals</a><a href="/rhtp/">50-State RHTP</a><a href="/lookup/">Hospital Lookup</a><a href="/equipment/">Equipment Buyback</a><a href="/privacy/">Privacy</a><a href="https://brilliantsalespartners.com/">Public Sector (BSP)</a></div>
-    <p class="copyright">&copy; 2026 Justin Brilliant. Public federal and state datasets only; zero hospital fees.</p>
+  <div class="shell">
+    <div class="footer-top">
+      <a class="footer-brand" href="/">Rural Health Desk<span aria-hidden="true">.</span></a>
+      <div class="footer-links"><a href="/">Home</a><a href="/hospitals/">For Hospitals</a><a href="/rhtp/">50-State RHTP</a><a href="/lookup/">Hospital Lookup</a><a href="/equipment/">Equipment Buyback</a><a href="/privacy/">Privacy</a><a href="https://brilliantsalespartners.com/">Public Sector (BSP)</a></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 Justin Brilliant. Public federal and state datasets only; zero hospital fees.</p>
+      <div class="footer-contact">
+        <a href="mailto:justin@ruralhealthdesk.com?subject=Rural%20Health%20Desk%20Inquiry">justin@ruralhealthdesk.com</a>
+        <span aria-hidden="true">|</span>
+        <a href="tel:+18479891727">(847) 989-1727</a>
+        <span aria-hidden="true">|</span>
+        <span>Glenview, IL</span>
+      </div>
+    </div>
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>

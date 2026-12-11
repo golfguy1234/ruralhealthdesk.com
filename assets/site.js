@@ -10,12 +10,23 @@ if(header&&inner&&menu){
     if(!narrow){
       menu.removeAttribute('popover');
       menu.classList.remove('is-open');
+      if(menuBtn&&!hasPopover){menuBtn.setAttribute('aria-expanded','false');}
     }else{
       if(hasPopover){menu.setAttribute('popover','auto');}
     }
   };
   if(menuBtn&&!hasPopover){
-    menuBtn.addEventListener('click',function(){menu.classList.toggle('is-open');});
+    menuBtn.setAttribute('aria-expanded','false');
+    menuBtn.addEventListener('click',function(){
+      var open=menu.classList.toggle('is-open');
+      menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    });
+    document.addEventListener('keydown',function(e){
+      if(e.key==='Escape'&&menu.classList.contains('is-open')){
+        menu.classList.remove('is-open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
   }
   window.addEventListener('resize',syncNav);
   syncNav();
@@ -27,25 +38,30 @@ document.addEventListener('click',function(e){
   }
 });
 document.querySelectorAll('[data-table-filter]').forEach(function(inp){
-  var tb=document.querySelector(inp.getAttribute('data-table-filter'));
+  var sel=inp.getAttribute('data-table-filter');
+  var tb=document.querySelector(sel);
   var out=document.querySelector(inp.getAttribute('data-filter-status'));
   var noun=inp.getAttribute('data-filter-noun')||'rows';
+  var flagSel=inp.getAttribute('data-filter-flag');
+  var flagEl=flagSel?document.querySelector(flagSel):null;
   if(!tb)return;
   var rows=Array.prototype.slice.call(tb.querySelectorAll('tr'));
   var total=rows.length;
   var run=function(){
     var q=(inp.value||'').trim().toLowerCase();
+    var onlyFlag=!!(flagEl&&flagEl.checked);
     var shown=0;
     rows.forEach(function(tr){
       var txt=(tr.textContent||'').toLowerCase();
-      var ok=(!q)||txt.indexOf(q)!==-1;
+      var ok=((!q)||txt.indexOf(q)!==-1)&&((!onlyFlag)||tr.getAttribute('data-funded')==='1');
       tr.hidden=!ok;
       if(ok)shown++;
     });
-    if(out){out.textContent=q?('Showing '+shown+' of '+total+' '+noun):('Showing all '+total+' '+noun);}
+    if(out){out.textContent=(q||onlyFlag)?('Showing '+shown+' of '+total+' '+noun):('Showing all '+total+' '+noun);}
   };
   inp.addEventListener('input',run);
   inp.addEventListener('search',run);
+  if(flagEl){flagEl.addEventListener('change',run);}
 });
 var forms=document.querySelectorAll('form[data-lead-form]');
 if(!forms.length)return;

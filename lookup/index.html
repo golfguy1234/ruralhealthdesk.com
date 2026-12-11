@@ -24,6 +24,7 @@
 <meta name="google-site-verification" content="Z7hBIf5_K8ElpzdORfXehEKrVz6b_HK7HqtACXQOsw8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7MLEQE8Z16"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-7MLEQE8Z16');</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Rural Health Desk 50-State Hospital Benchmark Lookup", "url": "https://ruralhealthdesk.com/lookup/", "applicationCategory": "BusinessApplication", "operatingSystem": "All", "description": "Free zero-login lookup of 1,839 rural hospitals across all 50 states using public CMS HCRIS, ONC CHPL, HRSA, and state RHTP records."}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Rural Health Desk", "item": "https://ruralhealthdesk.com/"}, {"@type": "ListItem", "position": 2, "name": "Hospital Lookup", "item": "https://ruralhealthdesk.com/lookup/"}]}]</script>
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body id="top">
@@ -52,9 +53,20 @@
   <div class="shell">
     <search>
       <div class="lookup-bar">
-        <input id="rhdQ" type="search" placeholder="Search hospital name, city, or 6-digit CCN..." aria-label="Search rural hospital" autocorrect="off" autocapitalize="none" spellcheck="false">
+        <input id="rhdQ" type="search" placeholder="Hospital name, city, or CCN..." aria-label="Search rural hospital" autocorrect="off" autocapitalize="none" spellcheck="false">
         <select id="rhdSt" aria-label="Filter by state"><option value="">All 50 States</option></select>
-        <label><input id="rhdInd" type="checkbox" checked> Independent only</label>
+        <select id="rhdEhr" aria-label="Filter by certified EHR"><option value="">All EHRs</option></select>
+        <select id="rhdSort" aria-label="Sort matching hospitals">
+          <option value="rhtp">Sort: RHTP Subaward</option>
+          <option value="margin">Sort: Lowest Margin</option>
+          <option value="cash">Sort: Lowest Cash Days</option>
+          <option value="beds">Sort: Most Beds</option>
+          <option value="name">Sort: Name (A-Z)</option>
+        </select>
+        <div class="lookup-toggles">
+          <label><input id="rhdInd" type="checkbox" checked> Independent only</label>
+          <label><input id="rhdFunded" type="checkbox"> Direct RHTP funded only</label>
+        </div>
       </div>
     </search>
 
@@ -75,10 +87,21 @@
 
 </main>
 <footer class="site-footer">
-  <div class="shell footer-inner">
-    <a class="footer-brand" href="/">Rural Health Desk<span aria-hidden="true">.</span></a>
-    <div class="footer-links"><a href="/">Home</a><a href="/hospitals/">For Hospitals</a><a href="/rhtp/">50-State RHTP</a><a href="/lookup/">Hospital Lookup</a><a href="/equipment/">Equipment Buyback</a><a href="/privacy/">Privacy</a><a href="https://brilliantsalespartners.com/">Public Sector (BSP)</a></div>
-    <p class="copyright">&copy; 2026 Justin Brilliant. Public federal and state datasets only; zero hospital fees.</p>
+  <div class="shell">
+    <div class="footer-top">
+      <a class="footer-brand" href="/">Rural Health Desk<span aria-hidden="true">.</span></a>
+      <div class="footer-links"><a href="/">Home</a><a href="/hospitals/">For Hospitals</a><a href="/rhtp/">50-State RHTP</a><a href="/lookup/">Hospital Lookup</a><a href="/equipment/">Equipment Buyback</a><a href="/privacy/">Privacy</a><a href="https://brilliantsalespartners.com/">Public Sector (BSP)</a></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 Justin Brilliant. Public federal and state datasets only; zero hospital fees.</p>
+      <div class="footer-contact">
+        <a href="mailto:justin@ruralhealthdesk.com?subject=Rural%20Health%20Desk%20Inquiry">justin@ruralhealthdesk.com</a>
+        <span aria-hidden="true">|</span>
+        <a href="tel:+18479891727">(847) 989-1727</a>
+        <span aria-hidden="true">|</span>
+        <span>Glenview, IL</span>
+      </div>
+    </div>
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>
@@ -92,7 +115,10 @@
 
   var qEl=document.getElementById('rhdQ');
   var stEl=document.getElementById('rhdSt');
+  var ehrEl=document.getElementById('rhdEhr');
+  var sortEl=document.getElementById('rhdSort');
   var indEl=document.getElementById('rhdInd');
+  var fundEl=document.getElementById('rhdFunded');
   var listEl=document.getElementById('rhdList');
   var cntEl=document.getElementById('rhdCount');
   var titleEl=document.getElementById('rhdTitle');
@@ -105,8 +131,9 @@
     if(txt!==undefined&&txt!==null)n.textContent=String(txt);
     return n;
   }
+  function slugify(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}
   function fmtPct(v){return (v===null||v===undefined)?'Unreported':Number(v).toFixed(1)+'%';}
-  function fmtDays(v){return (v===null||v===undefined)?'Unreported':Math.round(Number(v))+' days';}
+  function fmtDays(v){if(v===null||v===undefined)return 'Unreported';var n=Math.round(Number(v));return n.toLocaleString()+(n===1?' day':' days');}
   function fmtUsd(v){var n=Number(v||0);return n?'$'+Math.round(n).toLocaleString():'Eligible (state pool)';}
 
   function renderDetail(h){
@@ -179,21 +206,46 @@
       }
     });
     actRow.appendChild(copyBtn);
+    if(st&&st.name){
+      var stLink=el('a','button button-line','Open '+st.name+' RHTP Guide');
+      stLink.href='/rhtp/'+slugify(st.name)+'/';
+      actRow.appendChild(stLink);
+    }
     bodyEl.appendChild(actRow);
   }
 
   function renderList(){
     var q=(qEl.value||'').trim().toLowerCase();
     var st=stEl.value||'';
+    var ehr=ehrEl?ehrEl.value:'';
+    var sortBy=sortEl?sortEl.value:'rhtp';
     var indOnly=!!indEl.checked;
+    var fundOnly=!!(fundEl&&fundEl.checked);
     var matches=hospitals.filter(function(h){
       if(indOnly&&!h.ind)return false;
+      if(fundOnly&&!(Number(h.rhtp_usd||0)>0))return false;
       if(st&&h.state!==st)return false;
+      if(ehr&&(h.ehr||'')!==ehr)return false;
       if(q){
-        var hay=(h.name+' '+h.city+' '+h.county+' '+h.state+' '+h.ccn).toLowerCase();
+        var hay=(h.name+' '+h.city+' '+h.county+' '+h.state+' '+h.ccn+' '+(h.ehr||'')).toLowerCase();
         if(hay.indexOf(q)===-1)return false;
       }
       return true;
+    });
+    matches.sort(function(a,b){
+      if(sortBy==='margin'){
+        var am=(a.margin===null||a.margin===undefined)?999:Number(a.margin);
+        var bm=(b.margin===null||b.margin===undefined)?999:Number(b.margin);
+        return am-bm;
+      }
+      if(sortBy==='cash'){
+        var ac=(a.cash===null||a.cash===undefined)?99999:Number(a.cash);
+        var bc=(b.cash===null||b.cash===undefined)?99999:Number(b.cash);
+        return ac-bc;
+      }
+      if(sortBy==='beds')return (Number(b.beds||0)-Number(a.beds||0));
+      if(sortBy==='name')return String(a.name||'').localeCompare(String(b.name||''));
+      return (Number(b.rhtp_usd||0)-Number(a.rhtp_usd||0))||(Number(b.beds||0)-Number(a.beds||0));
     });
     cntEl.textContent=matches.length.toLocaleString()+' matching rural hospitals (showing top '+Math.min(matches.length,80)+')';
     listEl.textContent='';
@@ -240,6 +292,15 @@
       opt.value=code;
       stEl.appendChild(opt);
     });
+    if(ehrEl){
+      var ehrCounts={};
+      hospitals.forEach(function(h){if(h.ehr)ehrCounts[h.ehr]=(ehrCounts[h.ehr]||0)+1;});
+      Object.keys(ehrCounts).sort(function(a,b){return ehrCounts[b]-ehrCounts[a];}).slice(0,12).forEach(function(ev){
+        var o=el('option','',ev+' ('+ehrCounts[ev]+')');
+        o.value=ev;
+        ehrEl.appendChild(o);
+      });
+    }
     if(deepCcn){
       var found=hospitals.find(function(h){return h.ccn===deepCcn;});
       if(found){
@@ -257,7 +318,10 @@
 
   qEl.addEventListener('input',renderList);
   stEl.addEventListener('change',renderList);
+  if(ehrEl)ehrEl.addEventListener('change',renderList);
+  if(sortEl)sortEl.addEventListener('change',renderList);
   indEl.addEventListener('change',renderList);
+  if(fundEl)fundEl.addEventListener('change',renderList);
 })();
 </script>
 </body>

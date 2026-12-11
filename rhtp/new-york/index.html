@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#193B30">
-<title>New York RHTP Funding &amp; Rural Health Guide | Rural Health Desk</title>
+<title>New York RHTP &amp; Rural Hospital Guide | Rural Health Desk</title>
 <meta name="description" content="New York RHTP funding tracker as of December 2026: $419.8M federal allocation, 100.0% unspent, lead agency, and 28 rural hospitals.">
 <meta name="author" content="Justin Brilliant">
 <link rel="canonical" href="https://ruralhealthdesk.com/rhtp/new-york/">
-<meta property="og:title" content="New York RHTP Funding &amp; Rural Health Guide | Rural Health Desk">
+<meta property="og:title" content="New York RHTP &amp; Rural Hospital Guide | Rural Health Desk">
 <meta property="og:description" content="New York RHTP funding tracker as of December 2026: $419.8M federal allocation, 100.0% unspent, lead agency, and 28 rural hospitals.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ruralhealthdesk.com/rhtp/new-york/">
@@ -24,7 +24,7 @@
 <meta name="google-site-verification" content="Z7hBIf5_K8ElpzdORfXehEKrVz6b_HK7HqtACXQOsw8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7MLEQE8Z16"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-7MLEQE8Z16');</script>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "New York RHTP Funding & Rural Health Guide", "url": "https://ruralhealthdesk.com/rhtp/new-york/", "description": "New York RHTP funding tracker as of December 2026: $419.8M federal allocation, 100.0% unspent, lead agency, and 28 rural hospitals."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much federal RHTP funding is allocated to New York?", "acceptedAnswer": {"@type": "Answer", "text": "USAspending records as of December 2026 show $419.8M obligated for New York under the Rural Health Transformation Program, with roughly 100.0% unspent ahead of 2027-07-31."}}, {"@type": "Question", "name": "Who administers RHTP funding in New York?", "acceptedAnswer": {"@type": "Answer", "text": "Primary coordination runs through New York NYSDOH. Independent rural hospitals can request a free custom 4-page RHTP brief straight from Rural Health Desk."}}, {"@type": "Question", "name": "Can New York hospitals recover funds from retiring imaging systems?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I gather competing written bids for New York hospitals from vetted national wholesale buyers who coordinate de-installation, HIPAA sanitization, and direct payment at zero hospital fee."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "New York RHTP Funding & Rural Health Guide", "url": "https://ruralhealthdesk.com/rhtp/new-york/", "description": "New York RHTP funding tracker as of December 2026: $419.8M federal allocation, 100.0% unspent, lead agency, and 28 rural hospitals."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much federal RHTP funding is allocated to New York?", "acceptedAnswer": {"@type": "Answer", "text": "USAspending records as of December 2026 show $419.8M obligated for New York under the Rural Health Transformation Program, with roughly 100.0% unspent ahead of 2027-07-31."}}, {"@type": "Question", "name": "Who administers RHTP funding in New York?", "acceptedAnswer": {"@type": "Answer", "text": "Primary coordination runs through New York NYSDOH. Independent rural hospitals can request a free custom 4-page RHTP brief straight from Rural Health Desk."}}, {"@type": "Question", "name": "Can New York hospitals recover funds from retiring imaging systems?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I gather competing written bids for New York hospitals from vetted national wholesale buyers who coordinate de-installation, HIPAA sanitization, and direct payment at zero hospital fee."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Rural Health Desk", "item": "https://ruralhealthdesk.com/"}, {"@type": "ListItem", "position": 2, "name": "50-State RHTP", "item": "https://ruralhealthdesk.com/rhtp/"}, {"@type": "ListItem", "position": 3, "name": "New York", "item": "https://ruralhealthdesk.com/rhtp/new-york/"}]}]</script>
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body id="top">
@@ -79,14 +79,15 @@
     <div class="search-bar">
       <label for="st-filter">Filter hospitals in New York by name, city, or EHR</label>
       <div class="search-row">
-        <input id="st-filter" type="search" data-table-filter="#hosp-tbody" data-filter-status="#st-filter-cnt" data-filter-noun="hospitals" placeholder="Type hospital name, city, or EHR (e.g. Epic, MEDITECH)...">
+        <input id="st-filter" type="search" data-table-filter="#hosp-tbody" data-filter-status="#st-filter-cnt" data-filter-noun="hospitals" data-filter-flag="#st-funded-only" placeholder="Type hospital name, city, or EHR (e.g. Epic, MEDITECH)...">
+        <label class="filter-check"><input id="st-funded-only" type="checkbox"> Direct RHTP funded only</label>
         <span id="st-filter-cnt" class="search-count" role="status" aria-live="polite">Showing all 17 hospitals</span>
       </div>
     </div>
     <div tabindex="0" role="region" aria-labelledby="st-hosps" class="tbl-wrap">
       <table>
         <thead><tr><th scope="col">Hospital</th><th scope="col">City</th><th scope="col">Type</th><th scope="col">Beds</th><th scope="col">Primary EHR</th><th scope="col">RHTP Subaward</th></tr></thead>
-        <tbody id="hosp-tbody"><tr><td><a href="/lookup/?ccn=331310">Ellenville Regional Hospital</a></td><td>Ellenville</td><td>Critical Access Hospital</td><td>25</td><td>athenahealth</td><td>$500,000</td></tr><tr><td><a href="/lookup/?ccn=330033">Chenango Memorial Hospital</a></td><td>Norwich</td><td>Rural Acute Hospital</td><td>58</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=330276">Nathan Littauer Hospital</a></td><td>Gloversville</td><td>Rural Acute Hospital</td><td>57</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=330096">Jones Memorial Hospital</a></td><td>Wellsville</td><td>Rural Acute Hospital</td><td>49</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331318">Carthage Area Hospital, Inc.</a></td><td>Carthage</td><td>Critical Access Hospital</td><td>25</td><td>TruBridge</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331316">Community Memorial Hospital, Inc.</a></td><td>Hamilton</td><td>Critical Access Hospital</td><td>25</td><td>Oracle Health</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331312">Delaware Valley Hospital, Inc.</a></td><td>Walton</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331315">Gouverneur Hospital</a></td><td>Gouverneur</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331317">Lewis County General Hospital</a></td><td>Lowville</td><td>Critical Access Hospital</td><td>25</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331319">Medina Memorial Hospital</a></td><td>Medina</td><td>Critical Access Hospital</td><td>25</td><td>TruBridge</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331309">River Hospital Clinics</a></td><td>Alexandria Bay</td><td>Critical Access Hospital</td><td>25</td><td>Unreported</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331322">Slhs Massena, Inc.</a></td><td>Massena</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331314">Soldiers and Sailors Memorial Hospital of Yates</a></td><td>Penn Yan</td><td>Critical Access Hospital</td><td>25</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331301">Cuba Memorial Hospital, Inc.</a></td><td>Cuba</td><td>Critical Access Hospital</td><td>20</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331303">Garnet Health Medical Center Catskills</a></td><td>Callicoon</td><td>Critical Access Hospital</td><td>15</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=330151">St. James Hospital</a></td><td>Hornell</td><td>Rural Acute Hospital</td><td>15</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331324">Carthage Area Hospital, Inc.</a></td><td>Ogdensburg</td><td>Critical Access Hospital</td><td>Unreported</td><td>Unreported</td><td>Eligible</td></tr></tbody>
+        <tbody id="hosp-tbody"><tr data-funded="1"><td><a href="/lookup/?ccn=331310">Ellenville Regional Hospital</a></td><td>Ellenville</td><td>Critical Access Hospital</td><td>25</td><td>athenahealth</td><td>$500,000</td></tr><tr><td><a href="/lookup/?ccn=330033">Chenango Memorial Hospital</a></td><td>Norwich</td><td>Rural Acute Hospital</td><td>58</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=330276">Nathan Littauer Hospital</a></td><td>Gloversville</td><td>Rural Acute Hospital</td><td>57</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=330096">Jones Memorial Hospital</a></td><td>Wellsville</td><td>Rural Acute Hospital</td><td>49</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331318">Carthage Area Hospital, Inc.</a></td><td>Carthage</td><td>Critical Access Hospital</td><td>25</td><td>TruBridge</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331316">Community Memorial Hospital, Inc.</a></td><td>Hamilton</td><td>Critical Access Hospital</td><td>25</td><td>Oracle Health</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331312">Delaware Valley Hospital, Inc.</a></td><td>Walton</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331315">Gouverneur Hospital</a></td><td>Gouverneur</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331317">Lewis County General Hospital</a></td><td>Lowville</td><td>Critical Access Hospital</td><td>25</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331319">Medina Memorial Hospital</a></td><td>Medina</td><td>Critical Access Hospital</td><td>25</td><td>TruBridge</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331309">River Hospital Clinics</a></td><td>Alexandria Bay</td><td>Critical Access Hospital</td><td>25</td><td>Unreported</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331322">SLHS Massena, Inc.</a></td><td>Massena</td><td>Critical Access Hospital</td><td>25</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331314">Soldiers and Sailors Memorial Hospital of Yates</a></td><td>Penn Yan</td><td>Critical Access Hospital</td><td>25</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331301">Cuba Memorial Hospital, Inc.</a></td><td>Cuba</td><td>Critical Access Hospital</td><td>20</td><td>MEDITECH</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331303">Garnet Health Medical Center Catskills</a></td><td>Callicoon</td><td>Critical Access Hospital</td><td>15</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=330151">St. James Hospital</a></td><td>Hornell</td><td>Rural Acute Hospital</td><td>15</td><td>Epic</td><td>Eligible</td></tr><tr><td><a href="/lookup/?ccn=331324">Carthage Area Hospital, Inc.</a></td><td>Ogdensburg</td><td>Critical Access Hospital</td><td>Unreported</td><td>Unreported</td><td>Eligible</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -95,12 +96,12 @@
 <section class="sec sec-alt">
   <div class="shell">
     <p class="sec-label">Public IRS Form 990 Outsourced Spend</p>
-    <h2 id="st-990">Largest hospital vendor contracts in New York ($112.7M tracked)</h2>
+    <h2 id="st-990">Largest hospital vendor contracts in New York ($95.9M tracked)</h2>
     <p class="hero-intro muted">Public IRS Form 990 Part VII Section B disclosures (over $100K per contractor) showing common clinical and infrastructure outlays.</p>
     <div tabindex="0" role="region" aria-labelledby="st-990" class="tbl-wrap">
       <table>
         <thead><tr><th scope="col">Hospital</th><th scope="col">External Contractor</th><th scope="col">Service Category</th><th scope="col">Tax Year</th><th scope="col">Reported Spend</th></tr></thead>
-        <tbody><tr><td>Corning Hospital</td><td>The Guthrie Clinic</td><td>Management</td><td>2024</td><td>$19,761,038</td></tr><tr><td>Carthage Area Hospital, Inc.</td><td>Claxton-Hepburn Medical Center</td><td>Contracted Healthcare Workers</td><td>2024</td><td>$7,919,419</td></tr><tr><td>Carthage Area Hospital, Inc.</td><td>Claxton-Hepburn Medical Center</td><td>Contracted Healthcare Workers</td><td>2024</td><td>$7,919,419</td></tr><tr><td>Garnet Health Medical Center Catskills</td><td>Garnet Health Doctors PC</td><td>Physicians</td><td>2024</td><td>$5,597,925</td></tr><tr><td>Brooks-TLC Hospital System, Inc.</td><td>Trusted Managed Services LLC</td><td>Staffing Agency</td><td>2024</td><td>$5,357,753</td></tr><tr><td>Delaware Valley Hospital, Inc.</td><td>United Medical Associates</td><td>Physician Services</td><td>2024</td><td>$5,295,332</td></tr><tr><td>Aurelia Osborn Fox Memorial Hospital</td><td>Davin Healthcare Workforce Solutions</td><td>Agency Staffing</td><td>2024</td><td>$3,798,921</td></tr><tr><td>Garnet Health Medical Center Catskills</td><td>Restorixhealth Inc.</td><td>Wound Care Services</td><td>2024</td><td>$3,076,752</td></tr></tbody>
+        <tbody><tr><td>Corning Hospital</td><td>The Guthrie Clinic</td><td>Management</td><td>2024</td><td>$19,761,038</td></tr><tr><td>Carthage Area Hospital, Inc.</td><td>Claxton-Hepburn Medical Center</td><td>Contracted Healthcare Workers</td><td>2024</td><td>$7,919,419</td></tr><tr><td>Garnet Health Medical Center Catskills</td><td>Garnet Health Doctors PC</td><td>Physicians</td><td>2024</td><td>$5,597,925</td></tr><tr><td>Brooks-TLC Hospital System, Inc.</td><td>Trusted Managed Services LLC</td><td>Staffing Agency</td><td>2024</td><td>$5,357,753</td></tr><tr><td>Delaware Valley Hospital, Inc.</td><td>United Medical Associates</td><td>Physician Services</td><td>2024</td><td>$5,295,332</td></tr><tr><td>Aurelia Osborn Fox Memorial Hospital</td><td>Davin Healthcare Workforce Solutions</td><td>Agency Staffing</td><td>2024</td><td>$3,798,921</td></tr><tr><td>Garnet Health Medical Center Catskills</td><td>RestorixHealth Inc.</td><td>Wound Care Services</td><td>2024</td><td>$3,076,752</td></tr><tr><td>Carthage Area Hospital, Inc.</td><td>Delphi Hospitalist Services</td><td>Contracted Healthcare Workers</td><td>2024</td><td>$3,030,479</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -116,11 +117,18 @@
   </div>
 </section>
 
+
 <section class="cta-band">
-  <div class="shell">
-    <h2>Request your free New York brief or equipment quote</h2>
-    <p>Send a quick note below for a free public-data four-page brief tailored to your organization, or to compare competing bids on retiring imaging gear.</p>
-    
+  <div class="shell cta-grid">
+    <div class="cta-copy">
+      <h2>Request your free New York brief or equipment quote</h2>
+      <p>Send a quick note below for a free public-data four-page brief tailored to your organization, or to compare competing bids on retiring imaging gear.</p>
+      <address>
+        <a href="mailto:justin@ruralhealthdesk.com?subject=New%20York%20RHTP%20Brief%20Request">justin@ruralhealthdesk.com</a>
+        <a href="tel:+18479891727">(847) 989-1727</a>
+      </address>
+    </div>
+    <div>
     <div class="lead-card" id="request-form">
       <p class="lf-title" id="rhd-new-york-h">New York brief or equipment quote ($0 fee)</p>
       <p class="lf-sub">Zero facility fee. No sales pitch and no login required.</p>
@@ -160,16 +168,27 @@
         </div>
         <output class="lf-status" role="status" aria-live="polite"></output>
       </form>
-    </div>
+    </div></div>
   </div>
 </section>
 
 </main>
 <footer class="site-footer">
-  <div class="shell footer-inner">
-    <a class="footer-brand" href="/">Rural Health Desk<span aria-hidden="true">.</span></a>
-    <div class="footer-links"><a href="/">Home</a><a href="/hospitals/">For Hospitals</a><a href="/rhtp/">50-State RHTP</a><a href="/lookup/">Hospital Lookup</a><a href="/equipment/">Equipment Buyback</a><a href="/privacy/">Privacy</a><a href="https://brilliantsalespartners.com/">Public Sector (BSP)</a></div>
-    <p class="copyright">&copy; 2026 Justin Brilliant. Public federal and state datasets only; zero hospital fees.</p>
+  <div class="shell">
+    <div class="footer-top">
+      <a class="footer-brand" href="/">Rural Health Desk<span aria-hidden="true">.</span></a>
+      <div class="footer-links"><a href="/">Home</a><a href="/hospitals/">For Hospitals</a><a href="/rhtp/">50-State RHTP</a><a href="/lookup/">Hospital Lookup</a><a href="/equipment/">Equipment Buyback</a><a href="/privacy/">Privacy</a><a href="https://brilliantsalespartners.com/">Public Sector (BSP)</a></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 Justin Brilliant. Public federal and state datasets only; zero hospital fees.</p>
+      <div class="footer-contact">
+        <a href="mailto:justin@ruralhealthdesk.com?subject=Rural%20Health%20Desk%20Inquiry">justin@ruralhealthdesk.com</a>
+        <span aria-hidden="true">|</span>
+        <a href="tel:+18479891727">(847) 989-1727</a>
+        <span aria-hidden="true">|</span>
+        <span>Glenview, IL</span>
+      </div>
+    </div>
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>
