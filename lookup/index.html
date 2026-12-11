@@ -208,7 +208,7 @@
 
     var rBox=el('div','box');
     rBox.appendChild(el('strong','',(st.name||h.state)+' RHTP Status'));
-    rBox.appendChild(el('div','','Lead Agency: '+(st.lead_agency||'State Office of Rural Health')+' | Spend Window: '+(st.deadline||'2027-09-30')));
+    rBox.appendChild(el('div','','Lead Agency: '+(st.lead_agency||'State Office of Rural Health')+' | Spend Window: '+(st.deadline||'September 30, 2027')));
     if(st.focus)rBox.appendChild(el('div','','Focus: '+st.focus));
     if(st.rules)rBox.appendChild(el('div','','Allowability Rules: '+st.rules));
     bodyEl.appendChild(rBox);
