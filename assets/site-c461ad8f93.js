@@ -1,4 +1,44 @@
 (function(){
+var ATTR_KEY='desk_ft_attr_v1';
+var AI_HOSTS=['chatgpt.com','perplexity.ai','claude.ai','gemini.google.com','copilot.microsoft.com'];
+var cleanAttr=function(v,maxLen){
+  return String(v||'').replace(/[\r\n\t]+/g,' ').trim().slice(0,maxLen||120);
+};
+var classifyReferrer=function(refStr){
+  var raw=cleanAttr(refStr,300);
+  if(!raw)return 'Direct';
+  var host='';
+  try{host=(new URL(raw)).hostname.toLowerCase();}catch(e){return 'Referral';}
+  if(!host)return 'Direct';
+  try{if(location.hostname&&host===String(location.hostname).toLowerCase())return 'Direct';}catch(e){}
+  for(var i=0;i<AI_HOSTS.length;i++){
+    var ah=AI_HOSTS[i];
+    if(host===ah||host.slice(-(ah.length+1))==='.'+ah)return 'AI Search';
+  }
+  if(/(?:^|\.)google\./.test(host)||/(?:^|\.)bing\./.test(host)||/(?:^|\.)duckduckgo\./.test(host))return 'Organic Search';
+  return 'Referral';
+};
+var getFirstTouch=function(){
+  try{
+    var saved=window.sessionStorage?window.sessionStorage.getItem(ATTR_KEY):null;
+    if(saved){
+      var parsed=JSON.parse(saved);
+      if(parsed&&typeof parsed==='object'&&parsed.landing_page&&parsed.referrer_channel)return parsed;
+    }
+  }catch(e){}
+  var sp=null;
+  try{sp=new URLSearchParams(location.search||'');}catch(e){}
+  var attr={
+    landing_page:cleanAttr(location.pathname||'/',180)||'/',
+    referrer_channel:classifyReferrer(document.referrer||''),
+    utm_source:cleanAttr(sp?sp.get('utm_source'):'',80),
+    utm_medium:cleanAttr(sp?sp.get('utm_medium'):'',80),
+    utm_campaign:cleanAttr(sp?sp.get('utm_campaign'):'',100)
+  };
+  try{if(window.sessionStorage)window.sessionStorage.setItem(ATTR_KEY,JSON.stringify(attr));}catch(e){}
+  return attr;
+};
+var firstTouch=getFirstTouch();
 var header=document.querySelector('.site-header');
 var inner=header?header.querySelector('.header-inner'):null;
 var menu=document.getElementById('site-menu');
@@ -43,7 +83,7 @@ document.addEventListener('click',function(e){
   }
   var a=e.target&&e.target.closest?e.target.closest('a[href^="mailto:"]'):null;
   if(a&&typeof window.gtag==='function'){
-    window.gtag('event','quote_cta_click',{event_category:'lead',page_path:location.pathname,link_label:(a.textContent||'').trim().slice(0,60)});
+    window.gtag('event','quote_cta_click',{event_category:'lead',page_path:location.pathname,link_label:(a.textContent||'').trim().slice(0,60),landing_page:firstTouch.landing_page,referrer_channel:firstTouch.referrer_channel});
   }
 });
 document.querySelectorAll('[data-grid-filter]').forEach(function(inp){
@@ -200,6 +240,12 @@ forms.forEach(function(form){
     var fd=new FormData(form);
     var payload={};
     fd.forEach(function(v,k){payload[k]=String(v);});
+    var attr=getFirstTouch();
+    payload.landing_page=attr.landing_page||location.pathname||'/';
+    payload.referrer_channel=attr.referrer_channel||'Direct';
+    payload.utm_source=attr.utm_source||'';
+    payload.utm_medium=attr.utm_medium||'';
+    payload.utm_campaign=attr.utm_campaign||'';
     fetch(form.action,{
       method:'POST',
       headers:{'Content-Type':'application/json','Accept':'application/json'},
@@ -207,7 +253,14 @@ forms.forEach(function(form){
     }).then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});}).then(function(res){
       if(res.ok&&res.j&&res.j.ok){
         if(out){out.classList.remove('is-err');out.textContent=res.j.message||'Request received. I will reply directly.';}
-        if(typeof window.gtag==='function'){window.gtag('event','lead_form_submit',{event_category:'lead',page_path:location.pathname,form_type:payload.form_type||'lead'});}
+        if(typeof window.gtag==='function'){
+          var evMeta={event_category:'lead',page_path:location.pathname,form_type:payload.form_type||'lead',landing_page:payload.landing_page,referrer_channel:payload.referrer_channel};
+          if(payload.utm_source)evMeta.utm_source=payload.utm_source;
+          if(payload.utm_medium)evMeta.utm_medium=payload.utm_medium;
+          if(payload.utm_campaign)evMeta.utm_campaign=payload.utm_campaign;
+          window.gtag('event','lead_form_submit',evMeta);
+          window.gtag('event','generate_lead',evMeta);
+        }
         form.reset();
         form.querySelectorAll('input,textarea').forEach(function(el){el.setAttribute('aria-invalid','false');linkErr(el,false);});
       }else{
