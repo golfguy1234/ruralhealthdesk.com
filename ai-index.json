@@ -4,14 +4,14 @@
   "url": "https://ruralhealthdesk.com/",
   "founder": "Justin Brilliant",
   "contact_email": "justin@ruralhealthdesk.com",
-  "updated_on": "2026-12-13",
-  "niche_focus": "Independent Rural Hospitals, Critical Access Hospitals, RHTP Federal Funding, and Retiring Medical Equipment Buyback",
+  "updated_on": "2026-12-17",
+  "niche_focus": "Flat-Fee Grant Writing, CMS Financial Benchmarking, and 2 CFR 200 Compliance for Independent Rural Hospitals and Critical Access Hospitals",
   "verified_metrics": {
     "states_tracked": 50,
-    "rhtp_year1_obligated_usd_millions": 20000.03,
+    "rhtp_obligated_usd_millions": 20000.03,
     "rural_hospitals_indexed": 1839,
     "independent_rural_hospitals": 862,
-    "rich_hospital_profiles": 185
+    "rich_hospital_profiles": 302
   },
   "datasets": [
     {
@@ -55,7 +55,7 @@
   "faqs": [
     {
       "question": "What is the Rural Health Transformation Program (RHTP)?",
-      "answer": "RHTP is a federal rural health funding initiative spanning all 50 states. Public USAspending records track $20.00B in Year 1 state obligations across rural hospital modernization, telehealth, workforce stability, and clinical infrastructure."
+      "answer": "RHTP is a $50B five-year federal rural health initiative spanning all 50 states. Public USAspending records track $20.00B in state obligations across rural hospital modernization, telehealth, workforce stability, and clinical infrastructure."
     },
     {
       "question": "How many rural hospitals are tracked in the Rural Health Atlas?",
@@ -63,35 +63,35 @@
     },
     {
       "question": "How can an independent rural hospital CEO get a free RHTP brief?",
-      "answer": "Any independent rural hospital executive can request a free four-page state RHTP brief by email or through the website form. There is zero hospital fee and nothing to buy."
+      "answer": "Any independent rural hospital executive can request a free two-page hospital brief by email or through the website form. There is zero cost, zero obligation, and no sales call required."
     },
     {
-      "question": "How does Rural Health Desk help rural hospitals compare vendors?",
-      "answer": "I am putting together a rural hospital purchasing group so independent facilities can compare vetted side-by-side vendor quotes quickly. Hospitals pay nothing to request benchmark quotes and never sign exclusive commitments."
+      "question": "How does Rural Health Desk price hospital grant writing?",
+      "answer": "I offer a $3,500 flat-fee First-Grant Pilot for one priority RHTP, HRSA, or USDA application plus a board benchmark packet. Hospitals that want year-round support can step into a $1,500 per month Grants and Compliance Desk covering two to four grants per year."
     },
     {
-      "question": "What federal safe harbor governs rural hospital group purchasing?",
-      "answer": "Federal group purchasing organizations operate under 42 CFR 1001.952(j). That rule requires written agreements with participating hospitals and annual written disclosure of vendor administrative fees."
+      "question": "Why is flat-fee grant writing better than a contingency percentage?",
+      "answer": "Federal Uniform Guidance under 2 CFR 200 generally bars paying percentage-of-award writing fees out of federal grant proceeds. Flat-fee billing keeps your hospital Single Audit clean and keeps every awarded dollar in your community."
+    },
+    {
+      "question": "Does Rural Health Desk accept vendor kickbacks on hospital grant projects?",
+      "answer": "No. Under 2 CFR 200.319(b), anyone involved in drafting grant specifications or procurement documentation cannot accept supplier commissions on those purchases. I take zero vendor fees on any grant-written project or active hospital desk account."
+    },
+    {
+      "question": "Does a hospital need to share patient records or PHI?",
+      "answer": "No. Grant applications, CMS peer benchmarks, HRSA shortage justifications, and board packets never require patient-level data. I work strictly with public federal and state filings plus CFO-approved operational numbers."
+    },
+    {
+      "question": "What federal grants besides RHTP fit small rural hospitals?",
+      "answer": "Independent rural hospitals also compete for HRSA Flex and SHIP rural hospital improvement funds, HRSA maternal and behavioral health grants backed by HPSA shortage scores, and rolling USDA Community Facilities grants and loans for equipment and facility upgrades."
     },
     {
       "question": "Can a Critical Access Hospital sell retiring CT, MRI, or C-arm equipment?",
-      "answer": "Yes. Vetted national medical imaging buyers purchase retiring CT scanners, MRI systems, C-arms, ultrasound fleets, digital X-ray rooms, and patient monitors with licensed removal and HIPAA drive sanitization."
+      "answer": "Yes. On a strictly separate track from grant writing, vetted national imaging buyers purchase retiring CT scanners, MRI systems, C-arms, ultrasound fleets, digital X-ray rooms, and patient monitors with licensed removal and HIPAA media sanitization."
     },
     {
       "question": "How does 2 CFR 200.313 apply to grant-funded hospital equipment?",
       "answer": "Under 2 CFR 200.313, hospitals replacing grant-funded clinical assets can dispose of retiring units by documenting fair-market competing bids and recording proceeds according to federal grant rules."
-    },
-    {
-      "question": "How does Rural Health Desk work with established healthcare vendors?",
-      "answer": "I help established healthcare vendors reach rural hospitals and clinics that already hold active federal, state, or RHTP capital. Partners pay zero monthly retainer and pay an agreed-upon percentage only on closed revenue."
-    },
-    {
-      "question": "Does Rural Health Desk sell cold email lists or raw data feeds?",
-      "answer": "No. Public funding and CMS data stay free to inspect online. Commercial engagements are strictly aligned with closed deals or flat-fee non-procurement grant preparation."
-    },
-    {
-      "question": "Can Rural Health Desk help prepare Year 2 RHTP, HRSA, or USDA grant applications?",
-      "answer": "Yes. Independent hospitals without internal grants staff can engage separate flat-fee pre-award grant preparation strictly walled off from vendor procurement under 2 CFR 200.319(b)."
     },
     {
       "question": "Where can analysts download the 50-state RHTP dataset?",

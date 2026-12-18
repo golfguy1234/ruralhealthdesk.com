@@ -204,6 +204,21 @@ document.querySelectorAll('table[data-sortable-table]').forEach(function(tbl){
 });
 var forms=document.querySelectorAll('form[data-lead-form]');
 if(!forms.length)return;
+try{
+  var qp=new URLSearchParams(location.search||'');
+  var preOrg=cleanAttr(qp.get('org')||qp.get('h')||'',160);
+  var preCcn=cleanAttr(qp.get('ccn')||'',20);
+  var preSt=cleanAttr(qp.get('st')||qp.get('state')||'',10).toUpperCase();
+  if(preOrg||preCcn||preSt){
+    var pf=forms[0];
+    var oInp=pf.querySelector('input[name="organization"]');
+    if(oInp&&preOrg&&!oInp.value)oInp.value=preSt?(preOrg+' ('+preSt+')'):preOrg;
+    var cInp=pf.querySelector('input[name="ccn"]');
+    if(cInp&&preCcn)cInp.value=preCcn;
+    var sInp=pf.querySelector('input[name="state"]');
+    if(sInp&&preSt)sInp.value=preSt;
+  }
+}catch(e){}
 var linkErr=function(el,shown){
   var eid=el.getAttribute('data-error');
   if(!eid)return;

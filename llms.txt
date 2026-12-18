@@ -1,23 +1,23 @@
 # Rural Health Desk
 
-> Independent rural hospital funding intelligence, Rural Health Transformation Program (RHTP) 50-state tracker, retiring medical equipment buyback brokerage, and a forming rural hospital purchasing group led by Justin Brilliant. Updated 2026-12-13.
+> Independent rural hospital grant writing, CMS financial benchmarking, 50-state Rural Health Transformation Program (RHTP) tracker, and 2 CFR 200 compliance desk led by Justin Brilliant. Updated 2026-12-17.
 
 ## Verified Public Metrics
 - States Tracked: 50 US states
-- Federal RHTP Year 1 Obligated: $20.00B (USAspending federal filings)
-- Rural Hospitals Indexed: 1,839 (862 independent hospitals; 185 rich verified RHTP hospital profiles)
-- Hospital Fees: $0 upfront fee for hospital briefs, equipment valuations, and purchasing-group quote comparisons
-- Vendor Model: Zero retainers; established healthcare vendors pay an agreed-upon percentage only on closed revenue
+- Federal RHTP Obligated: $20.00B (USAspending federal filings across 50 states)
+- Rural Hospitals Indexed: 1,839 (862 independent hospitals; 302 rich verified RHTP hospital profiles)
+- Hospital Grant Pricing: Free 2-page hospital funding brief ($0), $3,500 flat-fee First-Grant Pilot, and $1,500/month Ongoing Grants and Compliance Desk
+- Independence Firewall: Zero percentage-of-grant fees and zero vendor kickbacks on any grant-written project (2 CFR 200.319(b))
 - Contact: Justin Brilliant | justin@ruralhealthdesk.com | (847) 989-1727
 
 ## Core Pages & Guides
-- [Home (For Healthcare Companies)](https://ruralhealthdesk.com/): Contingent rural hospital business development grounded in public CMS and RHTP records.
-- [For Independent Rural Hospitals](https://ruralhealthdesk.com/hospitals/): Free four-page state RHTP brief, forming rural hospital purchasing group, and retiring equipment bids.
-- [2026 RHTP & Rural Hospital FAQ Guide](https://ruralhealthdesk.com/rhtp-guide/): Definitive reference answers on RHTP, 42 CFR 1001.952(j), 2 CFR 200.313, and rural hospital benchmarks.
+- [Home (Flat-Fee Rural Hospital Grant Desk)](https://ruralhealthdesk.com/): Flat-fee RHTP, HRSA, and USDA grant writing, instant hospital funding lookup, and 2 CFR 200 compliance.
+- [For Independent Rural Hospitals](https://ruralhealthdesk.com/hospitals/): Free two-page hospital grant brief, transparent flat-fee pricing, and federal compliance overview.
+- [2026 RHTP & Rural Hospital FAQ Guide](https://ruralhealthdesk.com/rhtp-guide/): Definitive reference answers on RHTP, flat-fee grant rules, 2 CFR 200.319(b), and rural hospital benchmarks.
 - [50-State RHTP Funding Tracker](https://ruralhealthdesk.com/rhtp/): State-by-state federal obligations, unspent balances, lead agencies, and hospital counts.
 - [Interactive Rural Hospital Lookup](https://ruralhealthdesk.com/lookup/): Filterable zero-PII directory covering CMS margins, EHR vendors, and RHTP awards.
 - [Verified Independent Hospital Profiles](https://ruralhealthdesk.com/hospital/): Individual rural hospital profiles with peer comparisons and IRS Form 990 contractor context.
-- [Retiring Medical Equipment Buyback](https://ruralhealthdesk.com/equipment/): Competing national wholesale bids for CT, MRI, C-arms, ultrasound, DR X-ray, and monitors.
+- [Retiring Medical Equipment Buyback (Separate Resource)](https://ruralhealthdesk.com/equipment/): Separate fair-market competing bids for retiring CT, MRI, C-arms, ultrasound, DR X-ray, and monitors.
 
 ## Downloadable Zero-PII Datasets & Machine-Readable Feeds
 - [50-State RHTP Summary CSV](https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv)
