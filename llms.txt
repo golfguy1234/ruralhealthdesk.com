@@ -1,11 +1,11 @@
 # Rural Health Desk
 
-> Independent rural hospital grant writing, CMS financial benchmarking, 50-state Rural Health Transformation Program (RHTP) tracker, and 2 CFR 200 compliance desk led by Justin Brilliant. Updated 2026-12-17.
+> Independent rural hospital grant writing, CMS financial benchmarking, 50-state Rural Health Transformation Program (RHTP) tracker, and 2 CFR 200 compliance desk led by Justin Brilliant. Updated 2026-12-20.
 
 ## Verified Public Metrics
 - States Tracked: 50 US states
 - Federal RHTP Obligated: $20.00B (USAspending federal filings across 50 states)
-- Rural Hospitals Indexed: 1,839 (862 independent hospitals; 302 rich verified RHTP hospital profiles)
+- Rural Hospitals Indexed: 1,839 (862 independent hospitals; 305 rich verified RHTP hospital profiles)
 - Hospital Grant Pricing: Free 2-page hospital funding brief ($0), $3,500 flat-fee First-Grant Pilot, and $1,500/month Ongoing Grants and Compliance Desk
 - Independence Firewall: Zero percentage-of-grant fees and zero vendor kickbacks on any grant-written project (2 CFR 200.319(b))
 - Contact: Justin Brilliant | justin@ruralhealthdesk.com | (847) 989-1727

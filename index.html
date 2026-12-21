@@ -479,21 +479,35 @@
       resEl.appendChild(winWrap);
     }
 
-    var peers=(st.peers||[]).filter(function(p){return !h||p[0].toLowerCase()!==h.n.toLowerCase();}).slice(0,3);
+    var peers=(st.peers||[]).filter(function(p){return !h||p[0].toLowerCase()!==h.n.toLowerCase();});
+    if(h&&h.b>0){
+      peers=peers.slice().sort(function(a,b){
+        var da=(a[6]>0)?Math.abs(a[6]-h.b):99;
+        var db=(b[6]>0)?Math.abs(b[6]-h.b):99;
+        return (da-db)||(Number(b[2]||0)-Number(a[2]||0));
+      });
+    }
+    peers=peers.slice(0,3);
     var pBlock=mk('div','finder-block');
     if(peers.length){
-      pBlock.appendChild(mk('div','finder-block-title','Verified In-State Peer Hospital RHTP Awards'));
+      pBlock.appendChild(mk('div','finder-block-title','Peer Winner Pattern Match (In-State Rural Hospitals)'));
       var ul=mk('ul','finder-peers');
       peers.forEach(function(p){
         var li=mk('li');
+        var wrap=mk('span');
         var lbl=p[1]?(p[0]+' ('+p[1]+')'):p[0];
         if(p[3]){
           var a=mk('a','',lbl);
           a.href='/hospital/'+p[3]+'/';
-          li.appendChild(a);
+          wrap.appendChild(a);
         }else{
-          li.appendChild(mk('span','',lbl));
+          wrap.appendChild(mk('span','',lbl));
         }
+        var metaBits=[];
+        if(p[4])metaBits.push(p[4]);
+        if(p[5])metaBits.push(p[5]);
+        if(metaBits.length){wrap.appendChild(mk('div','meta',metaBits.join(' | ')));}
+        li.appendChild(wrap);
         li.appendChild(mk('strong','',fmtUsd(p[2])));
         ul.appendChild(li);
       });

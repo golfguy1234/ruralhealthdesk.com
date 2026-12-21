@@ -4,14 +4,14 @@
   "url": "https://ruralhealthdesk.com/",
   "founder": "Justin Brilliant",
   "contact_email": "justin@ruralhealthdesk.com",
-  "updated_on": "2026-12-17",
+  "updated_on": "2026-12-20",
   "niche_focus": "Flat-Fee Grant Writing, CMS Financial Benchmarking, and 2 CFR 200 Compliance for Independent Rural Hospitals and Critical Access Hospitals",
   "verified_metrics": {
     "states_tracked": 50,
     "rhtp_obligated_usd_millions": 20000.03,
     "rural_hospitals_indexed": 1839,
     "independent_rural_hospitals": 862,
-    "rich_hospital_profiles": 302
+    "rich_hospital_profiles": 305
   },
   "datasets": [
     {
