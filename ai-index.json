@@ -127,14 +127,14 @@
     "total_hospitals": 1839,
     "independent_hospitals": 860,
     "cah_hospitals": 1384,
-    "awarded_hospitals": 683,
-    "million_plus_awarded_hospitals": 368,
+    "awarded_hospitals": 763,
+    "million_plus_awarded_hospitals": 397,
     "alias_matched_awards": 65,
     "indexable_profiles": 962,
     "states_count": 50,
-    "states_with_published_hospital_awards": 35,
-    "total_facility_award_records": 1257,
-    "total_facility_awards_usd": 1146843187,
+    "states_with_published_hospital_awards": 36,
+    "total_facility_award_records": 1379,
+    "total_facility_awards_usd": 1216367841.6099994,
     "total_y1_alloc_m": 9999.5,
     "total_y2_alloc_m": 9999.2,
     "total_oblig_m": 20000,
@@ -252,15 +252,15 @@
       "total_hospitals": 29,
       "independent_hospitals": 10,
       "cah_count": 9,
-      "awarded_hospitals_count": 14,
+      "awarded_hospitals_count": 15,
       "median_operating_margin_pct": -24.6,
       "median_days_cash": 60.2,
       "rhtp_peer_sizing": {
-        "cohort_label": "Alabama rural hospital RHTP awards",
-        "count": 3,
-        "min_usd": 560204,
-        "median_usd": 1087696,
-        "max_usd": 2557639
+        "cohort_label": "Verified Alabama executed RHTP hospital awards",
+        "count": 15,
+        "min_usd": 27000,
+        "median_usd": 623000,
+        "max_usd": 4177160
       },
       "top_awarded_hospitals": [
         {
@@ -310,13 +310,13 @@
       "total_hospitals": 16,
       "independent_hospitals": 9,
       "cah_count": 13,
-      "awarded_hospitals_count": 8,
+      "awarded_hospitals_count": 9,
       "median_operating_margin_pct": -5.5,
       "median_days_cash": 117,
       "rhtp_peer_sizing": {
-        "cohort_label": "Alaska Critical Access Hospital RHTP awards",
-        "count": 5,
-        "min_usd": 625840,
+        "cohort_label": "Verified Alaska executed RHTP hospital awards",
+        "count": 9,
+        "min_usd": 341943,
         "median_usd": 1350027,
         "max_usd": 7234650
       },
@@ -824,40 +824,40 @@
       "total_hospitals": 60,
       "independent_hospitals": 30,
       "cah_count": 56,
-      "awarded_hospitals_count": 36,
+      "awarded_hospitals_count": 45,
       "median_operating_margin_pct": -3.5,
       "median_days_cash": 168.3,
       "rhtp_peer_sizing": {
-        "cohort_label": "Illinois Critical Access Hospital RHTP awards",
-        "count": 34,
+        "cohort_label": "Verified Illinois executed RHTP hospital awards",
+        "count": 45,
         "min_usd": 356853,
         "median_usd": 356853,
-        "max_usd": 356853
+        "max_usd": 356853.54
       },
       "top_awarded_hospitals": [
         {
-          "name": "Clay County Hospital",
-          "named_recipient": "County of Clay",
-          "city": "Flora",
-          "amount_usd": 356853,
-          "program_label": "State RHTP Subaward (Year 1)",
-          "url": "https://ruralhealthdesk.com/hospital/clay-county-hospital-il/"
+          "name": "Red Bud Regional Hospital",
+          "named_recipient": "Deaconess Illinois Red Bud Regional Hospital INC",
+          "city": "Red Bud",
+          "amount_usd": 356853.54,
+          "program_label": "State RHTP Subaward (CFDA 93.798)",
+          "url": "https://ruralhealthdesk.com/hospital/red-bud-regional-hospital-il/"
         },
         {
-          "name": "Crawford Memorial Hospital",
-          "named_recipient": "Crawford Hospital District",
-          "city": "Robinson",
-          "amount_usd": 356853,
-          "program_label": "State RHTP Subaward (Year 1)",
-          "url": "https://ruralhealthdesk.com/hospital/crawford-memorial-hospital-il/"
+          "name": "Carlinville Area Hospital",
+          "named_recipient": "Carlinville Area Hospital Association",
+          "city": "Carlinville",
+          "amount_usd": 356853.07,
+          "program_label": "State RHTP Subaward (CFDA 93.798)",
+          "url": "https://ruralhealthdesk.com/hospital/carlinville-area-hospital-il/"
         },
         {
-          "name": "Franklin Hospital",
-          "named_recipient": "Franklin Hospital",
-          "city": "Benton",
-          "amount_usd": 356853,
-          "program_label": "State RHTP Subaward (Year 1)",
-          "url": "https://ruralhealthdesk.com/hospital/franklin-hospital-il/"
+          "name": "Marshall Browning Hospital",
+          "named_recipient": "Marshall Browning Hospital Association",
+          "city": "Du Quoin",
+          "amount_usd": 356853.07,
+          "program_label": "State RHTP Subaward (CFDA 93.798)",
+          "url": "https://ruralhealthdesk.com/hospital/marshall-browning-hospital-il/"
         }
       ]
     },
@@ -886,10 +886,10 @@
       "median_operating_margin_pct": -8.2,
       "median_days_cash": 95.9,
       "rhtp_peer_sizing": {
-        "cohort_label": "Indiana Critical Access Hospital RHTP awards",
-        "count": 17,
-        "min_usd": 87945,
-        "median_usd": 1456360,
+        "cohort_label": "Verified Indiana executed RHTP hospital awards",
+        "count": 22,
+        "min_usd": 56885,
+        "median_usd": 1163908,
         "max_usd": 6086710
       },
       "top_awarded_hospitals": [
@@ -940,15 +940,15 @@
       "total_hospitals": 89,
       "independent_hospitals": 36,
       "cah_count": 82,
-      "awarded_hospitals_count": 76,
+      "awarded_hospitals_count": 77,
       "median_operating_margin_pct": -4.2,
       "median_days_cash": 162.6,
       "rhtp_peer_sizing": {
-        "cohort_label": "Iowa Critical Access Hospital RHTP awards",
-        "count": 35,
+        "cohort_label": "Verified Iowa executed RHTP hospital awards",
+        "count": 77,
         "min_usd": 120000,
-        "median_usd": 1046544,
-        "max_usd": 3681849
+        "median_usd": 1489334,
+        "max_usd": 8462751
       },
       "top_awarded_hospitals": [
         {
@@ -968,12 +968,12 @@
           "url": "https://ruralhealthdesk.com/hospital/iowa-specialty-hospital-belmond-ia/"
         },
         {
-          "name": "Sioux Center Health",
-          "named_recipient": "Sioux Center Health",
-          "city": "Sioux Center",
-          "amount_usd": 3661064,
+          "name": "Shenandoah Medical Center",
+          "named_recipient": "Shenandoah Medical Center",
+          "city": "Shenandoah",
+          "amount_usd": 3801849,
           "program_label": "State RHTP Subaward (Year 1)",
-          "url": "https://ruralhealthdesk.com/hospital/sioux-center-health-ia/"
+          "url": "https://ruralhealthdesk.com/hospital/shenandoah-medical-center-ia/"
         }
       ]
     },
@@ -1305,17 +1305,25 @@
       "total_hospitals": 87,
       "independent_hospitals": 39,
       "cah_count": 76,
-      "awarded_hospitals_count": 42,
+      "awarded_hospitals_count": 51,
       "median_operating_margin_pct": -6.5,
       "median_days_cash": 150.1,
       "rhtp_peer_sizing": {
-        "cohort_label": "Minnesota Critical Access Hospital RHTP awards",
-        "count": 38,
-        "min_usd": 62364,
+        "cohort_label": "Verified Minnesota executed RHTP hospital awards",
+        "count": 51,
+        "min_usd": 36459,
         "median_usd": 1548600,
         "max_usd": 7689287
       },
       "top_awarded_hospitals": [
+        {
+          "name": "CentraCare Health System - Sauk Centre",
+          "named_recipient": "CentraCare Health System",
+          "city": "Sauk Centre",
+          "amount_usd": 7689287,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/centracare-health-system-sauk-centre-mn/"
+        },
         {
           "name": "Winona Health Services",
           "named_recipient": "Winona Health Services",
@@ -1331,14 +1339,6 @@
           "amount_usd": 3497200,
           "program_label": "State RHTP Subaward (Year 1)",
           "url": "https://ruralhealthdesk.com/hospital/lakewood-health-system-mn/"
-        },
-        {
-          "name": "Appleton Area Health",
-          "named_recipient": "Appleton Area Health",
-          "city": "Appleton",
-          "amount_usd": 3479368,
-          "program_label": "State RHTP Subaward (Year 1)",
-          "url": "https://ruralhealthdesk.com/hospital/appleton-area-health-mn/"
         }
       ]
     },
@@ -1512,14 +1512,14 @@
       "total_hospitals": 66,
       "independent_hospitals": 51,
       "cah_count": 61,
-      "awarded_hospitals_count": 32,
+      "awarded_hospitals_count": 34,
       "median_operating_margin_pct": -5.2,
       "median_days_cash": 188,
       "rhtp_peer_sizing": {
-        "cohort_label": "Nebraska Critical Access Hospital RHTP awards",
-        "count": 24,
+        "cohort_label": "Verified Nebraska executed RHTP hospital awards",
+        "count": 34,
         "min_usd": 73953,
-        "median_usd": 416599,
+        "median_usd": 453551,
         "max_usd": 2634854
       },
       "top_awarded_hospitals": [
@@ -1843,15 +1843,15 @@
       "total_hospitals": 37,
       "independent_hospitals": 19,
       "cah_count": 36,
-      "awarded_hospitals_count": 24,
+      "awarded_hospitals_count": 31,
       "median_operating_margin_pct": -12.2,
       "median_days_cash": 111.3,
       "rhtp_peer_sizing": {
-        "cohort_label": "North Dakota Critical Access Hospital RHTP awards",
-        "count": 12,
-        "min_usd": 82000,
-        "median_usd": 92022,
-        "max_usd": 386614
+        "cohort_label": "Verified North Dakota executed RHTP hospital awards",
+        "count": 31,
+        "min_usd": 40000,
+        "median_usd": 310000,
+        "max_usd": 1539625
       },
       "top_awarded_hospitals": [
         {
@@ -1871,12 +1871,12 @@
           "url": "https://ruralhealthdesk.com/hospital/tioga-medical-center-nd/"
         },
         {
-          "name": "Unity Medical Center",
-          "named_recipient": "Christian Unity Hospital Inc.",
-          "city": "Grafton",
-          "amount_usd": 386614,
-          "program_label": "State RHTP Subaward (Year 1)",
-          "url": "https://ruralhealthdesk.com/hospital/unity-medical-center-nd/"
+          "name": "First Care Health Center",
+          "named_recipient": "P. R. Health Corporation",
+          "city": "Park River",
+          "amount_usd": 473781,
+          "program_label": "State RHTP Subaward (CFDA 93.798)",
+          "url": "https://ruralhealthdesk.com/hospital/first-care-health-center-nd/"
         }
       ]
     },
@@ -1947,19 +1947,19 @@
       "median_operating_margin_pct": -9.9,
       "median_days_cash": 57.5,
       "rhtp_peer_sizing": {
-        "cohort_label": "Oklahoma Critical Access Hospital RHTP awards",
-        "count": 3,
-        "min_usd": 100000,
-        "median_usd": 286855,
-        "max_usd": 2385000
+        "cohort_label": "Verified Oklahoma executed RHTP hospital awards",
+        "count": 19,
+        "min_usd": 29950,
+        "median_usd": 67298,
+        "max_usd": 5354890.51
       },
       "top_awarded_hospitals": [
         {
           "name": "Jackson County Memorial Hospital Authority",
           "named_recipient": "Jackson County Memorial Hospital Authority",
           "city": "Altus",
-          "amount_usd": 5339044,
-          "program_label": "Rural Regional Reorientation (RRR) Program",
+          "amount_usd": 5354890.51,
+          "program_label": "State RHTP Subaward (CFDA 93.798)",
           "url": "https://ruralhealthdesk.com/hospital/jackson-county-memorial-hospital-authority-ok/"
         },
         {
@@ -2001,17 +2001,42 @@
       "total_hospitals": 28,
       "independent_hospitals": 11,
       "cah_count": 25,
-      "awarded_hospitals_count": 0,
+      "awarded_hospitals_count": 9,
       "median_operating_margin_pct": -11.7,
       "median_days_cash": 114.9,
       "rhtp_peer_sizing": {
-        "cohort_label": "No verified in-state hospital subawards published yet in Oregon",
-        "count": 0,
-        "min_usd": null,
-        "median_usd": null,
-        "max_usd": null
+        "cohort_label": "Verified Oregon executed RHTP hospital awards",
+        "count": 9,
+        "min_usd": 229084.34,
+        "median_usd": 1850000,
+        "max_usd": 3208988
       },
-      "top_awarded_hospitals": []
+      "top_awarded_hospitals": [
+        {
+          "name": "Grande Ronde Hospital",
+          "named_recipient": "Grande Ronde Hospital, Inc.",
+          "city": "La Grande",
+          "amount_usd": 3208988,
+          "program_label": "Oregon RHTP Catalyst Award - Healthy Communities & Prevention",
+          "url": "https://ruralhealthdesk.com/hospital/grande-ronde-hospital-or/"
+        },
+        {
+          "name": "Harney District Hospital",
+          "named_recipient": "Harney County Health District (DBA Harney District Hospital)",
+          "city": "Burns",
+          "amount_usd": 2409781.19,
+          "program_label": "Oregon RHTP Catalyst Award - Technology & Data Modernization",
+          "url": "https://ruralhealthdesk.com/hospital/harney-district-hospital-or/"
+        },
+        {
+          "name": "Providence Hood River Memorial Hospital",
+          "named_recipient": "Providence Health & Services - Oregon (DBA Providence Hood River Memorial Hospital)",
+          "city": "Hood River",
+          "amount_usd": 2294245.23,
+          "program_label": "Oregon RHTP Catalyst Award - Healthy Communities & Prevention",
+          "url": "https://ruralhealthdesk.com/hospital/providence-hood-river-memorial-hospital-or/"
+        }
+      ]
     },
     {
       "code": "PA",
@@ -2183,15 +2208,15 @@
       "total_hospitals": 47,
       "independent_hospitals": 21,
       "cah_count": 39,
-      "awarded_hospitals_count": 16,
+      "awarded_hospitals_count": 18,
       "median_operating_margin_pct": -6.1,
       "median_days_cash": 175.1,
       "rhtp_peer_sizing": {
-        "cohort_label": "South Dakota Critical Access Hospital RHTP awards",
-        "count": 13,
-        "min_usd": 177636,
-        "median_usd": 1146838,
-        "max_usd": 4228379
+        "cohort_label": "Verified South Dakota executed RHTP hospital awards",
+        "count": 18,
+        "min_usd": 115432,
+        "median_usd": 808620,
+        "max_usd": 6379989
       },
       "top_awarded_hospitals": [
         {
@@ -2299,15 +2324,15 @@
       "total_hospitals": 139,
       "independent_hospitals": 74,
       "cah_count": 94,
-      "awarded_hospitals_count": 104,
+      "awarded_hospitals_count": 114,
       "median_operating_margin_pct": -30.7,
       "median_days_cash": 112.7,
       "rhtp_peer_sizing": {
-        "cohort_label": "Texas Critical Access Hospital RHTP awards",
-        "count": 71,
-        "min_usd": 125840,
-        "median_usd": 1497129,
-        "max_usd": 5929292
+        "cohort_label": "Verified Texas executed RHTP hospital awards",
+        "count": 114,
+        "min_usd": 46433,
+        "median_usd": 1684901.5,
+        "max_usd": 6679292
       },
       "top_awarded_hospitals": [
         {
@@ -2319,20 +2344,20 @@
           "url": "https://ruralhealthdesk.com/hospital/fisher-county-hospital-district-tx/"
         },
         {
-          "name": "Starr County Memorial Hospital",
-          "named_recipient": "Starr County Hospital District",
-          "city": "Rio Grande City",
-          "amount_usd": 4805634,
-          "program_label": "State RHTP Subaward (Year 1)",
-          "url": "https://ruralhealthdesk.com/hospital/starr-county-memorial-hospital-tx/"
+          "name": "Tyler County Hospital",
+          "named_recipient": "Tyler County Hospital District",
+          "city": "Woodville",
+          "amount_usd": 5114159,
+          "program_label": "State RHTP Subaward (CFDA 93.798)",
+          "url": "https://ruralhealthdesk.com/hospital/tyler-county-hospital-tx/"
         },
         {
-          "name": "Hamilton General Hospital",
-          "named_recipient": "Hamilton County Hospital District",
-          "city": "Hamilton",
-          "amount_usd": 4679598,
-          "program_label": "State RHTP Subaward (Year 1)",
-          "url": "https://ruralhealthdesk.com/hospital/hamilton-general-hospital-tx/"
+          "name": "Kimble Hospital",
+          "named_recipient": "Preferred Hospital Leasing Junction, INC.",
+          "city": "Junction",
+          "amount_usd": 4861105,
+          "program_label": "State RHTP Subaward (CFDA 93.798)",
+          "url": "https://ruralhealthdesk.com/hospital/kimble-hospital-tx/"
         }
       ]
     },
@@ -2506,7 +2531,7 @@
       "total_hospitals": 41,
       "independent_hospitals": 33,
       "cah_count": 38,
-      "awarded_hospitals_count": 0,
+      "awarded_hospitals_count": 25,
       "median_operating_margin_pct": -6.4,
       "median_days_cash": 121.3,
       "rhtp_peer_sizing": {
@@ -2539,12 +2564,12 @@
       "total_hospitals": 27,
       "independent_hospitals": 7,
       "cah_count": 21,
-      "awarded_hospitals_count": 10,
+      "awarded_hospitals_count": 14,
       "median_operating_margin_pct": -14.7,
       "median_days_cash": 94.7,
       "rhtp_peer_sizing": {
-        "cohort_label": "West Virginia Critical Access Hospital RHTP awards",
-        "count": 8,
+        "cohort_label": "Verified West Virginia executed RHTP hospital awards",
+        "count": 14,
         "min_usd": 338191,
         "median_usd": 431500,
         "max_usd": 6067771
@@ -2559,20 +2584,20 @@
           "url": "https://ruralhealthdesk.com/hospital/minnie-hamilton-health-system-wv/"
         },
         {
-          "name": "Boone Memorial Hospital",
-          "named_recipient": "Boone Memorial Hospital, Inc.",
-          "city": "Madison",
-          "amount_usd": 1765844,
-          "program_label": "State RHTP Subaward (Year 1)",
-          "url": "https://ruralhealthdesk.com/hospital/boone-memorial-hospital-wv/"
+          "name": "Sistersville General Hospital",
+          "named_recipient": "Marietta Memorial Hospital of Tyler County INC",
+          "city": "Sistersville",
+          "amount_usd": 2630440,
+          "program_label": "State RHTP Subaward (CFDA 93.798)",
+          "url": "https://ruralhealthdesk.com/hospital/sistersville-general-hospital-wv/"
         },
         {
-          "name": "Hampshire Memorial Hospital",
-          "named_recipient": "Hampshire Memorial Hospital, Inc.",
-          "city": "Romney",
-          "amount_usd": 500000,
-          "program_label": "State RHTP Subaward (Year 1)",
-          "url": "https://ruralhealthdesk.com/hospital/hampshire-memorial-hospital-wv/"
+          "name": "Valley Health War Memorial Hospital",
+          "named_recipient": "War Memorial Hospital, INC.",
+          "city": "Berkeley Springs",
+          "amount_usd": 2370854,
+          "program_label": "State RHTP Subaward (CFDA 93.798)",
+          "url": "https://ruralhealthdesk.com/hospital/valley-health-war-memorial-hospital-wv/"
         }
       ]
     },

@@ -7,7 +7,7 @@ Checked December 2026. Zero public prices are published; fees are discussed priv
 ## National Verified Snapshot
 - Tracked rural hospitals: 1,839 across 50 US states
 - Independent (non-system) rural hospitals: 860 (1,384 Critical Access Hospitals tracked nationwide)
-- Verified facility-level public awards: 1,257 non-system awards totaling $1.15B across 683 funded hospitals in 35 states (368 hospitals hold $1,000,000+ awards)
+- Verified facility-level public awards: 1,379 non-system awards totaling $1.22B across 763 funded hospitals in 36 states (397 hospitals hold $1,000,000+ awards)
 - Complete indexable hospital profiles: 962
 - Year 1 and Year 2 RHTP obligations tracked: $20.00B ($347.1M reported outlaid on USAspending; 98.3% undrawn on federal outlay reports; reported outlays lag actual drawdowns)
 
