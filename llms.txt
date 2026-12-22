@@ -7,8 +7,8 @@ Checked December 2026. Zero public prices are published; fees are discussed priv
 ## National Verified Snapshot
 - Tracked rural hospitals: 1,839 across 50 US states
 - Independent (non-system) rural hospitals: 860 (1,384 Critical Access Hospitals tracked nationwide)
-- Verified facility-level public awards: 1,209 non-system awards totaling $1.05B across 643 funded hospitals in 34 states (330 hospitals hold $1,000,000+ awards)
-- Complete indexable hospital profiles: 949
+- Verified facility-level public awards: 1,267 non-system awards totaling $1.12B across 687 funded hospitals in 36 states (357 hospitals hold $1,000,000+ awards)
+- Complete indexable hospital profiles: 961
 - Year 1 and Year 2 RHTP obligations tracked: $20.00B ($347.1M reported outlaid on USAspending; 98.3% remaining; reported outlays lag actual drawdowns)
 
 ## Federal Statutory & Compliance Quick Reference
@@ -21,6 +21,7 @@ Checked December 2026. Zero public prices are published; fees are discussed priv
 - [Hospital Lookup](https://ruralhealthdesk.com/lookup/): Searchable directory across all tracked rural hospitals (supports ?q= and ?state=).
 - [50-State RHTP Guides](https://ruralhealthdesk.com/rhtp-guide/): State-by-state RHTP Year 1 and Year 2 allocations, outlays, agencies, and verified peer awards.
 - [CFO Reference Guides](https://ruralhealthdesk.com/guides/): Data-backed guides on Single Audit readiness, fee/vendor rules, and federal grant comparisons.
+- [2027 Live RHTP Solicitation & Year 2 RFA Calendar](https://ruralhealthdesk.com/guides/rhtp-year-2-rfa-calendar-2027/): Filterable tracker of verified January 2027 open state RHTP deadlines (Missouri Jan 13, Wyoming Jan 15 and Jan 29, Mississippi Jan 22), upcoming 2027 Budget Period 2 state windows, official agency portals, and pre-filing compliance rules.
 - [RHTP Single Audit & 2 CFR 200 Guide](https://ruralhealthdesk.com/guides/rhtp-single-audit-2-cfr-200/): National $1M+ hospital exposure, legal-entity alias reporting, and five core audit-file controls.
 - [RHTP Grant Writing Fees & Vendor Rules](https://ruralhealthdesk.com/guides/rhtp-grant-writing-fees-2-cfr-200/): 2 CFR 200.459, 200.460, 200.319(b), 200.320, and P.L. 119-21 caps explained for hospital boards.
 - [RHTP Procurement Shield & CPA PBC Crosswalk](https://ruralhealthdesk.com/guides/rhtp-procurement-shield-and-pbc-crosswalk/): Five 2 CFR 200 vendor procurement controls and six-folder binder mapped to rural CAH external CPA PBC audit requests.

@@ -8,62 +8,47 @@
 
 User-agent: *
 Allow: /
-Disallow: /rhr/
 
 User-agent: OAI-SearchBot
 Allow: /
-Disallow: /rhr/
 
 User-agent: ChatGPT-User
 Allow: /
-Disallow: /rhr/
 
 User-agent: GPTBot
 Allow: /
-Disallow: /rhr/
 
 User-agent: Claude-SearchBot
 Allow: /
-Disallow: /rhr/
 
 User-agent: Claude-User
 Allow: /
-Disallow: /rhr/
 
 User-agent: ClaudeBot
 Allow: /
-Disallow: /rhr/
 
 User-agent: PerplexityBot
 Allow: /
-Disallow: /rhr/
 
 User-agent: Perplexity-User
 Allow: /
-Disallow: /rhr/
 
 User-agent: Googlebot
 Allow: /
-Disallow: /rhr/
 
 User-agent: Google-Extended
 Allow: /
-Disallow: /rhr/
 
 User-agent: Applebot
 Allow: /
-Disallow: /rhr/
 
 User-agent: Applebot-Extended
 Allow: /
-Disallow: /rhr/
 
 User-agent: Bingbot
 Allow: /
-Disallow: /rhr/
 
 User-agent: DuckAssistBot
 Allow: /
-Disallow: /rhr/
 
 Sitemap: https://ruralhealthdesk.com/sitemap.xml
