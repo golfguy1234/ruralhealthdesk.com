@@ -7,7 +7,7 @@ Checked December 2026. Zero public prices are published; fees are discussed priv
 ## National Verified Snapshot
 - Tracked rural hospitals: 1,839 across 50 US states
 - Independent (non-system) rural hospitals: 860 (1,384 Critical Access Hospitals tracked nationwide)
-- Verified facility-level public awards: 1,261 non-system awards totaling $1.13B across 682 funded hospitals in 35 states (359 hospitals hold $1,000,000+ awards)
+- Verified facility-level public awards: 1,257 non-system awards totaling $1.15B across 683 funded hospitals in 35 states (368 hospitals hold $1,000,000+ awards)
 - Complete indexable hospital profiles: 962
 - Year 1 and Year 2 RHTP obligations tracked: $20.00B ($347.1M reported outlaid on USAspending; 98.3% undrawn on federal outlay reports; reported outlays lag actual drawdowns)
 
@@ -26,10 +26,11 @@ Checked December 2026. Zero public prices are published; fees are discussed priv
 - [RHTP Grant Writing Fees & Vendor Rules](https://ruralhealthdesk.com/guides/rhtp-grant-writing-fees-2-cfr-200/): 2 CFR 200.459, 200.460, 200.319(b), 200.320, and P.L. 119-21 caps explained for hospital boards.
 - [RHTP Procurement Shield & CPA PBC Crosswalk](https://ruralhealthdesk.com/guides/rhtp-procurement-shield-and-pbc-crosswalk/): Five 2 CFR 200 vendor procurement controls and six-folder binder mapped to rural CAH external CPA PBC audit requests.
 - [Rural Hospital Grants: RHTP vs. HRSA vs. USDA](https://ruralhealthdesk.com/guides/rural-hospital-federal-grants-comparison/): Side-by-side comparison of State RHTP Year 2, HRSA Flex, SHIP, RCORP, and USDA Community Facilities.
-- [Free Rural Hospital CFO Tools Hub](https://ruralhealthdesk.com/tools/): Zero-PII browser tools hub organizing the Grant Eligibility Finder, Procurement Rule Checker, Single Audit Readiness Checker, and Peer Benchmark Compare.
+- [Free Rural Hospital CFO Tools Hub](https://ruralhealthdesk.com/tools/): Zero-PII browser tools hub organizing the Grant Eligibility Finder, Procurement Rule Checker, Single Audit Readiness Checker, 2 CFR 200.308(i) Budget-Shift Calculator, and Peer Benchmark Compare.
 - [Rural Hospital Grant Eligibility & Peer Winner Finder](https://ruralhealthdesk.com/tools/grant-eligibility-finder/): Zero-PII client-side tool matching hospital state, classification, ownership, award status, and project scope to RHTP Year 2, HRSA, and USDA tracks plus top verified in-state peer hospital winners.
 - [RHTP & Federal Grant Procurement Rule Checker](https://ruralhealthdesk.com/tools/procurement-checker/): Zero-PII client-side calculator checking 2 CFR 200.320 thresholds (Oct 1, 2025 FAR 2.101 $15,000 MPT and $350,000 SAT), 2 CFR 180.300 and 200.216 screens, P.L. 119-21 caps, and 50-state exclusions.
 - [Single Audit & SEFA Readiness Self-Check](https://ruralhealthdesk.com/tools/single-audit-checker/): Zero-PII client-side estimator checking annual federal expenditures against 2 CFR 200.501 thresholds and governing district or foundation alias SEFA steps.
+- [2 CFR 200.308(i) Budget-Shift & Cash-Drawdown Readiness Calculator](https://ruralhealthdesk.com/tools/budget-shift-calculator/): Zero-PII client-side integer-cent calculator checking cumulative direct-cost transfers against the $350,000 SAT and 10 percent authorization threshold, CMS RHTP caps, barred scope keywords, 50-state disallowances, and 2 CFR 180.220(b) and 200.313 voucher controls.
 - [Open Data, Public API & MCP Hub](https://ruralhealthdesk.com/open-data/): Interactive verified dataset query explorer with SHA-256 SQL receipts, direct CC BY 4.0 CSV/JSON downloads, read-only REST API, Streamable HTTP MCP server, and documentary correction register.
 - [Approach](https://ruralhealthdesk.com/approach/): Pre-award grant preparation and separately procured post-award grant compliance.
 - [Methodology](https://ruralhealthdesk.com/methodology/): Data provenance, CMS Medicare cost report FY labels, and Uniform Guidance references.

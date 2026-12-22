@@ -19,7 +19,7 @@
     "total_hospitals": 1839,
     "independent_hospitals": 860,
     "cah_hospitals": 1384,
-    "awarded_hospitals": 682,
+    "awarded_hospitals": 683,
     "indexable_profiles": 962,
     "total_y1_alloc_m": 9999.5,
     "total_y2_alloc_m": 9999.2,
@@ -348,15 +348,15 @@
       "total_hospitals": 54,
       "independent_hospitals": 22,
       "cah_count": 31,
-      "awarded_hospitals_count": 50,
+      "awarded_hospitals_count": 51,
       "median_operating_margin_pct": -12.8,
       "median_days_cash": 72.1,
       "rhtp_peer_sizing": {
         "cohort_label": "Georgia public rural hospital awards",
-        "count": 50,
-        "min_usd": 356465,
+        "count": 51,
+        "min_usd": 750000,
         "median_usd": 750000,
-        "max_usd": 1819395
+        "max_usd": 3250000
       }
     },
     {
