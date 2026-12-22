@@ -15,6 +15,8 @@
     "llms_full_txt": "https://ruralhealthdesk.com/llms-full.txt",
     "ai_index_json": "https://ruralhealthdesk.com/ai-index.json",
     "open_data_hub": "https://ruralhealthdesk.com/open-data/",
+    "press_data_room": "https://ruralhealthdesk.com/press/",
+    "research_hub": "https://ruralhealthdesk.com/research/",
     "tools_hub": "https://ruralhealthdesk.com/tools/",
     "state_summary_csv": "https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv",
     "state_summary_json": "https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.json",
@@ -27,6 +29,8 @@
     "rest_api_base": "https://rhd-open-data.jbrilliant97.workers.dev",
     "rest_procurement_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/procurement-check",
     "rest_eligibility_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/eligibility-check",
+    "rest_budget_shift_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/budget-shift-check",
+    "rest_admin_cap_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/admin-cap-check",
     "rest_state_benchmark": "https://rhd-open-data.jbrilliant97.workers.dev/v1/states/{code}/benchmark",
     "rest_national_benchmarks": "https://rhd-open-data.jbrilliant97.workers.dev/v1/national-benchmarks",
     "rest_changelog": "https://rhd-open-data.jbrilliant97.workers.dev/v1/changelog",
@@ -55,6 +59,10 @@
     {
       "title": "2 CFR 200.308(i) Budget-Shift and Cash-Drawdown Readiness Calculator",
       "url": "https://ruralhealthdesk.com/tools/budget-shift-calculator/"
+    },
+    {
+      "title": "15 percent De Minimis Indirect vs. 10 percent RHTP Admin Cap Modeler",
+      "url": "https://ruralhealthdesk.com/tools/admin-cap-modeler/"
     }
   ],
   "guides": [
@@ -81,6 +89,38 @@
     {
       "title": "Rural Hospital Federal Grants: RHTP vs. HRSA vs. USDA",
       "url": "https://ruralhealthdesk.com/guides/rural-hospital-federal-grants-comparison/"
+    },
+    {
+      "title": "2027 Missouri RHTP Year 2 RFA Prep Guide",
+      "url": "https://ruralhealthdesk.com/guides/rhtp-2027-missouri-rfa-guide/"
+    },
+    {
+      "title": "2027 Wyoming RHTP Year 2 RFA Prep Guide",
+      "url": "https://ruralhealthdesk.com/guides/rhtp-2027-wyoming-rfa-guide/"
+    },
+    {
+      "title": "2027 Mississippi RHTP Year 2 RFA Prep Guide",
+      "url": "https://ruralhealthdesk.com/guides/rhtp-2027-mississippi-rfa-guide/"
+    },
+    {
+      "title": "2027 Colorado RHTP Year 2 RFA Prep Guide",
+      "url": "https://ruralhealthdesk.com/guides/rhtp-2027-colorado-rfa-guide/"
+    },
+    {
+      "title": "2027 Kansas RHTP Year 2 RFA Prep Guide",
+      "url": "https://ruralhealthdesk.com/guides/rhtp-2027-kansas-rfa-guide/"
+    },
+    {
+      "title": "2027 New Mexico RHTP Year 2 RFA Prep Guide",
+      "url": "https://ruralhealthdesk.com/guides/rhtp-2027-new-mexico-rfa-guide/"
+    },
+    {
+      "title": "2027 Georgia RHTP Year 2 RFA Prep Guide",
+      "url": "https://ruralhealthdesk.com/guides/rhtp-2027-georgia-rfa-guide/"
+    },
+    {
+      "title": "2027 Texas RHTP Year 2 RFA Prep Guide",
+      "url": "https://ruralhealthdesk.com/guides/rhtp-2027-texas-rfa-guide/"
     }
   ],
   "summary": {
