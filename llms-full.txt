@@ -8,16 +8,16 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Total tracked rural hospitals: 1,839
 - Independent (non-system) rural hospitals: 860
 - Critical Access Hospitals: 1,384
-- Complete indexable hospital profiles: 961
-- Hospitals with verified facility-level public awards: 687 across 36 states (1,267 non-system awards totaling $1.12B)
-- Hospitals holding $1,000,000+ awards (Single Audit scale): 357 (258 total funded hospitals awarded under a district, county authority, or foundation legal-entity alias)
+- Complete indexable hospital profiles: 962
+- Hospitals with verified facility-level public awards: 682 across 35 states (1,261 non-system awards totaling $1.13B)
+- Hospitals holding $1,000,000+ awards (Single Audit scale): 359 (256 total funded hospitals awarded under a district, county authority, or foundation legal-entity alias)
 - Year 1 RHTP allocations: $9999.5M
 - Year 2 RHTP allocations: $9999.2M
 - Total RHTP obligations tracked (Years 1 and 2): $20.00B
-- Federal outlays reported: $347.1M (1.7% outlaid, 98.3% available; USAspending outlays lag actual drawdowns)
+- Federal outlays reported: $347.1M (1.7% outlaid, 98.3% undrawn on federal outlay reports; USAspending outlays lag actual drawdowns)
 
 ## 2. Complete 50-State RHTP Allocations, Outlays & Spend Deadlines
-| State | Code | Administering Agency | Year 1 ($M) | Year 2 ($M) | Obligated ($M) | Outlaid ($M) | Available (%) | Spend-By | Ind. Hospitals | Awarded | Guide URL |
+| State | Code | Administering Agency | Year 1 ($M) | Year 2 ($M) | Obligated ($M) | Outlaid ($M) | Undrawn (%) | Spend-By | Ind. Hospitals | Awarded | Guide URL |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- |
 | Alabama | AL | Alabama ADECA | 203.4 | 199.3 | 402.7 | 0.2 | 99.9% | July 31, 2027 | 10 | 14 | https://ruralhealthdesk.com/rhtp-guide/alabama/ |
 | Alaska | AK | Alaska Department of Health | 272.2 | 272.7 | 544.8 | 6.2 | 98.9% | June 30, 2027 | 9 | 8 | https://ruralhealthdesk.com/rhtp-guide/alaska/ |
@@ -40,7 +40,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 | Maine | ME | Maine DHHS | 190.0 | 190.4 | 380.4 | 3.2 | 99.2% | September 30, 2027 | 10 | 6 | https://ruralhealthdesk.com/rhtp-guide/maine/ |
 | Maryland | MD | Maryland MDH | 168.2 | 168.4 | 336.6 | 0.2 | 99.9% | September 30, 2027 | 0 | 1 | https://ruralhealthdesk.com/rhtp-guide/maryland/ |
 | Massachusetts | MA | Massachusetts EOHHS | 162.0 | 158.4 | 320.4 | 0.2 | 99.9% | September 30, 2027 | 0 | 0 | https://ruralhealthdesk.com/rhtp-guide/massachusetts/ |
-| Michigan | MI | Michigan MDHHS | 173.1 | 170.6 | 343.7 | 0.8 | 99.8% | September 30, 2027 | 16 | 7 | https://ruralhealthdesk.com/rhtp-guide/michigan/ |
+| Michigan | MI | Michigan MDHHS | 173.1 | 170.6 | 343.7 | 0.8 | 99.8% | September 30, 2027 | 16 | 0 | https://ruralhealthdesk.com/rhtp-guide/michigan/ |
 | Minnesota | MN | Minnesota MDH | 193.1 | 190.8 | 383.9 | 2.4 | 99.4% | September 30, 2027 | 39 | 42 | https://ruralhealthdesk.com/rhtp-guide/minnesota/ |
 | Mississippi | MS | Mississippi MSDH | 205.4 | 203.9 | 410.6 | 1.6 | 99.6% | September 30, 2027 | 23 | 24 | https://ruralhealthdesk.com/rhtp-guide/mississippi/ |
 | Missouri | MO | Missouri DSS | 216.3 | 218.6 | 434.8 | 16.4 | 96.2% | September 30, 2027 | 24 | 13 | https://ruralhealthdesk.com/rhtp-guide/missouri/ |
@@ -58,7 +58,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 | Oregon | OR | Oregon OHA | 197.3 | 197.2 | 394.5 | 88.7 | 77.5% | September 30, 2027 | 11 | 0 | https://ruralhealthdesk.com/rhtp-guide/oregon/ |
 | Pennsylvania | PA | Pennsylvania DHS | 193.4 | 190.7 | 384.0 | 0.1 | 100.0% | July 31, 2027 | 5 | 20 | https://ruralhealthdesk.com/rhtp-guide/pennsylvania/ |
 | Rhode Island | RI | Rhode Island EOHHS | 156.2 | 158.2 | 314.3 | 2.8 | 99.1% | September 30, 2031 | 0 | 0 | https://ruralhealthdesk.com/rhtp-guide/rhode-island/ |
-| South Carolina | SC | South Carolina SCDHHS | 200.0 | 196.0 | 396.0 | 0.5 | 99.9% | September 30, 2027 | 2 | 5 | https://ruralhealthdesk.com/rhtp-guide/south-carolina/ |
+| South Carolina | SC | South Carolina SCDHHS | 200.0 | 196.0 | 396.0 | 0.5 | 99.9% | September 30, 2027 | 2 | 3 | https://ruralhealthdesk.com/rhtp-guide/south-carolina/ |
 | South Dakota | SD | South Dakota DOH | 189.5 | 187.7 | 377.1 | 0.7 | 99.8% | September 30, 2027 | 21 | 16 | https://ruralhealthdesk.com/rhtp-guide/south-dakota/ |
 | Tennessee | TN | Tennessee Department of Health | 206.9 | 210.3 | 417.2 | 9.4 | 97.7% | September 30, 2027 | 7 | 4 | https://ruralhealthdesk.com/rhtp-guide/tennessee/ |
 | Texas | TX | Texas HHSC / SORH | 281.3 | 282.0 | 563.3 | 22.8 | 96.0% | September 30, 2027 | 74 | 104 | https://ruralhealthdesk.com/rhtp-guide/texas/ |
@@ -68,13 +68,13 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 | Washington | WA | Washington HCA | 181.3 | 177.1 | 358.3 | 2.5 | 99.3% | September 30, 2027 | 33 | 0 | https://ruralhealthdesk.com/rhtp-guide/washington/ |
 | West Virginia | WV | West Virginia DHHR / ORH | 199.5 | 202.1 | 401.6 | 7.8 | 98.1% | September 30, 2027 | 7 | 10 | https://ruralhealthdesk.com/rhtp-guide/west-virginia/ |
 | Wisconsin | WI | Wisconsin DHS | 203.7 | 203.7 | 407.4 | 1.6 | 99.6% | September 30, 2027 | 20 | 21 | https://ruralhealthdesk.com/rhtp-guide/wisconsin/ |
-| Wyoming | WY | Wyoming Department of Health | 205.0 | 207.2 | 412.2 | 0.1 | 100.0% | September 30, 2027 | 14 | 13 | https://ruralhealthdesk.com/rhtp-guide/wyoming/ |
+| Wyoming | WY | Wyoming Department of Health | 205.0 | 207.2 | 412.2 | 0.1 | 100.0% | September 30, 2027 | 14 | 17 | https://ruralhealthdesk.com/rhtp-guide/wyoming/ |
 
 ## 3. State-by-State RHTP Fact Profiles
 ### Alabama (AL)
 - Agency: Alabama ADECA | Official Portal: https://alabamarhtp.com/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/alabama/
-- Allocations & Outlays: Year 1 $203.4M, Year 2 $199.3M, Obligated $402.7M, Reported Outlaid $0.2M (99.9% available)
+- Allocations & Outlays: Year 1 $203.4M, Year 2 $199.3M, Obligated $402.7M, Reported Outlaid $0.2M (99.9% undrawn)
 - Hospitals & Deadline: 29 tracked (10 independent, 9 CAH, 14 awarded) | Year 1 spend-by July 31, 2027
 - CMS Financial Benchmarks: Median operating margin -24.6%; Median days cash 60.2 days
 - Stated Priorities: Collaborative EHR and cybersecurity upgrades, clinical workforce pipelines, behavioral health, EMS trauma and stroke care, and maternal health
@@ -84,7 +84,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Alaska (AK)
 - Agency: Alaska Department of Health | Official Portal: https://health.alaska.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/alaska/
-- Allocations & Outlays: Year 1 $272.2M, Year 2 $272.7M, Obligated $544.8M, Reported Outlaid $6.2M (98.9% available)
+- Allocations & Outlays: Year 1 $272.2M, Year 2 $272.7M, Obligated $544.8M, Reported Outlaid $6.2M (98.9% undrawn)
 - Hospitals & Deadline: 16 tracked (9 independent, 13 CAH, 8 awarded) | Year 1 spend-by June 30, 2027
 - CMS Financial Benchmarks: Median operating margin -5.5%; Median days cash 117.0 days
 - Stated Priorities: Frontier rural hospital viability, telehealth, EMS modernization, chronic disease prevention, and Tribal care
@@ -94,7 +94,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Arizona (AZ)
 - Agency: Arizona AHCCCS | Official Portal: https://www.azahcccs.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/arizona/
-- Allocations & Outlays: Year 1 $167.0M, Year 2 $165.0M, Obligated $332.0M, Reported Outlaid $1.8M (99.4% available)
+- Allocations & Outlays: Year 1 $167.0M, Year 2 $165.0M, Obligated $332.0M, Reported Outlaid $1.8M (99.4% undrawn)
 - Hospitals & Deadline: 23 tracked (14 independent, 17 CAH, 0 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin 1.6%; Median days cash 222.9 days
 - Stated Priorities: Competitive rural health subgrants supporting access, facility upgrades, and workforce; direct meal costs are restricted
@@ -103,7 +103,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Arkansas (AR)
 - Agency: Arkansas DFA | Official Portal: https://arkansasrhtp.com/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/arkansas/
-- Allocations & Outlays: Year 1 $208.8M, Year 2 $207.8M, Obligated $416.6M, Reported Outlaid Unreported (100.0% available)
+- Allocations & Outlays: Year 1 $208.8M, Year 2 $207.8M, Obligated $416.6M, Reported Outlaid Unreported (100.0% undrawn)
 - Hospitals & Deadline: 42 tracked (18 independent, 31 CAH, 3 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -19.5%; Median days cash 128.3 days
 - Stated Priorities: Rural hospital stabilization, Clinically Integrated Network expansion, digital health upgrades, and the RISE AR workforce initiative
@@ -113,7 +113,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### California (CA)
 - Agency: California HCAI / DHCS | Official Portal: https://hcai.ca.gov/rural-health/calrht/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/california/
-- Allocations & Outlays: Year 1 $233.6M, Year 2 $231.1M, Obligated $464.8M, Reported Outlaid $21.8M (95.3% available)
+- Allocations & Outlays: Year 1 $233.6M, Year 2 $231.1M, Obligated $464.8M, Reported Outlaid $21.8M (95.3% undrawn)
 - Hospitals & Deadline: 46 tracked (20 independent, 38 CAH, 0 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -2.2%; Median days cash 166.2 days
 - Stated Priorities: Rural hospital sustainability, telehealth and health IT modernization, behavioral health integration, and workforce pipelines
@@ -121,7 +121,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Colorado (CO)
 - Agency: Colorado HCPF | Official Portal: https://hcpf.colorado.gov/rural-health-transformation-program
 - Guide: https://ruralhealthdesk.com/rhtp-guide/colorado/
-- Allocations & Outlays: Year 1 $200.1M, Year 2 $197.2M, Obligated $397.3M, Reported Outlaid $1.2M (99.7% available)
+- Allocations & Outlays: Year 1 $200.1M, Year 2 $197.2M, Obligated $397.3M, Reported Outlaid $1.2M (99.7% undrawn)
 - Hospitals & Deadline: 42 tracked (29 independent, 32 CAH, 29 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -7.5%; Median days cash 154.0 days
 - Stated Priorities: Frontier access, regional health network expansion, and value-based care readiness
@@ -131,7 +131,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Connecticut (CT)
 - Agency: Connecticut DSS | Official Portal: https://portal.ct.gov/dss/rural-health-transformation-program
 - Guide: https://ruralhealthdesk.com/rhtp-guide/connecticut/
-- Allocations & Outlays: Year 1 $154.2M, Year 2 $153.7M, Obligated $307.9M, Reported Outlaid $7.8M (97.5% available)
+- Allocations & Outlays: Year 1 $154.2M, Year 2 $153.7M, Obligated $307.9M, Reported Outlaid $7.8M (97.5% undrawn)
 - Hospitals & Deadline: 2 tracked (0 independent, 0 CAH, 1 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -20.4%; Median days cash 14.3 days
 - Stated Priorities: Rural hospital modernization, mobile integrated health, provider incentives, and CNA training
@@ -141,7 +141,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Delaware (DE)
 - Agency: Delaware DHSS | Official Portal: https://dhss.delaware.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/delaware/
-- Allocations & Outlays: Year 1 $157.4M, Year 2 $160.3M, Obligated $317.7M, Reported Outlaid $34.4M (89.2% available)
+- Allocations & Outlays: Year 1 $157.4M, Year 2 $160.3M, Obligated $317.7M, Reported Outlaid $34.4M (89.2% undrawn)
 - Hospitals & Deadline: 0 tracked (0 independent, 0 CAH, 0 awarded) | Year 1 spend-by September 30, 2027
 - Stated Priorities: Rural chronic care management, clinical workforce stability, and digital health access; direct food costs are barred
 - State Restriction: Delaware Year 1 RHTP guidance barred direct food costs; confirm current Year 2 RFA exclusions on the state portal.
@@ -149,7 +149,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Florida (FL)
 - Agency: Florida AHCA | Official Portal: https://ahca.myflorida.com/rural-health-transformation-program.html
 - Guide: https://ruralhealthdesk.com/rhtp-guide/florida/
-- Allocations & Outlays: Year 1 $209.9M, Year 2 $203.8M, Obligated $413.8M, Reported Outlaid $0.6M (99.9% available)
+- Allocations & Outlays: Year 1 $209.9M, Year 2 $203.8M, Obligated $413.8M, Reported Outlaid $0.6M (99.9% undrawn)
 - Hospitals & Deadline: 18 tracked (9 independent, 12 CAH, 3 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -11.1%; Median days cash 70.2 days
 - Stated Priorities: Chronic and behavioral health care, tele-specialty networks, health information exchange, and mobile clinical units across rural regions
@@ -159,7 +159,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Georgia (GA)
 - Agency: Georgia DCH | Official Portal: https://greathealth.georgia.gov
 - Guide: https://ruralhealthdesk.com/rhtp-guide/georgia/
-- Allocations & Outlays: Year 1 $218.9M, Year 2 $221.7M, Obligated $440.6M, Reported Outlaid $1.8M (99.6% available)
+- Allocations & Outlays: Year 1 $218.9M, Year 2 $221.7M, Obligated $440.6M, Reported Outlaid $1.8M (99.6% undrawn)
 - Hospitals & Deadline: 54 tracked (22 independent, 31 CAH, 50 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -12.8%; Median days cash 72.1 days
 - Stated Priorities: Targeted county subawards, regional rural health networks, and clinical workforce expansion
@@ -169,7 +169,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Hawaii (HI)
 - Agency: Hawaii Office of the Governor and DOH | Official Portal: https://health.hawaii.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/hawaii/
-- Allocations & Outlays: Year 1 $188.9M, Year 2 $189.6M, Obligated $378.5M, Reported Outlaid $3.4M (99.1% available)
+- Allocations & Outlays: Year 1 $188.9M, Year 2 $189.6M, Obligated $378.5M, Reported Outlaid $3.4M (99.1% undrawn)
 - Hospitals & Deadline: 11 tracked (2 independent, 9 CAH, 0 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -22.9%; Median days cash 170.4 days
 - Stated Priorities: Rural Health Information Network connectivity, value-based care innovation, care access infrastructure, workforce pipelines, and the Pili Ola Network
@@ -177,7 +177,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Idaho (ID)
 - Agency: Idaho DHW | Official Portal: https://healthandwelfare.idaho.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/idaho/
-- Allocations & Outlays: Year 1 $186.0M, Year 2 $182.7M, Obligated $368.7M, Reported Outlaid $0.2M (99.9% available)
+- Allocations & Outlays: Year 1 $186.0M, Year 2 $182.7M, Obligated $368.7M, Reported Outlaid $0.2M (99.9% undrawn)
 - Hospitals & Deadline: 28 tracked (18 independent, 26 CAH, 15 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -6.8%; Median days cash 87.5 days
 - Stated Priorities: Rural health mapping, broadband and telehealth, tribal outreach, cybersecurity, residency pipelines, and pharmacies
@@ -187,7 +187,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Illinois (IL)
 - Agency: Illinois HFS | Official Portal: https://hfs.illinois.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/illinois/
-- Allocations & Outlays: Year 1 $193.4M, Year 2 $190.5M, Obligated $383.9M, Reported Outlaid $0.5M (99.9% available)
+- Allocations & Outlays: Year 1 $193.4M, Year 2 $190.5M, Obligated $383.9M, Reported Outlaid $0.5M (99.9% undrawn)
 - Hospitals & Deadline: 60 tracked (30 independent, 56 CAH, 36 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -3.5%; Median days cash 168.3 days
 - Stated Priorities: Rural obstetric care access, healthcare infrastructure modernization, primary care expansion, and chronic disease prevention
@@ -197,7 +197,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Indiana (IN)
 - Agency: Indiana FSSA & IDH | Official Portal: https://www.in.gov/grow-rural-health/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/indiana/
-- Allocations & Outlays: Year 1 $206.9M, Year 2 $208.9M, Obligated $415.8M, Reported Outlaid $4.5M (98.9% available)
+- Allocations & Outlays: Year 1 $206.9M, Year 2 $208.9M, Obligated $415.8M, Reported Outlaid $4.5M (98.9% undrawn)
 - Hospitals & Deadline: 43 tracked (13 independent, 33 CAH, 22 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -8.2%; Median days cash 95.9 days
 - Stated Priorities: Maternal and infant health, behavioral health integration, chronic disease prevention, and rural medical transport under the GROW initiative
@@ -207,7 +207,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Iowa (IA)
 - Agency: Iowa HHS | Official Portal: https://hhs.iowa.gov/initiatives/healthy-hometowns-iowas-rural-health-transformation-plan
 - Guide: https://ruralhealthdesk.com/rhtp-guide/iowa/
-- Allocations & Outlays: Year 1 $209.0M, Year 2 $216.0M, Obligated $425.1M, Reported Outlaid $21.5M (94.9% available)
+- Allocations & Outlays: Year 1 $209.0M, Year 2 $216.0M, Obligated $425.1M, Reported Outlaid $21.5M (94.9% undrawn)
 - Hospitals & Deadline: 89 tracked (36 independent, 82 CAH, 76 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -4.2%; Median days cash 162.6 days
 - Stated Priorities: Hub-and-spoke telehealth, clinical equipment, mobile care access, and rural workforce programs via IowaGrants.gov
@@ -217,7 +217,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Kansas (KS)
 - Agency: Kansas KDHE | Official Portal: https://www.kdhe.ks.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/kansas/
-- Allocations & Outlays: Year 1 $221.9M, Year 2 $225.9M, Obligated $447.8M, Reported Outlaid $14.7M (96.7% available)
+- Allocations & Outlays: Year 1 $221.9M, Year 2 $225.9M, Obligated $447.8M, Reported Outlaid $14.7M (96.7% undrawn)
 - Hospitals & Deadline: 97 tracked (59 independent, 83 CAH, 26 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -17.7%; Median days cash 78.5 days
 - Stated Priorities: Community health worker programs, rural hospital transformation, and capital modernization; direct food costs are barred in the state RFA
@@ -228,7 +228,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Kentucky (KY)
 - Agency: Kentucky CHFS | Official Portal: https://ruralhealthplan.ky.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/kentucky/
-- Allocations & Outlays: Year 1 $212.9M, Year 2 $211.3M, Obligated $424.2M, Reported Outlaid $9.4M (97.8% available)
+- Allocations & Outlays: Year 1 $212.9M, Year 2 $211.3M, Obligated $424.2M, Reported Outlaid $9.4M (97.8% undrawn)
 - Hospitals & Deadline: 48 tracked (20 independent, 29 CAH, 2 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin 0.8%; Median days cash 106.8 days
 - Stated Priorities: Workforce retention, physical and behavioral health integration, rural hospital sustainability, preventive screenings, and telehealth
@@ -238,7 +238,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Louisiana (LA)
 - Agency: Louisiana LDH | Official Portal: https://ldh.la.gov/page/rural-health-transformation-program
 - Guide: https://ruralhealthdesk.com/rhtp-guide/louisiana/
-- Allocations & Outlays: Year 1 $208.4M, Year 2 $211.9M, Obligated $420.2M, Reported Outlaid $0.6M (99.9% available)
+- Allocations & Outlays: Year 1 $208.4M, Year 2 $211.9M, Obligated $420.2M, Reported Outlaid $0.6M (99.9% undrawn)
 - Hospitals & Deadline: 51 tracked (26 independent, 27 CAH, 0 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -15.1%; Median days cash 205.8 days
 - Stated Priorities: Mobile health units in underserved parishes, maternal and child health, remote patient monitoring, and specialty telehealth
@@ -246,7 +246,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Maine (ME)
 - Agency: Maine DHHS | Official Portal: https://www.maine.gov/dhhs/ruralhealth
 - Guide: https://ruralhealthdesk.com/rhtp-guide/maine/
-- Allocations & Outlays: Year 1 $190.0M, Year 2 $190.4M, Obligated $380.4M, Reported Outlaid $3.2M (99.2% available)
+- Allocations & Outlays: Year 1 $190.0M, Year 2 $190.4M, Obligated $380.4M, Reported Outlaid $3.2M (99.2% undrawn)
 - Hospitals & Deadline: 21 tracked (10 independent, 18 CAH, 6 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -5.2%; Median days cash 78.7 days
 - Stated Priorities: Provider connectivity, community paramedicine, school-based clinics, and rural health innovation
@@ -256,7 +256,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Maryland (MD)
 - Agency: Maryland MDH | Official Portal: https://health.maryland.gov/pophealth/Pages/Rural-Health-Transformation-Program.aspx
 - Guide: https://ruralhealthdesk.com/rhtp-guide/maryland/
-- Allocations & Outlays: Year 1 $168.2M, Year 2 $168.4M, Obligated $336.6M, Reported Outlaid $0.2M (99.9% available)
+- Allocations & Outlays: Year 1 $168.2M, Year 2 $168.4M, Obligated $336.6M, Reported Outlaid $0.2M (99.9% undrawn)
 - Hospitals & Deadline: 2 tracked (0 independent, 0 CAH, 1 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin 10.3%; Median days cash 296.1 days
 - Stated Priorities: Clinical apprenticeships and retention, primary care alternative payment model seed funding, behavioral health, and school-based clinics
@@ -266,7 +266,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Massachusetts (MA)
 - Agency: Massachusetts EOHHS | Official Portal: https://www.mass.gov/rural-health-transformation-program-rhtp
 - Guide: https://ruralhealthdesk.com/rhtp-guide/massachusetts/
-- Allocations & Outlays: Year 1 $162.0M, Year 2 $158.4M, Obligated $320.4M, Reported Outlaid $0.2M (99.9% available)
+- Allocations & Outlays: Year 1 $162.0M, Year 2 $158.4M, Obligated $320.4M, Reported Outlaid $0.2M (99.9% undrawn)
 - Hospitals & Deadline: 5 tracked (0 independent, 4 CAH, 0 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -4.9%; Median days cash 370.3 days
 - Stated Priorities: Community prevention, maternal home visiting, provider IT interoperability, and the Rural Tech Catalyst Fund
@@ -274,17 +274,15 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Michigan (MI)
 - Agency: Michigan MDHHS | Official Portal: https://www.michigan.gov/mdhhs/assistance-programs/medicaid/rural-health-transformation-program
 - Guide: https://ruralhealthdesk.com/rhtp-guide/michigan/
-- Allocations & Outlays: Year 1 $173.1M, Year 2 $170.6M, Obligated $343.7M, Reported Outlaid $0.8M (99.8% available)
-- Hospitals & Deadline: 54 tracked (16 independent, 36 CAH, 7 awarded) | Year 1 spend-by September 30, 2027
+- Allocations & Outlays: Year 1 $173.1M, Year 2 $170.6M, Obligated $343.7M, Reported Outlaid $0.8M (99.8% undrawn)
+- Hospitals & Deadline: 54 tracked (16 independent, 36 CAH, 0 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -3.2%; Median days cash 115.3 days
-- Stated Priorities: Regional Rural Health Hubs, health information exchange and data integration, clinical workforce pipelines, and Tribal care
-- Peer Award Sizing (7 awards): Min $83,333, Median $330,000, Max $1.0M
-- Top Verified Awards: Insight Hospital and Medical Center Coldwater (Coldwater): $1.0M via Insight Hospital and Medical Center - Coldwater (https://ruralhealthdesk.com/hospital/insight-hospital-and-medical-center-coldwater-mi/); Helen Newberry Joy Hospital (Newberry): $500,000 (https://ruralhealthdesk.com/hospital/helen-newberry-joy-hospital-mi/); Mackinac Straits Hospital and Health Center (Saint Ignace): $500,000 via Mackinac Straights Health System (https://ruralhealthdesk.com/hospital/mackinac-straits-hospital-and-health-center-mi/)
+- Stated Priorities: Regional Rural Health Hubs, health information exchange, clinical workforce pipelines, and Tribal care; MDHHS published a CMS-review-contingent subrecipient list pending final execution
 
 ### Minnesota (MN)
 - Agency: Minnesota MDH | Official Portal: https://www.health.state.mn.us/facilities/ruralhealth/ruraltrans/index.html
 - Guide: https://ruralhealthdesk.com/rhtp-guide/minnesota/
-- Allocations & Outlays: Year 1 $193.1M, Year 2 $190.8M, Obligated $383.9M, Reported Outlaid $2.4M (99.4% available)
+- Allocations & Outlays: Year 1 $193.1M, Year 2 $190.8M, Obligated $383.9M, Reported Outlaid $2.4M (99.4% undrawn)
 - Hospitals & Deadline: 87 tracked (39 independent, 76 CAH, 42 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -6.5%; Median days cash 150.1 days
 - Stated Priorities: Mobile care delivery, community health workers, doulas, community paramedics, chronic disease prevention, and academic workforce pipelines
@@ -294,7 +292,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Mississippi (MS)
 - Agency: Mississippi MSDH | Official Portal: https://mississippirhtp.com/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/mississippi/
-- Allocations & Outlays: Year 1 $205.4M, Year 2 $203.9M, Obligated $410.6M, Reported Outlaid $1.6M (99.6% available)
+- Allocations & Outlays: Year 1 $205.4M, Year 2 $203.9M, Obligated $410.6M, Reported Outlaid $1.6M (99.6% undrawn)
 - Hospitals & Deadline: 54 tracked (23 independent, 29 CAH, 24 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -10.0%; Median days cash 89.0 days
 - Stated Priorities: Rural provider technology modernization, care-gap closure initiatives, and regional psychiatric emergency access
@@ -304,7 +302,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Missouri (MO)
 - Agency: Missouri DSS | Official Portal: https://dss.mo.gov/mhd/rural-health
 - Guide: https://ruralhealthdesk.com/rhtp-guide/missouri/
-- Allocations & Outlays: Year 1 $216.3M, Year 2 $218.6M, Obligated $434.8M, Reported Outlaid $16.4M (96.2% available)
+- Allocations & Outlays: Year 1 $216.3M, Year 2 $218.6M, Obligated $434.8M, Reported Outlaid $16.4M (96.2% undrawn)
 - Hospitals & Deadline: 48 tracked (24 independent, 35 CAH, 13 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -12.8%; Median days cash 78.7 days
 - Stated Priorities: ToRCH Care regional hubs, multi-payer rural hospital stabilization, and a unified rural digital data backbone
@@ -314,7 +312,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Montana (MT)
 - Agency: Montana DPHHS | Official Portal: https://dphhs.mt.gov
 - Guide: https://ruralhealthdesk.com/rhtp-guide/montana/
-- Allocations & Outlays: Year 1 $233.5M, Year 2 $239.7M, Obligated $473.2M, Reported Outlaid $8.3M (98.2% available)
+- Allocations & Outlays: Year 1 $233.5M, Year 2 $239.7M, Obligated $473.2M, Reported Outlaid $8.3M (98.2% undrawn)
 - Hospitals & Deadline: 51 tracked (35 independent, 49 CAH, 0 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -8.6%; Median days cash 160.8 days
 - Stated Priorities: Frontier hospital stabilization, access expansion, and clinical workforce development
@@ -322,7 +320,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Nebraska (NE)
 - Agency: Nebraska DHHS | Official Portal: https://dhhs.ne.gov/Pages/Rural-Health-Transformation.aspx
 - Guide: https://ruralhealthdesk.com/rhtp-guide/nebraska/
-- Allocations & Outlays: Year 1 $218.5M, Year 2 $219.2M, Obligated $437.8M, Reported Outlaid $10.1M (97.7% available)
+- Allocations & Outlays: Year 1 $218.5M, Year 2 $219.2M, Obligated $437.8M, Reported Outlaid $10.1M (97.7% undrawn)
 - Hospitals & Deadline: 66 tracked (51 independent, 61 CAH, 32 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -5.2%; Median days cash 188.0 days
 - Stated Priorities: Technology Catalyst Fund, Rural Health Workforce Incentive, clinical training, and preventive nutrition infrastructure
@@ -332,7 +330,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Nevada (NV)
 - Agency: Nevada DHHS | Official Portal: https://www.nvha.nv.gov/RHTP/rht-funded-projects---bp1/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/nevada/
-- Allocations & Outlays: Year 1 $179.9M, Year 2 $182.4M, Obligated $362.3M, Reported Outlaid $2.3M (99.4% available)
+- Allocations & Outlays: Year 1 $179.9M, Year 2 $182.4M, Obligated $362.3M, Reported Outlaid $2.3M (99.4% undrawn)
 - Hospitals & Deadline: 14 tracked (8 independent, 13 CAH, 13 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -11.0%; Median days cash 170.0 days
 - Stated Priorities: Telehealth, behavioral health integration, and rural hospital access across frontier counties
@@ -342,7 +340,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### New Hampshire (NH)
 - Agency: New Hampshire GO-NORTH and DHHS | Official Portal: https://www.gonorth.nh.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/new-hampshire/
-- Allocations & Outlays: Year 1 $204.0M, Year 2 $204.3M, Obligated $408.3M, Reported Outlaid $1.3M (99.7% available)
+- Allocations & Outlays: Year 1 $204.0M, Year 2 $204.3M, Obligated $408.3M, Reported Outlaid $1.3M (99.7% undrawn)
 - Hospitals & Deadline: 13 tracked (7 independent, 13 CAH, 0 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -5.5%; Median days cash 147.0 days
 - Stated Priorities: Certified community behavioral health clinics, crisis response, telehealth, and nursing pipelines
@@ -350,14 +348,14 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### New Jersey (NJ)
 - Agency: New Jersey DHS & DOH | Official Portal: https://www.nj.gov/rural-health-transformation
 - Guide: https://ruralhealthdesk.com/rhtp-guide/new-jersey/
-- Allocations & Outlays: Year 1 $147.2M, Year 2 $142.3M, Obligated $289.6M, Reported Outlaid $14.6M (94.9% available)
+- Allocations & Outlays: Year 1 $147.2M, Year 2 $142.3M, Obligated $289.6M, Reported Outlaid $14.6M (94.9% undrawn)
 - Hospitals & Deadline: 0 tracked (0 independent, 0 CAH, 0 awarded) | Year 1 period ended October 30, 2026
 - Stated Priorities: Workforce retention, chronic disease prevention, telehealth technology, and regional collaboration
 
 ### New Mexico (NM)
 - Agency: New Mexico HCA | Official Portal: https://www.hca.nm.gov/rht
 - Guide: https://ruralhealthdesk.com/rhtp-guide/new-mexico/
-- Allocations & Outlays: Year 1 $211.5M, Year 2 $211.0M, Obligated $422.5M, Reported Outlaid $0.5M (99.9% available)
+- Allocations & Outlays: Year 1 $211.5M, Year 2 $211.0M, Obligated $422.5M, Reported Outlaid $0.5M (99.9% undrawn)
 - Hospitals & Deadline: 25 tracked (13 independent, 13 CAH, 3 awarded) | Year 1 spend-by June 30, 2029
 - CMS Financial Benchmarks: Median operating margin -21.2%; Median days cash 127.5 days
 - Stated Priorities: Frontier and Tribal workforce pipelines, Project ECHO clinical training, and rural care access flexibility
@@ -367,7 +365,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### New York (NY)
 - Agency: New York NYSDOH | Official Portal: https://health.ny.gov/facilities/transforming_rural_healthcare/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/new-york/
-- Allocations & Outlays: Year 1 $212.1M, Year 2 $207.8M, Obligated $419.8M, Reported Outlaid Unreported (100.0% available)
+- Allocations & Outlays: Year 1 $212.1M, Year 2 $207.8M, Obligated $419.8M, Reported Outlaid Unreported (100.0% undrawn)
 - Hospitals & Deadline: 28 tracked (17 independent, 21 CAH, 10 awarded) | Year 1 spend-by July 31, 2027
 - CMS Financial Benchmarks: Median operating margin -3.3%; Median days cash 125.7 days
 - Stated Priorities: Digital health and telehealth integration, rural hospital cybersecurity hardening, and multi-payer regional referral hubs
@@ -377,7 +375,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### North Carolina (NC)
 - Agency: North Carolina DHHS | Official Portal: https://www.ncdhhs.gov/about/department-initiatives/rural-health-transformation-program
 - Guide: https://ruralhealthdesk.com/rhtp-guide/north-carolina/
-- Allocations & Outlays: Year 1 $213.0M, Year 2 $216.8M, Obligated $429.8M, Reported Outlaid $2.6M (99.4% available)
+- Allocations & Outlays: Year 1 $213.0M, Year 2 $216.8M, Obligated $429.8M, Reported Outlaid $2.6M (99.4% undrawn)
 - Hospitals & Deadline: 26 tracked (3 independent, 20 CAH, 0 awarded) | Year 1 spend-by October 30, 2027
 - CMS Financial Benchmarks: Median operating margin -4.9%; Median days cash 154.6 days
 - Stated Priorities: State Rural Health Innovation Fund supporting health information exchange, clinical tools, and public performance dashboards
@@ -385,7 +383,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### North Dakota (ND)
 - Agency: North Dakota HHS | Official Portal: https://www.hhs.nd.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/north-dakota/
-- Allocations & Outlays: Year 1 $198.9M, Year 2 $206.4M, Obligated $405.3M, Reported Outlaid $1.4M (99.6% available)
+- Allocations & Outlays: Year 1 $198.9M, Year 2 $206.4M, Obligated $405.3M, Reported Outlaid $1.4M (99.6% undrawn)
 - Hospitals & Deadline: 37 tracked (19 independent, 36 CAH, 24 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -12.2%; Median days cash 111.3 days
 - Stated Priorities: Rural hospital sustainability, telehealth expansion, workforce retention, EMS upgrades, and behavioral health access
@@ -395,7 +393,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Ohio (OH)
 - Agency: Ohio ODH / Medicaid | Official Portal: https://odh.ohio.gov/know-our-programs/rural-health-transformation-program
 - Guide: https://ruralhealthdesk.com/rhtp-guide/ohio/
-- Allocations & Outlays: Year 1 $202.0M, Year 2 $201.9M, Obligated $404.0M, Reported Outlaid $1.0M (99.8% available)
+- Allocations & Outlays: Year 1 $202.0M, Year 2 $201.9M, Obligated $404.0M, Reported Outlaid $1.0M (99.8% undrawn)
 - Hospitals & Deadline: 48 tracked (18 independent, 33 CAH, 1 awarded) | Year 1 spend-by June 30, 2027
 - CMS Financial Benchmarks: Median operating margin -5.3%; Median days cash 82.9 days
 - Stated Priorities: Regional rural health hubs, clinical infrastructure modernization, health technology implementation, and competitive provider grants
@@ -405,7 +403,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Oklahoma (OK)
 - Agency: Oklahoma OSDH | Official Portal: https://oklahoma.gov/health.html
 - Guide: https://ruralhealthdesk.com/rhtp-guide/oklahoma/
-- Allocations & Outlays: Year 1 $223.5M, Year 2 $227.1M, Obligated $450.6M, Reported Outlaid $9.2M (98.0% available)
+- Allocations & Outlays: Year 1 $223.5M, Year 2 $227.1M, Obligated $450.6M, Reported Outlaid $9.2M (98.0% undrawn)
 - Hospitals & Deadline: 62 tracked (29 independent, 39 CAH, 19 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -9.9%; Median days cash 57.5 days
 - Stated Priorities: Collaborative rural care networks, rural residency training, regional service reorientation, and PACE expansion
@@ -415,7 +413,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Oregon (OR)
 - Agency: Oregon OHA | Official Portal: https://www.oregon.gov/oha/HPA/HP/Pages/rural-health-transformation.aspx
 - Guide: https://ruralhealthdesk.com/rhtp-guide/oregon/
-- Allocations & Outlays: Year 1 $197.3M, Year 2 $197.2M, Obligated $394.5M, Reported Outlaid $88.7M (77.5% available)
+- Allocations & Outlays: Year 1 $197.3M, Year 2 $197.2M, Obligated $394.5M, Reported Outlaid $88.7M (77.5% undrawn)
 - Hospitals & Deadline: 28 tracked (11 independent, 25 CAH, 0 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -11.7%; Median days cash 114.9 days
 - Stated Priorities: Hub-and-spoke regional partnerships, rural maternity and integrated behavioral health, mobile clinics, and clinical team training
@@ -423,7 +421,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Pennsylvania (PA)
 - Agency: Pennsylvania DHS | Official Portal: https://www.pa.gov/agencies/dhs
 - Guide: https://ruralhealthdesk.com/rhtp-guide/pennsylvania/
-- Allocations & Outlays: Year 1 $193.4M, Year 2 $190.7M, Obligated $384.0M, Reported Outlaid $0.1M (100.0% available)
+- Allocations & Outlays: Year 1 $193.4M, Year 2 $190.7M, Obligated $384.0M, Reported Outlaid $0.1M (100.0% undrawn)
 - Hospitals & Deadline: 29 tracked (5 independent, 18 CAH, 20 awarded) | Year 1 spend-by July 31, 2027
 - CMS Financial Benchmarks: Median operating margin -21.4%; Median days cash 32.6 days
 - Stated Priorities: Targeted rural payment innovation, health IT modernization, and hospital access stability
@@ -433,24 +431,24 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Rhode Island (RI)
 - Agency: Rhode Island EOHHS | Official Portal: https://eohhs.ri.gov/initiatives/rural-health-transformation-program
 - Guide: https://ruralhealthdesk.com/rhtp-guide/rhode-island/
-- Allocations & Outlays: Year 1 $156.2M, Year 2 $158.2M, Obligated $314.3M, Reported Outlaid $2.8M (99.1% available)
+- Allocations & Outlays: Year 1 $156.2M, Year 2 $158.2M, Obligated $314.3M, Reported Outlaid $2.8M (99.1% undrawn)
 - Hospitals & Deadline: 0 tracked (0 independent, 0 CAH, 0 awarded) | Year 1 spend-by September 30, 2031
 - Stated Priorities: Island and tribal health infrastructure, home-based preventive medicine, and PACE elder care
 
 ### South Carolina (SC)
 - Agency: South Carolina SCDHHS | Official Portal: https://www.scdhhs.gov/rural-health-transformation-program-rhtp
 - Guide: https://ruralhealthdesk.com/rhtp-guide/south-carolina/
-- Allocations & Outlays: Year 1 $200.0M, Year 2 $196.0M, Obligated $396.0M, Reported Outlaid $0.5M (99.9% available)
-- Hospitals & Deadline: 12 tracked (2 independent, 3 CAH, 5 awarded) | Year 1 spend-by September 30, 2027
+- Allocations & Outlays: Year 1 $200.0M, Year 2 $196.0M, Obligated $396.0M, Reported Outlaid $0.5M (99.9% undrawn)
+- Hospitals & Deadline: 12 tracked (2 independent, 3 CAH, 3 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -15.8%; Median days cash 121.0 days
 - Stated Priorities: Regional care access expansion, rural hospital financial sustainability, and broadband telehealth infrastructure
-- Peer Award Sizing (2 awards): Min $3.0M, Median $5.0M, Max $6.9M
-- Top Verified Awards: Hampton Regional Medical Center (Varnville): $13.4M (https://ruralhealthdesk.com/hospital/hampton-regional-medical-center-sc/); Newberry County Memorial Hospital (Newberry): $9.7M (https://ruralhealthdesk.com/hospital/newberry-county-memorial-hospital-sc/); Edgefield County Healthcare (Edgefield): $6.9M (https://ruralhealthdesk.com/hospital/edgefield-county-healthcare-sc/)
+- Peer Award Sizing (3 awards): Min $3.0M, Median $9.7M, Max $13.4M
+- Top Verified Awards: Hampton Regional Medical Center (Varnville): $13.4M (https://ruralhealthdesk.com/hospital/hampton-regional-medical-center-sc/); Newberry County Memorial Hospital (Newberry): $9.7M (https://ruralhealthdesk.com/hospital/newberry-county-memorial-hospital-sc/); Allendale County Hospital (Fairfax): $3.0M (https://ruralhealthdesk.com/hospital/allendale-county-hospital-sc/)
 
 ### South Dakota (SD)
 - Agency: South Dakota DOH | Official Portal: https://doh.sd.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/south-dakota/
-- Allocations & Outlays: Year 1 $189.5M, Year 2 $187.7M, Obligated $377.1M, Reported Outlaid $0.7M (99.8% available)
+- Allocations & Outlays: Year 1 $189.5M, Year 2 $187.7M, Obligated $377.1M, Reported Outlaid $0.7M (99.8% undrawn)
 - Hospitals & Deadline: 47 tracked (21 independent, 39 CAH, 16 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -6.1%; Median days cash 175.1 days
 - Stated Priorities: Frontier hospital viability, telehealth, EMS modernization, chronic disease management, and behavioral health
@@ -460,7 +458,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Tennessee (TN)
 - Agency: Tennessee Department of Health | Official Portal: https://www.tn.gov/health.html
 - Guide: https://ruralhealthdesk.com/rhtp-guide/tennessee/
-- Allocations & Outlays: Year 1 $206.9M, Year 2 $210.3M, Obligated $417.2M, Reported Outlaid $9.4M (97.7% available)
+- Allocations & Outlays: Year 1 $206.9M, Year 2 $210.3M, Obligated $417.2M, Reported Outlaid $9.4M (97.7% undrawn)
 - Hospitals & Deadline: 33 tracked (7 independent, 15 CAH, 4 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -0.3%; Median days cash 120.2 days
 - Stated Priorities: Rural hospital stabilization, telehealth expansion, clinical workforce pipelines, and chronic care management
@@ -470,7 +468,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Texas (TX)
 - Agency: Texas HHSC / SORH | Official Portal: https://pfd.hhs.texas.gov/rural-health-transformation-program
 - Guide: https://ruralhealthdesk.com/rhtp-guide/texas/
-- Allocations & Outlays: Year 1 $281.3M, Year 2 $282.0M, Obligated $563.3M, Reported Outlaid $22.8M (96.0% available)
+- Allocations & Outlays: Year 1 $281.3M, Year 2 $282.0M, Obligated $563.3M, Reported Outlaid $22.8M (96.0% undrawn)
 - Hospitals & Deadline: 139 tracked (74 independent, 94 CAH, 104 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -30.7%; Median days cash 112.7 days
 - Stated Priorities: rural hospital viability, telehealth and IT, maternal care, chronic disease, and workforce
@@ -480,7 +478,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Utah (UT)
 - Agency: Utah DHHS | Official Portal: https://dhhs.utah.gov/ruralhealth/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/utah/
-- Allocations & Outlays: Year 1 $195.7M, Year 2 $191.9M, Obligated $387.7M, Reported Outlaid $1.0M (99.8% available)
+- Allocations & Outlays: Year 1 $195.7M, Year 2 $191.9M, Obligated $387.7M, Reported Outlaid $1.0M (99.8% undrawn)
 - Hospitals & Deadline: 20 tracked (9 independent, 13 CAH, 3 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin 4.2%; Median days cash 247.5 days
 - Stated Priorities: Physical and behavioral prevention, workforce stipends, capital upgrades, value-based care, telehealth, and EHR cybersecurity
@@ -490,7 +488,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Vermont (VT)
 - Agency: Vermont AHS | Official Portal: https://healthcarereform.vermont.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/vermont/
-- Allocations & Outlays: Year 1 $195.1M, Year 2 $190.0M, Obligated $385.1M, Reported Outlaid $0.2M (99.9% available)
+- Allocations & Outlays: Year 1 $195.1M, Year 2 $190.0M, Obligated $385.1M, Reported Outlaid $0.2M (99.9% undrawn)
 - Hospitals & Deadline: 12 tracked (8 independent, 8 CAH, 11 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -21.8%; Median days cash 90.9 days
 - Stated Priorities: All-payer care alignment, clinical residencies, rural maternity care, behavioral health teams, and community aging support
@@ -500,7 +498,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Virginia (VA)
 - Agency: Virginia VDH / VHHA | Official Portal: https://www.vdh.virginia.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/virginia/
-- Allocations & Outlays: Year 1 $189.5M, Year 2 $195.7M, Obligated $385.3M, Reported Outlaid $2.2M (99.4% available)
+- Allocations & Outlays: Year 1 $189.5M, Year 2 $195.7M, Obligated $385.3M, Reported Outlaid $2.2M (99.4% undrawn)
 - Hospitals & Deadline: 18 tracked (2 independent, 9 CAH, 0 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -21.5%; Median days cash 274.4 days
 - Stated Priorities: Rural health technology, workforce retention, and access modernization across underserved counties
@@ -509,7 +507,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Washington (WA)
 - Agency: Washington HCA | Official Portal: https://www.hca.wa.gov/about-hca/programs-and-initiatives/rural-health-transformation-program
 - Guide: https://ruralhealthdesk.com/rhtp-guide/washington/
-- Allocations & Outlays: Year 1 $181.3M, Year 2 $177.1M, Obligated $358.3M, Reported Outlaid $2.5M (99.3% available)
+- Allocations & Outlays: Year 1 $181.3M, Year 2 $177.1M, Obligated $358.3M, Reported Outlaid $2.5M (99.3% undrawn)
 - Hospitals & Deadline: 41 tracked (33 independent, 38 CAH, 0 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -6.4%; Median days cash 121.3 days
 - Stated Priorities: Rural hospital innovation, Tribal health investments, digital health and remote monitoring, behavioral health crisis response, and workforce
@@ -517,7 +515,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### West Virginia (WV)
 - Agency: West Virginia DHHR / ORH | Official Portal: https://dhhr.wv.gov/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/west-virginia/
-- Allocations & Outlays: Year 1 $199.5M, Year 2 $202.1M, Obligated $401.6M, Reported Outlaid $7.8M (98.1% available)
+- Allocations & Outlays: Year 1 $199.5M, Year 2 $202.1M, Obligated $401.6M, Reported Outlaid $7.8M (98.1% undrawn)
 - Hospitals & Deadline: 27 tracked (7 independent, 21 CAH, 10 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -14.7%; Median days cash 94.7 days
 - Stated Priorities: Rural hospital stabilization, substance use and behavioral health services, EMS modernization, and telehealth expansion
@@ -527,7 +525,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Wisconsin (WI)
 - Agency: Wisconsin DHS | Official Portal: https://www.dhs.wisconsin.gov/rhtp/index.htm
 - Guide: https://ruralhealthdesk.com/rhtp-guide/wisconsin/
-- Allocations & Outlays: Year 1 $203.7M, Year 2 $203.7M, Obligated $407.4M, Reported Outlaid $1.6M (99.6% available)
+- Allocations & Outlays: Year 1 $203.7M, Year 2 $203.7M, Obligated $407.4M, Reported Outlaid $1.6M (99.6% undrawn)
 - Hospitals & Deadline: 72 tracked (20 independent, 58 CAH, 21 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin 2.8%; Median days cash 279.9 days
 - Stated Priorities: Clinical workforce and community health worker upskilling, shared rural digital care infrastructure, and Tribal health grants
@@ -537,12 +535,12 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 ### Wyoming (WY)
 - Agency: Wyoming Department of Health | Official Portal: https://health.wyo.gov/admin/rural-health-transformation-program/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/wyoming/
-- Allocations & Outlays: Year 1 $205.0M, Year 2 $207.2M, Obligated $412.2M, Reported Outlaid $0.1M (100.0% available)
-- Hospitals & Deadline: 21 tracked (14 independent, 19 CAH, 13 awarded) | Year 1 spend-by September 30, 2027
+- Allocations & Outlays: Year 1 $205.0M, Year 2 $207.2M, Obligated $412.2M, Reported Outlaid $0.1M (100.0% undrawn)
+- Hospitals & Deadline: 21 tracked (14 independent, 19 CAH, 17 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -17.3%; Median days cash 131.8 days
 - Stated Priorities: Frontier hospital stabilization, EMS and trauma care, telehealth expansion, and clinical workforce retention
-- Peer Award Sizing (13 awards): Min $584,262, Median $1.8M, Max $7.8M
-- Top Verified Awards: Johnson County Healthcare Center (Buffalo): $7.8M via Johnson County Hospital District (https://ruralhealthdesk.com/hospital/johnson-county-healthcare-center-wy/); Cody Regional Health (Cody): $5.0M (https://ruralhealthdesk.com/hospital/cody-regional-health-wy/); Powell Valley Hospital (Powell): $3.9M via Powell Valley Health Care Inc (https://ruralhealthdesk.com/hospital/powell-valley-hospital-wy/)
+- Peer Award Sizing (17 awards): Min $1.0M, Median $3.8M, Max $7.8M
+- Top Verified Awards: Johnson County Healthcare Center (Buffalo): $7.8M via Johnson County Hospital District (https://ruralhealthdesk.com/hospital/johnson-county-healthcare-center-wy/); Memorial Hospital of Carbon County (Rawlins): $5.8M (https://ruralhealthdesk.com/hospital/memorial-hospital-of-carbon-county-wy/); South Lincoln Medical Center - CAH (Kemmerer): $5.8M via South Lincoln Hospital District (https://ruralhealthdesk.com/hospital/south-lincoln-medical-center-cah-wy/)
 
 ## 4. Top 25 Verified Facility-Level Rural Hospital Awards Nationwide
 | Rank | Hospital | City, State | CCN | Named Legal Recipient | Total Verified Award | Awards | Spend-By | Profile URL |
@@ -562,27 +560,27 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 | 13 | CentraCare Health System - Sauk Centre | Sauk Centre, MN | 241368 | CentraCare Health System | $7.7M | 5 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/centracare-health-system-sauk-centre-mn/ |
 | 14 | Greenwood Leflore Hospital | Greenwood, MS | 250099 | University of Mississippi Medical Center Greenwood Hospital | $7.3M | 2 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/greenwood-leflore-hospital-ms/ |
 | 15 | Norton Sound Regional Hospital | Nome, AK | 021308 | Norton Sound Health Corp. | $7.2M | 8 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/norton-sound-regional-hospital-ak/ |
-| 16 | Edgefield County Healthcare | Edgefield, SC | 421304 | Edgefield County Healthcare | $6.9M | 5 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/edgefield-county-healthcare-sc/ |
-| 17 | Fisher County Hospital District | Rotan, TX | 451313 | Fisher County Hospital District | $6.7M | 7 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/fisher-county-hospital-district-tx/ |
-| 18 | North Country Hospital and Health Center | Newport, VT | 471304 | North Country Hospital & Health Center Inc. | $6.7M | 7 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/north-country-hospital-and-health-center-vt/ |
-| 19 | Benewah Community Hospital | Saint Maries, ID | 131317 | Benewah Community Hospital | $6.6M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/benewah-community-hospital-id/ |
-| 20 | Mobridge Regional Hospital - CAH | Mobridge, SD | 431325 | Mobridge Regional Hospital | $6.4M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/mobridge-regional-hospital-cah-sd/ |
-| 21 | Yukon-Kuskokwim Delta Regional Hospital | Bethel, AK | 020018 | Yukon-Kuskokwim Health Corp. | $6.3M | 4 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/yukon-kuskokwim-delta-reg-hospital-ak/ |
-| 22 | Northwestern Medical Center Inc. | Saint Albans, VT | 470024 | Northwestern Medical Center | $6.2M | 6 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/northwestern-medical-center-inc-vt/ |
-| 23 | Harrison County Hospital | Corydon, IN | 151331 | Harrison County Hospital | $6.1M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/harrison-county-hospital-in/ |
-| 24 | Minnie Hamilton Health System | Grantsville, WV | 511303 | Minnie Hamilton Health Care Center, Inc. | $6.1M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/minnie-hamilton-health-system-wv/ |
-| 25 | Melissa Memorial Hospital | Holyoke, CO | 061305 | East Phillips County Hospital | $5.9M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/melissa-memorial-hospital-co/ |
+| 16 | Fisher County Hospital District | Rotan, TX | 451313 | Fisher County Hospital District | $6.7M | 7 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/fisher-county-hospital-district-tx/ |
+| 17 | North Country Hospital and Health Center | Newport, VT | 471304 | North Country Hospital & Health Center Inc. | $6.7M | 7 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/north-country-hospital-and-health-center-vt/ |
+| 18 | Benewah Community Hospital | Saint Maries, ID | 131317 | Benewah Community Hospital | $6.6M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/benewah-community-hospital-id/ |
+| 19 | Mobridge Regional Hospital - CAH | Mobridge, SD | 431325 | Mobridge Regional Hospital | $6.4M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/mobridge-regional-hospital-cah-sd/ |
+| 20 | Yukon-Kuskokwim Delta Regional Hospital | Bethel, AK | 020018 | Yukon-Kuskokwim Health Corp. | $6.3M | 4 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/yukon-kuskokwim-delta-reg-hospital-ak/ |
+| 21 | Northwestern Medical Center Inc. | Saint Albans, VT | 470024 | Northwestern Medical Center | $6.2M | 6 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/northwestern-medical-center-inc-vt/ |
+| 22 | Harrison County Hospital | Corydon, IN | 151331 | Harrison County Hospital | $6.1M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/harrison-county-hospital-in/ |
+| 23 | Minnie Hamilton Health System | Grantsville, WV | 511303 | Minnie Hamilton Health Care Center, Inc. | $6.1M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/minnie-hamilton-health-system-wv/ |
+| 24 | Melissa Memorial Hospital | Holyoke, CO | 061305 | East Phillips County Hospital | $5.9M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/melissa-memorial-hospital-co/ |
+| 25 | Bonner General Hospital | Sandpoint, ID | 131328 | Bonner General Hospital, Inc. | $5.8M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/bonner-general-hospital-id/ |
 
 ## 5. Federal Statutory Caps, Single Audit Thresholds & Eligible Programs
-- RHTP Statutory Caps (P.L. 119-21, Sec. 71401): Full EHR replacement capped at 5 percent, combined administrative costs capped at 10 percent, direct provider payments capped at 15 percent, and facility renovations capped at 20 percent. Ground-up construction, supplanting existing funds, and 2 CFR 200.216 restricted telecom equipment are barred.
+- RHTP Statutory & CMS Guidance Caps (P.L. 119-21, Sec. 71401): Statute limits state-level administrative costs to 10 percent (42 U.S.C. 1397ee(h)). CMS program guidance limits Category B direct healthcare provider payments to 15 percent, Category J minor building alterations (requiring CMS prior approval) and clinical equipment replacement to 20 percent, and full EHR replacement to 5 percent where a HITECH-era EHR was in place on September 1, 2025. Major renovations, building expansions, ground-up construction, broadband infrastructure, supplanting existing funds, and 2 CFR 200.216 restricted telecom equipment are barred.
 - Single Audit Threshold (2 CFR 200.501): Non-federal entities expending $1,000,000 or more across all federal direct and pass-through awards in a fiscal year beginning on or after October 1, 2024 require a Single Audit. For-profit subrecipients confirm state pass-through audit clauses under 2 CFR 200.501(i), and for-profit direct HHS recipients follow 2 CFR 300.218(d) (effective October 1, 2025).
 - Additional Eligible Rural Hospital Programs: HRSA Medicare Rural Hospital Flexibility Program (Flex, Critical Access Hospitals), HRSA Small Rural Hospital Improvement Program (SHIP, small rural hospitals), HRSA Rural Health Network Development (HRSA-27-051) and Planning (HRSA-27-048), HRSA Rural Communities Opioid Response Program (RCORP), and USDA Community Facilities Direct Loans and Grants (covers ground-up construction and major fixed imaging barred under RHTP).
 
 ## 6. Reference Guides, Interactive Tools, Advisory Model & Open-Data Endpoints
 - Reference Guides & CFO Self-Check Tools: https://ruralhealthdesk.com/tools/ | https://ruralhealthdesk.com/tools/grant-eligibility-finder/ | https://ruralhealthdesk.com/tools/procurement-checker/ | https://ruralhealthdesk.com/tools/single-audit-checker/ | https://ruralhealthdesk.com/guides/ | https://ruralhealthdesk.com/guides/rhtp-year-2-rfa-calendar-2027/ | https://ruralhealthdesk.com/guides/rhtp-single-audit-2-cfr-200/ | https://ruralhealthdesk.com/guides/rhtp-grant-writing-fees-2-cfr-200/ | https://ruralhealthdesk.com/guides/rhtp-procurement-shield-and-pbc-crosswalk/ | https://ruralhealthdesk.com/guides/rural-hospital-federal-grants-comparison/
-- 2027 Live RHTP Solicitation & Year 2 RFA Calendar: https://ruralhealthdesk.com/guides/rhtp-year-2-rfa-calendar-2027/ tracks verified January 2027 open state RFA deadlines (Missouri Category 4 Digital Innovation and RPM closing January 13, 2027 with 20 percent match; Wyoming Maternal Care Round 2 closing January 15, 2027 and Healthy Wyoming Community Grants closing January 29, 2027; Mississippi EMS Treat-In-Place Pilot closing January 22, 2027) plus upcoming 2027 Budget Period 2 state funding windows (California, Florida, Wisconsin, Maryland, Louisiana, Texas, Kansas, Iowa, New Mexico, Colorado) linked directly to official state agency portals.
+- 2027 Live RHTP Solicitation & Year 2 RFA Calendar: https://ruralhealthdesk.com/guides/rhtp-year-2-rfa-calendar-2027/ tracks verified January 2027 open state RFA deadlines (Missouri Category 4 Digital Innovation and RPM closing January 13, 2027 with 20 percent match; Wyoming Maternal Care Round 2 closing January 15, 2027 and Healthy Wyoming Community Grants closing January 29, 2027; Mississippi EMS Treat-In-Place Pilot closing January 22, 2027), published 2027 Budget Period 2 state activity (California, Florida, Wisconsin, Maryland, Louisiana), and the largest remaining Year 2 state pools nationwide, linked directly to official state agency portals.
 - Pre-Award Grant Preparation: Eligibility and program-limit review across state RHTP, HRSA, and USDA tracks plus submission-ready application packages (CMS Medicare cost report narrative, line-item budget justification, partner letters, board summary). Fixed fee paid strictly from unrestricted hospital operating funds (non-contingent, never a percentage of grant awards, aligned with 2 CFR 200.459 and 200.460).
-- Post-Award Grant Operations & Compliance: Separately procured under normal hospital purchasing policies (2 CFR 200.320) for active federal award holders. Deliverables cover monthly reimbursement packets, expenditure and 10 percent budget-modification tracking (2 CFR 200.308), Single Audit procurement folders (2 CFR 200.320, SAM.gov 200.214, 200.216, Appendix II checklists), and quarterly/annual progress reports. May qualify within allowable grant administrative cost caps where permitted, including the RHTP 10 percent combined administrative cap under P.L. 119-21. Operational compliance binders only, not CPA audit opinions or legal counsel.
+- Post-Award Grant Operations & Compliance: Separately procured under normal hospital purchasing policies (2 CFR 200.320) for active federal award holders. Deliverables cover monthly reimbursement packets, expenditure and 10 percent budget-modification tracking (2 CFR 200.308), Single Audit procurement folders (2 CFR 200.320, SAM.gov 200.214, 200.216, Appendix II checklists), and quarterly/annual progress reports. Allowable direct project administration follows the state subrecipient agreement and indirect-cost terms (distinct from the P.L. 119-21 statutory 10 percent state-level administrative ceiling). Operational compliance binders only, not CPA audit opinions or legal counsel.
 - Strict Vendor Independence (2 CFR 200.319(b)): Zero vendor commissions, referral fees, or manufacturer incentives; full hospital ownership of deliverables and zero patient-level PHI.
 - Open-Data Hub & Downloads (CC BY 4.0): https://ruralhealthdesk.com/open-data/ | https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv | https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.json | https://ruralhealthdesk.com/rhtp/rhtp-awarded-hospitals.csv | https://ruralhealthdesk.com/data/rhtp-award-actions.csv | https://ruralhealthdesk.com/data/rural-hospitals-benchmark.csv | https://ruralhealthdesk.com/data/state-signals.json | https://ruralhealthdesk.com/data/rhd-worker-snapshot.json | https://ruralhealthdesk.com/data/release-manifest.json | https://ruralhealthdesk.com/ai-index.json
 - Live Read-Only Public REST API & Streamable HTTP MCP Server: https://rhd-open-data.jbrilliant97.workers.dev/v1/summary | /v1/states/{code} | /v1/states/{code}/benchmark | /v1/national-benchmarks | /v1/hospitals | /v1/hospitals/{ccn} | /v1/compare | /v1/procurement-check | /v1/eligibility-check | /v1/signals | /v1/changelog | /v1/openapi.json | /.well-known/mcp.json | POST /mcp (zero authentication, read-only public records with SHA-256 snapshot receipts)

@@ -19,8 +19,8 @@
     "total_hospitals": 1839,
     "independent_hospitals": 860,
     "cah_hospitals": 1384,
-    "awarded_hospitals": 687,
-    "indexable_profiles": 961,
+    "awarded_hospitals": 682,
+    "indexable_profiles": 962,
     "total_y1_alloc_m": 9999.5,
     "total_y2_alloc_m": 9999.2,
     "total_oblig_m": 20000,
@@ -738,21 +738,21 @@
       "spend_deadline": "2027-09-30",
       "spend_deadline_label": "September 30, 2027",
       "spend_deadline_is_past": false,
-      "focus": "Regional Rural Health Hubs, health information exchange and data integration, clinical workforce pipelines, and Tribal care",
+      "focus": "Regional Rural Health Hubs, health information exchange, clinical workforce pipelines, and Tribal care; MDHHS published a CMS-review-contingent subrecipient list pending final execution",
       "barred_rules": "Under P.L. 119-21 (Sec. 71401), CMS RHTP program terms, and 2 CFR Part 200: new ground-up construction, supplanting existing funding sources, and prohibited telecom vendors (2 CFR 200.216) are barred. Program budget-period caps limit full EHR replacement to 5 percent, state administrative costs to 10 percent, direct provider payments to 15 percent, and facility renovations or infrastructure to 20 percent.",
       "state_food_rule": "",
       "total_hospitals": 54,
       "independent_hospitals": 16,
       "cah_count": 36,
-      "awarded_hospitals_count": 7,
+      "awarded_hospitals_count": 0,
       "median_operating_margin_pct": -3.2,
       "median_days_cash": 115.3,
       "rhtp_peer_sizing": {
-        "cohort_label": "Michigan public rural hospital awards",
-        "count": 7,
-        "min_usd": 83333,
-        "median_usd": 330000,
-        "max_usd": 1000000
+        "cohort_label": "No verified in-state hospital subawards published yet in Michigan",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
       }
     },
     {
@@ -1338,15 +1338,15 @@
       "total_hospitals": 12,
       "independent_hospitals": 2,
       "cah_count": 3,
-      "awarded_hospitals_count": 5,
+      "awarded_hospitals_count": 3,
       "median_operating_margin_pct": -15.8,
       "median_days_cash": 121,
       "rhtp_peer_sizing": {
-        "cohort_label": "South Carolina Critical Access Hospital RHTP awards",
-        "count": 2,
+        "cohort_label": "South Carolina rural hospital RHTP awards",
+        "count": 3,
         "min_usd": 3046165,
-        "median_usd": 4960351,
-        "max_usd": 6874537
+        "median_usd": 9712520,
+        "max_usd": 13438749
       }
     },
     {
@@ -1668,14 +1668,14 @@
       "total_hospitals": 21,
       "independent_hospitals": 14,
       "cah_count": 19,
-      "awarded_hospitals_count": 13,
+      "awarded_hospitals_count": 17,
       "median_operating_margin_pct": -17.3,
       "median_days_cash": 131.8,
       "rhtp_peer_sizing": {
         "cohort_label": "Wyoming public rural hospital awards",
-        "count": 13,
-        "min_usd": 584262,
-        "median_usd": 1750000,
+        "count": 17,
+        "min_usd": 1000000,
+        "median_usd": 3847000,
         "max_usd": 7799858
       }
     }

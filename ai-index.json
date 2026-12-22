@@ -83,14 +83,14 @@
     "total_hospitals": 1839,
     "independent_hospitals": 860,
     "cah_hospitals": 1384,
-    "awarded_hospitals": 687,
-    "million_plus_awarded_hospitals": 357,
-    "alias_matched_awards": 59,
-    "indexable_profiles": 961,
+    "awarded_hospitals": 682,
+    "million_plus_awarded_hospitals": 359,
+    "alias_matched_awards": 65,
+    "indexable_profiles": 962,
     "states_count": 50,
-    "states_with_published_hospital_awards": 36,
-    "total_facility_award_records": 1267,
-    "total_facility_awards_usd": 1123554531,
+    "states_with_published_hospital_awards": 35,
+    "total_facility_award_records": 1261,
+    "total_facility_awards_usd": 1132721207,
     "total_y1_alloc_m": 9999.5,
     "total_y2_alloc_m": 9999.2,
     "total_oblig_m": 20000,
@@ -103,10 +103,10 @@
     "rhtp_authority": "P.L. 119-21, Sec. 71401",
     "five_year_total_usd": 50000000000,
     "budget_caps_pct": {
-      "ehr_replacement": 5,
-      "combined_admin": 10,
-      "direct_provider_payments": 15,
-      "facility_renovations": 20
+      "ehr_replacement_with_hitech_2025": 5,
+      "state_admin_ceiling_statute": 10,
+      "category_b_healthcare_payments": 15,
+      "category_j_minor_alterations_and_equipment": 20
     },
     "single_audit_threshold_usd": 1000000,
     "single_audit_citation": "2 CFR 200.501",
@@ -131,11 +131,11 @@
     },
     {
       "q": "How is post-award grant operations and compliance structured?",
-      "a": "Built for hospitals holding active RHTP and federal awards managing spend-down deadlines and Single Audit readiness once annual federal expenditures reach $1,000,000 (2 CFR 200.501), post-award support delivers state reimbursement packets, expenditure and 10 percent budget-modification tracking (2 CFR 200.308), Single Audit procurement folders (2 CFR 200.320, SAM.gov 200.214, 200.216, Appendix II checklists), and quarterly/annual progress reports. It is engaged separately under normal hospital procurement rules, may qualify within allowable grant administrative caps where permitted (including the RHTP 10 percent combined administrative cap under P.L. 119-21), and delivers operational compliance binders rather than CPA audit opinions or legal advice."
+      "a": "Built for hospitals holding active RHTP and federal awards managing spend-down deadlines and Single Audit readiness once annual federal expenditures reach $1,000,000 (2 CFR 200.501), post-award support delivers state reimbursement packets, expenditure and 10 percent budget-modification tracking (2 CFR 200.308), Single Audit procurement folders (2 CFR 200.320, SAM.gov 200.214, 200.216, Appendix II checklists), and quarterly/annual progress reports. It is engaged separately under normal hospital procurement rules, follows allowable subrecipient grant administration rules in the state award agreement (distinct from the P.L. 119-21 statutory 10 percent state-level administrative ceiling), and delivers operational compliance binders rather than CPA audit opinions or legal advice."
     },
     {
-      "q": "What are the statutory budget caps under RHTP (P.L. 119-21)?",
-      "a": "Under P.L. 119-21 Sec. 71401, RHTP budget periods cap full EHR replacement at 5 percent, combined administrative costs at 10 percent, direct provider payments at 15 percent, and facility renovations at 20 percent, while barring new ground-up construction, supplanting existing funds, and 2 CFR 200.216 restricted telecom equipment."
+      "q": "What are the statutory and CMS guidance budget caps under RHTP (P.L. 119-21)?",
+      "a": "Under P.L. 119-21 Sec. 71401 (42 U.S.C. 1397ee(h)), state-level administrative costs are capped at 10 percent. CMS program guidance limits Category B direct healthcare provider payments to 15 percent, Category J minor building alterations (requiring CMS prior approval) and clinical equipment replacement to 20 percent, and full EHR replacement to 5 percent where a HITECH-era EHR was in place on September 1, 2025, while barring major renovations, building expansions, ground-up construction, broadband infrastructure, supplanting existing funds, and 2 CFR 200.216 restricted telecom equipment."
     },
     {
       "q": "When does a rural hospital trigger a federal Single Audit on RHTP funds?",
@@ -179,7 +179,7 @@
     },
     {
       "q": "Why are some hospital profiles marked noindex?",
-      "a": "All 1,839 tracked hospitals remain searchable, while search indexing focuses on the 961 complete profiles covering independent rural hospitals carrying fiscal-year-labeled CMS cost report metrics or verified facility awards, plus non-system-named facilities holding major public awards."
+      "a": "All 1,839 tracked hospitals remain searchable, while search indexing focuses on the 962 complete profiles covering independent rural hospitals carrying fiscal-year-labeled CMS cost report metrics or verified facility awards, plus non-system-named facilities holding major public awards."
     },
     {
       "q": "Where can analysts download the 50-state RHTP dataset or query the read-only API?",
@@ -1223,47 +1223,22 @@
       "spend_deadline": "2027-09-30",
       "spend_deadline_label": "September 30, 2027",
       "spend_deadline_is_past": false,
-      "focus": "Regional Rural Health Hubs, health information exchange and data integration, clinical workforce pipelines, and Tribal care",
+      "focus": "Regional Rural Health Hubs, health information exchange, clinical workforce pipelines, and Tribal care; MDHHS published a CMS-review-contingent subrecipient list pending final execution",
       "state_food_rule": "",
       "total_hospitals": 54,
       "independent_hospitals": 16,
       "cah_count": 36,
-      "awarded_hospitals_count": 7,
+      "awarded_hospitals_count": 0,
       "median_operating_margin_pct": -3.2,
       "median_days_cash": 115.3,
       "rhtp_peer_sizing": {
-        "cohort_label": "Michigan public rural hospital awards",
-        "count": 7,
-        "min_usd": 83333,
-        "median_usd": 330000,
-        "max_usd": 1000000
+        "cohort_label": "No verified in-state hospital subawards published yet in Michigan",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
       },
-      "top_awarded_hospitals": [
-        {
-          "name": "Insight Hospital and Medical Center Coldwater",
-          "named_recipient": "Insight Hospital and Medical Center - Coldwater",
-          "city": "Coldwater",
-          "amount_usd": 1000000,
-          "program_label": "Improving Care Delivery and Access through Transportation",
-          "url": "https://ruralhealthdesk.com/hospital/insight-hospital-and-medical-center-coldwater-mi/"
-        },
-        {
-          "name": "Helen Newberry Joy Hospital",
-          "named_recipient": "Helen Newberry Joy Hospital",
-          "city": "Newberry",
-          "amount_usd": 500000,
-          "program_label": "Rural Provider Recruitment, Retention, and Capacity Fund",
-          "url": "https://ruralhealthdesk.com/hospital/helen-newberry-joy-hospital-mi/"
-        },
-        {
-          "name": "Mackinac Straits Hospital and Health Center",
-          "named_recipient": "Mackinac Straights Health System",
-          "city": "Saint Ignace",
-          "amount_usd": 500000,
-          "program_label": "Rural Provider Recruitment, Retention, and Capacity Fund",
-          "url": "https://ruralhealthdesk.com/hospital/mackinac-straits-hospital-and-health-center-mi/"
-        }
-      ]
+      "top_awarded_hospitals": []
     },
     {
       "code": "MN",
@@ -2106,15 +2081,15 @@
       "total_hospitals": 12,
       "independent_hospitals": 2,
       "cah_count": 3,
-      "awarded_hospitals_count": 5,
+      "awarded_hospitals_count": 3,
       "median_operating_margin_pct": -15.8,
       "median_days_cash": 121,
       "rhtp_peer_sizing": {
-        "cohort_label": "South Carolina Critical Access Hospital RHTP awards",
-        "count": 2,
+        "cohort_label": "South Carolina rural hospital RHTP awards",
+        "count": 3,
         "min_usd": 3046165,
-        "median_usd": 4960351,
-        "max_usd": 6874537
+        "median_usd": 9712520,
+        "max_usd": 13438749
       },
       "top_awarded_hospitals": [
         {
@@ -2134,12 +2109,12 @@
           "url": "https://ruralhealthdesk.com/hospital/newberry-county-memorial-hospital-sc/"
         },
         {
-          "name": "Edgefield County Healthcare",
-          "named_recipient": "Edgefield County Healthcare",
-          "city": "Edgefield",
-          "amount_usd": 6874537,
-          "program_label": "State RHTP Subaward (Year 1)",
-          "url": "https://ruralhealthdesk.com/hospital/edgefield-county-healthcare-sc/"
+          "name": "Allendale County Hospital",
+          "named_recipient": "Allendale County Hospital",
+          "city": "Fairfax",
+          "amount_usd": 3046165,
+          "program_label": "SC RHTP (Shoring Up To Sustainability): Facility Enhancements",
+          "url": "https://ruralhealthdesk.com/hospital/allendale-county-hospital-sc/"
         }
       ]
     },
@@ -2636,14 +2611,14 @@
       "total_hospitals": 21,
       "independent_hospitals": 14,
       "cah_count": 19,
-      "awarded_hospitals_count": 13,
+      "awarded_hospitals_count": 17,
       "median_operating_margin_pct": -17.3,
       "median_days_cash": 131.8,
       "rhtp_peer_sizing": {
         "cohort_label": "Wyoming public rural hospital awards",
-        "count": 13,
-        "min_usd": 584262,
-        "median_usd": 1750000,
+        "count": 17,
+        "min_usd": 1000000,
+        "median_usd": 3847000,
         "max_usd": 7799858
       },
       "top_awarded_hospitals": [
@@ -2656,20 +2631,20 @@
           "url": "https://ruralhealthdesk.com/hospital/johnson-county-healthcare-center-wy/"
         },
         {
-          "name": "Cody Regional Health",
-          "named_recipient": "Cody Regional Health",
-          "city": "Cody",
-          "amount_usd": 4950000,
+          "name": "Memorial Hospital of Carbon County",
+          "named_recipient": "Memorial Hospital of Carbon County",
+          "city": "Rawlins",
+          "amount_usd": 5750000,
           "program_label": "Establishment of the \"Critical Access Hospital - Basic\" (CAHB)",
-          "url": "https://ruralhealthdesk.com/hospital/cody-regional-health-wy/"
+          "url": "https://ruralhealthdesk.com/hospital/memorial-hospital-of-carbon-county-wy/"
         },
         {
-          "name": "Powell Valley Hospital",
-          "named_recipient": "Powell Valley Health Care Inc",
-          "city": "Powell",
-          "amount_usd": 3880633,
+          "name": "South Lincoln Medical Center - CAH",
+          "named_recipient": "South Lincoln Hospital District",
+          "city": "Kemmerer",
+          "amount_usd": 5750000,
           "program_label": "Establishment of the \"Critical Access Hospital - Basic\" (CAHB)",
-          "url": "https://ruralhealthdesk.com/hospital/powell-valley-hospital-wy/"
+          "url": "https://ruralhealthdesk.com/hospital/south-lincoln-medical-center-cah-wy/"
         }
       ]
     }
@@ -2886,20 +2861,6 @@
       "url": "https://ruralhealthdesk.com/hospital/norton-sound-regional-hospital-ak/"
     },
     {
-      "ccn": "421304",
-      "name": "Edgefield County Healthcare",
-      "named_recipient": "Edgefield County Healthcare",
-      "city": "Edgefield",
-      "state": "SC",
-      "is_cah": true,
-      "is_independent": false,
-      "total_verified_awards_usd": 6874537,
-      "award_count": 5,
-      "primary_program": "State RHTP Subaward (Year 1)",
-      "spend_by": "",
-      "url": "https://ruralhealthdesk.com/hospital/edgefield-county-healthcare-sc/"
-    },
-    {
       "ccn": "451313",
       "name": "Fisher County Hospital District",
       "named_recipient": "Fisher County Hospital District",
@@ -3024,6 +2985,20 @@
       "primary_program": "State RHTP Year 1 Grant Award",
       "spend_by": "",
       "url": "https://ruralhealthdesk.com/hospital/melissa-memorial-hospital-co/"
+    },
+    {
+      "ccn": "131328",
+      "name": "Bonner General Hospital",
+      "named_recipient": "Bonner General Hospital, Inc.",
+      "city": "Sandpoint",
+      "state": "ID",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 5802165,
+      "award_count": 1,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "",
+      "url": "https://ruralhealthdesk.com/hospital/bonner-general-hospital-id/"
     }
   ]
 }
