@@ -1,105 +1,579 @@
 {
-  "schema_version": "1.0",
-  "brand": "Rural Health Desk",
-  "url": "https://ruralhealthdesk.com/",
+  "organization": "Rural Health Desk",
   "founder": "Justin Brilliant",
-  "contact_email": "justin@ruralhealthdesk.com",
-  "updated_on": "2026-12-20",
-  "niche_focus": "Flat-Fee Grant Writing, CMS Financial Benchmarking, and 2 CFR 200 Compliance for Independent Rural Hospitals and Critical Access Hospitals",
-  "verified_metrics": {
-    "states_tracked": 50,
-    "rhtp_obligated_usd_millions": 20000.03,
-    "rural_hospitals_indexed": 1839,
-    "independent_rural_hospitals": 862,
-    "rich_hospital_profiles": 305
+  "url": "https://ruralhealthdesk.com/",
+  "contact_url": "https://ruralhealthdesk.com/contact/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "as_of": "2026-12-21",
+  "summary": {
+    "total_hospitals": 1839,
+    "independent_hospitals": 860,
+    "cah_hospitals": 1384,
+    "awarded_hospitals": 602,
+    "indexable_profiles": 436,
+    "states_count": 50,
+    "total_oblig_b": 20,
+    "reported_outlay_m": 347.1
   },
-  "datasets": [
-    {
-      "name": "50-State RHTP Summary CSV",
-      "format": "text/csv",
-      "url": "https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv"
-    },
-    {
-      "name": "Rural Hospital Benchmark JSON",
-      "format": "application/json",
-      "url": "https://ruralhealthdesk.com/lookup/hospitals-index.json"
-    },
-    {
-      "name": "State Benchmark JSON",
-      "format": "application/json",
-      "url": "https://ruralhealthdesk.com/lookup/states-index.json"
-    }
-  ],
-  "canonical_guides": [
-    {
-      "title": "2026 RHTP & Rural Hospital FAQ Guide",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/"
-    },
-    {
-      "title": "50-State RHTP Funding Tracker",
-      "url": "https://ruralhealthdesk.com/rhtp/"
-    },
-    {
-      "title": "For Independent Rural Hospitals",
-      "url": "https://ruralhealthdesk.com/hospitals/"
-    },
-    {
-      "title": "Interactive Hospital Lookup",
-      "url": "https://ruralhealthdesk.com/lookup/"
-    },
-    {
-      "title": "Retiring Medical Equipment Buyback",
-      "url": "https://ruralhealthdesk.com/equipment/"
-    }
-  ],
+  "csv_url": "https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv",
   "faqs": [
     {
-      "question": "What is the Rural Health Transformation Program (RHTP)?",
-      "answer": "RHTP is a $50B five-year federal rural health initiative spanning all 50 states. Public USAspending records track $20.00B in state obligations across rural hospital modernization, telehealth, workforce stability, and clinical infrastructure."
+      "q": "What does Rural Health Desk do?",
+      "a": "Rural Health Desk serves independent rural and Critical Access Hospitals across two standalone hospital-side engagements: pre-award grant preparation for state RHTP, HRSA, and USDA applications, and separately engaged post-award grant operations and compliance documentation for active federal awards."
     },
     {
-      "question": "How many rural hospitals are tracked in the Rural Health Atlas?",
-      "answer": "The public Rural Health Atlas indexes 1,839 US rural hospitals across 50 states, including 862 independent rural and Critical Access Hospitals. Every record comes strictly from public CMS, HRSA, IRS Form 990, and USAspending filings."
+      "q": "How is pre-award grant preparation structured?",
+      "a": "Rural Health Desk reviews eligibility and statutory caps across state RHTP, HRSA, and USDA tracks, then prepares the complete submission-ready package (CMS Medicare cost report narrative, line-item budget justification, partner letters, and board summary) for a fixed fee paid strictly from unrestricted hospital operating funds (non-contingent, never a percentage of grant awards, aligned with 2 CFR 200.459 and 200.460)."
     },
     {
-      "question": "How can an independent rural hospital CEO get a free RHTP brief?",
-      "answer": "Any independent rural hospital executive can request a free two-page hospital brief by email or through the website form. There is zero cost, zero obligation, and no sales call required."
+      "q": "How is post-award grant operations and compliance structured?",
+      "a": "Built for hospitals holding active RHTP and federal awards managing spend-down deadlines and Single Audit readiness once annual federal expenditures reach $1,000,000 (2 CFR 200.501), post-award support delivers state reimbursement packets, expenditure and 10 percent budget-modification tracking (2 CFR 200.308), Single Audit procurement folders (2 CFR 200.320, SAM.gov 200.214, 200.216, Appendix II checklists), and quarterly/annual progress reports. It is engaged separately under normal hospital procurement rules, may qualify within allowable grant administrative caps where permitted (including the RHTP 10 percent combined administrative cap under P.L. 119-21), and delivers operational compliance binders rather than CPA audit opinions or legal advice."
     },
     {
-      "question": "How does Rural Health Desk price hospital grant writing?",
-      "answer": "I offer a $3,500 flat-fee First-Grant Pilot for one priority RHTP, HRSA, or USDA application plus a board benchmark packet. Hospitals that want year-round support can step into a $1,500 per month Grants and Compliance Desk covering two to four grants per year."
+      "q": "How many rural hospitals are tracked on ruralhealthdesk.com?",
+      "a": "Rural Health Desk tracks 1,839 rural hospitals across 50 US states, including 860 independent (non-system) facilities."
     },
     {
-      "question": "Why is flat-fee grant writing better than a contingency percentage?",
-      "answer": "Federal Uniform Guidance under 2 CFR 200 generally bars paying percentage-of-award writing fees out of federal grant proceeds. Flat-fee billing keeps your hospital Single Audit clean and keeps every awarded dollar in your community."
+      "q": "What is the Rural Health Transformation Program (RHTP)?",
+      "a": "RHTP is a five-year federal initiative funding rural healthcare transformation across all 50 states. Public award notices and USAspending records tracked here total $20.00B in Year 1 and Year 2 obligations, with $347.1M reported outlaid as of December 2026 (USAspending outlays lag actual drawdowns)."
     },
     {
-      "question": "Does Rural Health Desk accept vendor kickbacks on hospital grant projects?",
-      "answer": "No. Under 2 CFR 200.319(b), anyone involved in drafting grant specifications or procurement documentation cannot accept supplier commissions on those purchases. I take zero vendor fees on any grant-written project or active hospital desk account."
+      "q": "Where do the hospital financial figures come from?",
+      "a": "Every hospital financial figure comes from CMS Medicare cost reports (Hospital Cost Report Information System), labeled with the exact fiscal year end on file."
     },
     {
-      "question": "Does a hospital need to share patient records or PHI?",
-      "answer": "No. Grant applications, CMS peer benchmarks, HRSA shortage justifications, and board packets never require patient-level data. I work strictly with public federal and state filings plus CFO-approved operational numbers."
+      "q": "How are public state award records matched to hospitals?",
+      "a": "Awards are matched strictly within the same state using CMS CCN, canonical hospital name, DBA, or verified governing legal-entity aliases such as county health service districts, hospital districts, and hospital foundations."
     },
     {
-      "question": "What federal grants besides RHTP fit small rural hospitals?",
-      "answer": "Independent rural hospitals also compete for HRSA Flex and SHIP rural hospital improvement funds, HRSA maternal and behavioral health grants backed by HPSA shortage scores, and rolling USDA Community Facilities grants and loans for equipment and facility upgrades."
+      "q": "Does Rural Health Desk display public pricing?",
+      "a": "No. Engagement terms are fixed-fee and discussed privately after leadership reviews a hospital-specific funding brief."
     },
     {
-      "question": "Can a Critical Access Hospital sell retiring CT, MRI, or C-arm equipment?",
-      "answer": "Yes. On a strictly separate track from grant writing, vetted national imaging buyers purchase retiring CT scanners, MRI systems, C-arms, ultrasound fleets, digital X-ray rooms, and patient monitors with licensed removal and HIPAA media sanitization."
+      "q": "Why does Rural Health Desk avoid percentage-of-grant fees?",
+      "a": "Under 2 CFR 200.459 and 200.460, pre-award proposal preparation is paid directly from unrestricted hospital operating funds on a fixed-fee basis and cannot be structured as a contingency percentage paid from federal grant proceeds."
     },
     {
-      "question": "How does 2 CFR 200.313 apply to grant-funded hospital equipment?",
-      "answer": "Under 2 CFR 200.313, hospitals replacing grant-funded clinical assets can dispose of retiring units by documenting fair-market competing bids and recording proceeds according to federal grant rules."
+      "q": "Does Rural Health Desk accept vendor commissions or kickbacks?",
+      "a": "No. Under 2 CFR 200.319(b), firms drafting specifications or statements of work cannot compete on the resulting procurement. Rural Health Desk remains strictly hospital-side."
     },
     {
-      "question": "Where can analysts download the 50-state RHTP dataset?",
-      "answer": "Anyone can download the clean zero-PII 50-state CSV at ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv or search every hospital interactively at ruralhealthdesk.com/lookup/."
+      "q": "Do hospitals need to share patient records or PHI?",
+      "a": "No. Applications and benchmark packets rely on public federal and state filings plus CFO-approved aggregate operational figures."
     },
     {
-      "question": "Who runs Rural Health Desk?",
-      "answer": "Rural Health Desk is founded and run directly by Justin Brilliant. Contact him at justin@ruralhealthdesk.com or (847) 989-1727."
+      "q": "What federal grant programs besides RHTP fit rural hospitals?",
+      "a": "Relevant programs include HRSA Flex and SHIP, HRSA Rural Health Network Development, HRSA RCORP behavioral health grants, and USDA Community Facilities direct loans and grants."
+    },
+    {
+      "q": "Why are some hospital profiles marked noindex?",
+      "a": "All 1,839 tracked hospitals remain searchable, while search indexing focuses on the 436 complete profiles containing fiscal-year-labeled CMS cost reports and verified public award records."
+    },
+    {
+      "q": "Where can analysts download the 50-state RHTP dataset?",
+      "a": "The zero-PII 50-state summary CSV is available free under CC BY 4.0 at https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv."
+    }
+  ],
+  "states": [
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/alaska/",
+      "y1_alloc_m": 272.2,
+      "y2_alloc_m": 272.7,
+      "pct_outlaid": 1.1,
+      "independent_hospitals": 9,
+      "total_hospitals": 16
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/alabama/",
+      "y1_alloc_m": 203.4,
+      "y2_alloc_m": 199.3,
+      "pct_outlaid": 0.1,
+      "independent_hospitals": 10,
+      "total_hospitals": 29
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/arkansas/",
+      "y1_alloc_m": 208.8,
+      "y2_alloc_m": 207.8,
+      "pct_outlaid": 0,
+      "independent_hospitals": 18,
+      "total_hospitals": 42
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/arizona/",
+      "y1_alloc_m": 167,
+      "y2_alloc_m": 165,
+      "pct_outlaid": 0.6,
+      "independent_hospitals": 14,
+      "total_hospitals": 23
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/california/",
+      "y1_alloc_m": 233.6,
+      "y2_alloc_m": 231.1,
+      "pct_outlaid": 4.7,
+      "independent_hospitals": 20,
+      "total_hospitals": 46
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/colorado/",
+      "y1_alloc_m": 200.1,
+      "y2_alloc_m": 197.2,
+      "pct_outlaid": 0.3,
+      "independent_hospitals": 29,
+      "total_hospitals": 42
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/connecticut/",
+      "y1_alloc_m": 154.2,
+      "y2_alloc_m": 153.7,
+      "pct_outlaid": 2.5,
+      "independent_hospitals": 0,
+      "total_hospitals": 2
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/delaware/",
+      "y1_alloc_m": 157.4,
+      "y2_alloc_m": 160.3,
+      "pct_outlaid": 10.8,
+      "independent_hospitals": 0,
+      "total_hospitals": 0
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/florida/",
+      "y1_alloc_m": 209.9,
+      "y2_alloc_m": 203.8,
+      "pct_outlaid": 0.1,
+      "independent_hospitals": 9,
+      "total_hospitals": 18
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/georgia/",
+      "y1_alloc_m": 218.9,
+      "y2_alloc_m": 221.7,
+      "pct_outlaid": 0.4,
+      "independent_hospitals": 22,
+      "total_hospitals": 54
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/hawaii/",
+      "y1_alloc_m": 188.9,
+      "y2_alloc_m": 189.6,
+      "pct_outlaid": 0.9,
+      "independent_hospitals": 2,
+      "total_hospitals": 11
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/iowa/",
+      "y1_alloc_m": 209,
+      "y2_alloc_m": 216,
+      "pct_outlaid": 5.1,
+      "independent_hospitals": 36,
+      "total_hospitals": 89
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/idaho/",
+      "y1_alloc_m": 186,
+      "y2_alloc_m": 182.7,
+      "pct_outlaid": 0.1,
+      "independent_hospitals": 18,
+      "total_hospitals": 28
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/illinois/",
+      "y1_alloc_m": 193.4,
+      "y2_alloc_m": 190.5,
+      "pct_outlaid": 0.1,
+      "independent_hospitals": 30,
+      "total_hospitals": 60
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/indiana/",
+      "y1_alloc_m": 206.9,
+      "y2_alloc_m": 208.9,
+      "pct_outlaid": 1.1,
+      "independent_hospitals": 13,
+      "total_hospitals": 43
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/kansas/",
+      "y1_alloc_m": 221.9,
+      "y2_alloc_m": 225.9,
+      "pct_outlaid": 3.3,
+      "independent_hospitals": 59,
+      "total_hospitals": 97
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/kentucky/",
+      "y1_alloc_m": 212.9,
+      "y2_alloc_m": 211.3,
+      "pct_outlaid": 2.2,
+      "independent_hospitals": 20,
+      "total_hospitals": 48
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/louisiana/",
+      "y1_alloc_m": 208.4,
+      "y2_alloc_m": 211.9,
+      "pct_outlaid": 0.1,
+      "independent_hospitals": 26,
+      "total_hospitals": 51
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/massachusetts/",
+      "y1_alloc_m": 162,
+      "y2_alloc_m": 158.4,
+      "pct_outlaid": 0.1,
+      "independent_hospitals": 0,
+      "total_hospitals": 5
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/maryland/",
+      "y1_alloc_m": 168.2,
+      "y2_alloc_m": 168.4,
+      "pct_outlaid": 0.1,
+      "independent_hospitals": 0,
+      "total_hospitals": 2
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/maine/",
+      "y1_alloc_m": 190,
+      "y2_alloc_m": 190.4,
+      "pct_outlaid": 0.8,
+      "independent_hospitals": 10,
+      "total_hospitals": 21
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/michigan/",
+      "y1_alloc_m": 173.1,
+      "y2_alloc_m": 170.6,
+      "pct_outlaid": 0.2,
+      "independent_hospitals": 16,
+      "total_hospitals": 54
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/minnesota/",
+      "y1_alloc_m": 193.1,
+      "y2_alloc_m": 190.8,
+      "pct_outlaid": 0.6,
+      "independent_hospitals": 39,
+      "total_hospitals": 87
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/missouri/",
+      "y1_alloc_m": 216.3,
+      "y2_alloc_m": 218.6,
+      "pct_outlaid": 3.8,
+      "independent_hospitals": 24,
+      "total_hospitals": 48
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/mississippi/",
+      "y1_alloc_m": 205.4,
+      "y2_alloc_m": 203.9,
+      "pct_outlaid": 0.4,
+      "independent_hospitals": 23,
+      "total_hospitals": 54
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/montana/",
+      "y1_alloc_m": 233.5,
+      "y2_alloc_m": 239.7,
+      "pct_outlaid": 1.8,
+      "independent_hospitals": 35,
+      "total_hospitals": 51
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/north-carolina/",
+      "y1_alloc_m": 213,
+      "y2_alloc_m": 216.8,
+      "pct_outlaid": 0.6,
+      "independent_hospitals": 3,
+      "total_hospitals": 26
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/north-dakota/",
+      "y1_alloc_m": 198.9,
+      "y2_alloc_m": 206.4,
+      "pct_outlaid": 0.4,
+      "independent_hospitals": 19,
+      "total_hospitals": 37
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/nebraska/",
+      "y1_alloc_m": 218.5,
+      "y2_alloc_m": 219.2,
+      "pct_outlaid": 2.3,
+      "independent_hospitals": 51,
+      "total_hospitals": 66
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/new-hampshire/",
+      "y1_alloc_m": 204,
+      "y2_alloc_m": 204.3,
+      "pct_outlaid": 0.3,
+      "independent_hospitals": 7,
+      "total_hospitals": 13
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/new-jersey/",
+      "y1_alloc_m": 147.2,
+      "y2_alloc_m": 142.3,
+      "pct_outlaid": 5.1,
+      "independent_hospitals": 0,
+      "total_hospitals": 0
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/new-mexico/",
+      "y1_alloc_m": 211.5,
+      "y2_alloc_m": 211,
+      "pct_outlaid": 0.1,
+      "independent_hospitals": 13,
+      "total_hospitals": 25
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/nevada/",
+      "y1_alloc_m": 179.9,
+      "y2_alloc_m": 182.4,
+      "pct_outlaid": 0.6,
+      "independent_hospitals": 8,
+      "total_hospitals": 14
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/new-york/",
+      "y1_alloc_m": 212.1,
+      "y2_alloc_m": 207.8,
+      "pct_outlaid": 0,
+      "independent_hospitals": 17,
+      "total_hospitals": 28
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/ohio/",
+      "y1_alloc_m": 202,
+      "y2_alloc_m": 201.9,
+      "pct_outlaid": 0.2,
+      "independent_hospitals": 18,
+      "total_hospitals": 48
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/oklahoma/",
+      "y1_alloc_m": 223.5,
+      "y2_alloc_m": 227.1,
+      "pct_outlaid": 2,
+      "independent_hospitals": 29,
+      "total_hospitals": 62
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/oregon/",
+      "y1_alloc_m": 197.3,
+      "y2_alloc_m": 197.2,
+      "pct_outlaid": 22.5,
+      "independent_hospitals": 11,
+      "total_hospitals": 28
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/pennsylvania/",
+      "y1_alloc_m": 193.4,
+      "y2_alloc_m": 190.7,
+      "pct_outlaid": 0,
+      "independent_hospitals": 5,
+      "total_hospitals": 29
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/rhode-island/",
+      "y1_alloc_m": 156.2,
+      "y2_alloc_m": 158.2,
+      "pct_outlaid": 0.9,
+      "independent_hospitals": 0,
+      "total_hospitals": 0
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/south-carolina/",
+      "y1_alloc_m": 200,
+      "y2_alloc_m": 196,
+      "pct_outlaid": 0.1,
+      "independent_hospitals": 2,
+      "total_hospitals": 12
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/south-dakota/",
+      "y1_alloc_m": 189.5,
+      "y2_alloc_m": 187.7,
+      "pct_outlaid": 0.2,
+      "independent_hospitals": 21,
+      "total_hospitals": 47
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/tennessee/",
+      "y1_alloc_m": 206.9,
+      "y2_alloc_m": 210.3,
+      "pct_outlaid": 2.3,
+      "independent_hospitals": 7,
+      "total_hospitals": 33
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/texas/",
+      "y1_alloc_m": 281.3,
+      "y2_alloc_m": 282,
+      "pct_outlaid": 4,
+      "independent_hospitals": 74,
+      "total_hospitals": 139
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/utah/",
+      "y1_alloc_m": 195.7,
+      "y2_alloc_m": 191.9,
+      "pct_outlaid": 0.2,
+      "independent_hospitals": 9,
+      "total_hospitals": 20
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/virginia/",
+      "y1_alloc_m": 189.5,
+      "y2_alloc_m": 195.7,
+      "pct_outlaid": 0.6,
+      "independent_hospitals": 2,
+      "total_hospitals": 18
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/vermont/",
+      "y1_alloc_m": 195.1,
+      "y2_alloc_m": 190,
+      "pct_outlaid": 0.1,
+      "independent_hospitals": 8,
+      "total_hospitals": 12
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/washington/",
+      "y1_alloc_m": 181.3,
+      "y2_alloc_m": 177.1,
+      "pct_outlaid": 0.7,
+      "independent_hospitals": 33,
+      "total_hospitals": 41
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/wisconsin/",
+      "y1_alloc_m": 203.7,
+      "y2_alloc_m": 203.7,
+      "pct_outlaid": 0.4,
+      "independent_hospitals": 20,
+      "total_hospitals": 72
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/west-virginia/",
+      "y1_alloc_m": 199.5,
+      "y2_alloc_m": 202.1,
+      "pct_outlaid": 1.9,
+      "independent_hospitals": 7,
+      "total_hospitals": 27
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/wyoming/",
+      "y1_alloc_m": 205,
+      "y2_alloc_m": 207.2,
+      "pct_outlaid": 0,
+      "independent_hospitals": 14,
+      "total_hospitals": 21
     }
   ]
 }
