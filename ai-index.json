@@ -15,6 +15,7 @@
     "llms_full_txt": "https://ruralhealthdesk.com/llms-full.txt",
     "ai_index_json": "https://ruralhealthdesk.com/ai-index.json",
     "open_data_hub": "https://ruralhealthdesk.com/open-data/",
+    "tools_hub": "https://ruralhealthdesk.com/tools/",
     "state_summary_csv": "https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv",
     "state_summary_json": "https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.json",
     "awarded_hospitals_csv": "https://ruralhealthdesk.com/rhtp/rhtp-awarded-hospitals.csv",
@@ -25,7 +26,9 @@
     "release_manifest_json": "https://ruralhealthdesk.com/data/release-manifest.json",
     "rest_api_base": "https://rhd-open-data.jbrilliant97.workers.dev",
     "rest_procurement_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/procurement-check",
+    "rest_eligibility_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/eligibility-check",
     "rest_state_benchmark": "https://rhd-open-data.jbrilliant97.workers.dev/v1/states/{code}/benchmark",
+    "rest_national_benchmarks": "https://rhd-open-data.jbrilliant97.workers.dev/v1/national-benchmarks",
     "rest_changelog": "https://rhd-open-data.jbrilliant97.workers.dev/v1/changelog",
     "rest_openapi_json": "https://rhd-open-data.jbrilliant97.workers.dev/v1/openapi.json",
     "mcp_well_known": "https://rhd-open-data.jbrilliant97.workers.dev/.well-known/mcp.json",
@@ -33,6 +36,14 @@
     "sitemap_xml": "https://ruralhealthdesk.com/sitemap.xml"
   },
   "tools": [
+    {
+      "title": "Free Rural Hospital CFO Grant Tools Hub",
+      "url": "https://ruralhealthdesk.com/tools/"
+    },
+    {
+      "title": "Rural Hospital Grant Eligibility and Peer Winner Finder",
+      "url": "https://ruralhealthdesk.com/tools/grant-eligibility-finder/"
+    },
     {
       "title": "RHTP and Federal Grant Procurement Rule Checker",
       "url": "https://ruralhealthdesk.com/tools/procurement-checker/"
