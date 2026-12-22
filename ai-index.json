@@ -24,10 +24,24 @@
     "worker_snapshot_json": "https://ruralhealthdesk.com/data/rhd-worker-snapshot.json",
     "release_manifest_json": "https://ruralhealthdesk.com/data/release-manifest.json",
     "rest_api_base": "https://rhd-open-data.jbrilliant97.workers.dev",
+    "rest_procurement_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/procurement-check",
+    "rest_state_benchmark": "https://rhd-open-data.jbrilliant97.workers.dev/v1/states/{code}/benchmark",
+    "rest_changelog": "https://rhd-open-data.jbrilliant97.workers.dev/v1/changelog",
     "rest_openapi_json": "https://rhd-open-data.jbrilliant97.workers.dev/v1/openapi.json",
+    "mcp_well_known": "https://rhd-open-data.jbrilliant97.workers.dev/.well-known/mcp.json",
     "mcp_streamable_http": "https://rhd-open-data.jbrilliant97.workers.dev/mcp",
     "sitemap_xml": "https://ruralhealthdesk.com/sitemap.xml"
   },
+  "tools": [
+    {
+      "title": "RHTP and Federal Grant Procurement Rule Checker",
+      "url": "https://ruralhealthdesk.com/tools/procurement-checker/"
+    },
+    {
+      "title": "Single Audit and SEFA Readiness Self-Check",
+      "url": "https://ruralhealthdesk.com/tools/single-audit-checker/"
+    }
+  ],
   "guides": [
     {
       "title": "Rural Hospital RHTP and Grant Guides Hub",
@@ -110,7 +124,7 @@
     },
     {
       "q": "When does a rural hospital trigger a federal Single Audit on RHTP funds?",
-      "a": "Under 2 CFR 200.501, non-federal entities expending $1,000,000 or more across all federal direct and pass-through awards in a fiscal year beginning on or after October 1, 2024 require a Single Audit. Proprietary facilities verify agency and state pass-through audit clauses under 2 CFR 200.501(h)."
+      "a": "Under 2 CFR 200.501, non-federal entities expending $1,000,000 or more across all federal direct and pass-through awards in a fiscal year beginning on or after October 1, 2024 require a Single Audit. Proprietary subrecipients verify state pass-through audit clauses under 2 CFR 200.501(i), and proprietary direct HHS recipients follow 2 CFR 300.218(d) (effective October 1, 2025)."
     },
     {
       "q": "How many rural hospitals are tracked on ruralhealthdesk.com?",
