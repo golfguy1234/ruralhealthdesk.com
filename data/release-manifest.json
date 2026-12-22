@@ -1,0 +1,82 @@
+{
+  "release_id": "2026-12-22",
+  "generated_at": "2026-12-22T15:54:46Z",
+  "schema_version": "1.0.0",
+  "license_data": "CC-BY-4.0",
+  "license_code": "MIT",
+  "worker_snapshot_sha256": "53c8f5a5f3d09a53d4ebb7cb59410c025982cca17ceefb8b833fff3aed4c4d78",
+  "notice": "Zero-PII public rural hospital benchmark and RHTP award evidence bundle compiled from CMS Medicare Cost Reports, HRSA Data Warehouse, USAspending, and public state RHTP notices. Operational reference only; not legal advice or a CPA audit opinion.",
+  "counts": {
+    "states": 50,
+    "hospitals": 1839,
+    "independent_hospitals": 860,
+    "cah_hospitals": 1384,
+    "awarded_hospitals": 643,
+    "parent_system_only_hospitals": 20,
+    "indexable_profiles": 949,
+    "verified_award_actions": 1229,
+    "verified_facility_award_actions": 1209,
+    "verified_source_url_actions": 1229,
+    "pending_direct_url_actions": 0,
+    "spend_by_verified_actions": 0,
+    "seed_reconciled_system_awards": 20,
+    "seed_pending_direct_url_awards": 0,
+    "state_signals": 204
+  },
+  "corrections_applied": {
+    "schema_version": "1.0.0",
+    "registered_count": 0,
+    "applied_count": 0,
+    "correction_ids": []
+  },
+  "files": {
+    "src/data/rhd-public-data.json": {
+      "bytes": 27388659,
+      "rows": 1839,
+      "format": "json",
+      "sha256": "b812fc0268db2511da6959783ff85efcf81dc55d05894d43b9c90e654ad79941"
+    },
+    "public/data/lookup-index.json": {
+      "bytes": 731924,
+      "rows": 1839,
+      "format": "json",
+      "sha256": "513eb2674424164a916d381890bd4ded4a8896775da73544afc5194585d1ec67"
+    },
+    "public/rhtp/rhtp-50-state-summary.csv": {
+      "bytes": 6830,
+      "rows": 50,
+      "format": "csv",
+      "sha256": "013214ef4f5b68938ea28045d48c42a368e6d04a0ea8ad007029dcd3c5394cff"
+    },
+    "public/data/rural-hospitals-benchmark.csv": {
+      "bytes": 597575,
+      "rows": 1839,
+      "format": "csv",
+      "sha256": "693d157fcda51f22d7831a2ab3627e1d2ded5dbe646f70fcefb49827ed660445"
+    },
+    "public/data/rhtp-award-actions.csv": {
+      "bytes": 556013,
+      "rows": 1229,
+      "format": "csv",
+      "sha256": "4b4d5c4f9aa7b2174239fcf655de70ae1804b3e4e3dba5a1d19972226d72447a"
+    },
+    "public/data/state-signals.json": {
+      "bytes": 188317,
+      "rows": 204,
+      "format": "json",
+      "sha256": "3dec14c60b77bcb88585ce86c2d3b118bac49766a32df53b6e9c37a1e07ddc3b"
+    },
+    "public/data/rhd-worker-snapshot.json": {
+      "bytes": 2620454,
+      "rows": 1839,
+      "format": "json",
+      "sha256": "53c8f5a5f3d09a53d4ebb7cb59410c025982cca17ceefb8b833fff3aed4c4d78"
+    },
+    "src/data/corrections.json": {
+      "bytes": 833,
+      "rows": 0,
+      "format": "json",
+      "sha256": "65b4c208de7f52999d92ef92962c6e13af6f6cc0b42bb62c4f51aaea14f867e5"
+    }
+  }
+}

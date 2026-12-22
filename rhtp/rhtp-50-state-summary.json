@@ -5,7 +5,7 @@
     "publisher_url": "https://ruralhealthdesk.com/",
     "canonical_url": "https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.json",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "as_of_label": "December 2026",
     "sources": [
       "CMS Medicare Cost Reports (Hospital Cost Report Information System, FY 2024 and FY 2025 filings)",
@@ -19,8 +19,8 @@
     "total_hospitals": 1839,
     "independent_hospitals": 860,
     "cah_hospitals": 1384,
-    "awarded_hospitals": 602,
-    "indexable_profiles": 942,
+    "awarded_hospitals": 643,
+    "indexable_profiles": 949,
     "total_y1_alloc_m": 9999.5,
     "total_y2_alloc_m": 9999.2,
     "total_oblig_m": 20000,
@@ -55,11 +55,11 @@
       "median_operating_margin_pct": -24.6,
       "median_days_cash": 60.2,
       "rhtp_peer_sizing": {
-        "cohort_label": "Alabama Critical Access Hospital RHTP awards",
-        "count": 4,
-        "min_usd": 289921,
-        "median_usd": 665276,
-        "max_usd": 1087696
+        "cohort_label": "Alabama rural hospital RHTP awards",
+        "count": 3,
+        "min_usd": 560204,
+        "median_usd": 1087696,
+        "max_usd": 2557639
       }
     },
     {
@@ -84,7 +84,7 @@
       "total_hospitals": 16,
       "independent_hospitals": 9,
       "cah_count": 13,
-      "awarded_hospitals_count": 10,
+      "awarded_hospitals_count": 8,
       "median_operating_margin_pct": -5.5,
       "median_days_cash": 117,
       "rhtp_peer_sizing": {
@@ -92,7 +92,7 @@
         "count": 5,
         "min_usd": 625840,
         "median_usd": 1350027,
-        "max_usd": 6685098
+        "max_usd": 7234650
       }
     },
     {
@@ -348,15 +348,15 @@
       "total_hospitals": 54,
       "independent_hospitals": 22,
       "cah_count": 31,
-      "awarded_hospitals_count": 10,
+      "awarded_hospitals_count": 50,
       "median_operating_margin_pct": -12.8,
       "median_days_cash": 72.1,
       "rhtp_peer_sizing": {
         "cohort_label": "Georgia public rural hospital awards",
-        "count": 10,
+        "count": 50,
         "min_usd": 356465,
-        "median_usd": 891162,
-        "max_usd": 2000000
+        "median_usd": 750000,
+        "max_usd": 1819395
       }
     },
     {
@@ -420,9 +420,9 @@
       "rhtp_peer_sizing": {
         "cohort_label": "Idaho Critical Access Hospital RHTP awards",
         "count": 15,
-        "min_usd": 360849,
+        "min_usd": 709698,
         "median_usd": 3402842,
-        "max_usd": 11657685
+        "max_usd": 17122625
       }
     },
     {
@@ -480,15 +480,15 @@
       "total_hospitals": 43,
       "independent_hospitals": 13,
       "cah_count": 33,
-      "awarded_hospitals_count": 23,
+      "awarded_hospitals_count": 22,
       "median_operating_margin_pct": -8.2,
       "median_days_cash": 95.9,
       "rhtp_peer_sizing": {
         "cohort_label": "Indiana Critical Access Hospital RHTP awards",
-        "count": 8,
-        "min_usd": 119967,
-        "median_usd": 3185225,
-        "max_usd": 5133927
+        "count": 17,
+        "min_usd": 87945,
+        "median_usd": 1456360,
+        "max_usd": 6086710
       }
     },
     {
@@ -513,14 +513,14 @@
       "total_hospitals": 89,
       "independent_hospitals": 36,
       "cah_count": 82,
-      "awarded_hospitals_count": 67,
+      "awarded_hospitals_count": 76,
       "median_operating_margin_pct": -4.2,
       "median_days_cash": 162.6,
       "rhtp_peer_sizing": {
         "cohort_label": "Iowa Critical Access Hospital RHTP awards",
-        "count": 30,
-        "min_usd": 128815,
-        "median_usd": 1133662,
+        "count": 35,
+        "min_usd": 120000,
+        "median_usd": 1046544,
         "max_usd": 3681849
       }
     },
@@ -546,15 +546,15 @@
       "total_hospitals": 97,
       "independent_hospitals": 59,
       "cah_count": 83,
-      "awarded_hospitals_count": 32,
+      "awarded_hospitals_count": 26,
       "median_operating_margin_pct": -17.7,
       "median_days_cash": 78.5,
       "rhtp_peer_sizing": {
         "cohort_label": "Kansas Critical Access Hospital RHTP awards",
-        "count": 21,
-        "min_usd": 110716,
-        "median_usd": 1704066,
-        "max_usd": 5000000
+        "count": 3,
+        "min_usd": 150000,
+        "median_usd": 239683,
+        "max_usd": 1095000
       }
     },
     {
@@ -650,10 +650,10 @@
       "median_days_cash": 78.7,
       "rhtp_peer_sizing": {
         "cohort_label": "Maine Critical Access Hospital RHTP awards",
-        "count": 6,
-        "min_usd": 530115,
-        "median_usd": 563307,
-        "max_usd": 4329862
+        "count": 2,
+        "min_usd": 601147,
+        "median_usd": 2198916,
+        "max_usd": 3796684
       }
     },
     {
@@ -744,15 +744,15 @@
       "total_hospitals": 54,
       "independent_hospitals": 16,
       "cah_count": 36,
-      "awarded_hospitals_count": 5,
+      "awarded_hospitals_count": 7,
       "median_operating_margin_pct": -3.2,
       "median_days_cash": 115.3,
       "rhtp_peer_sizing": {
-        "cohort_label": "Michigan Critical Access Hospital RHTP awards",
-        "count": 4,
+        "cohort_label": "Michigan public rural hospital awards",
+        "count": 7,
         "min_usd": 83333,
-        "median_usd": 215000,
-        "max_usd": 500000
+        "median_usd": 330000,
+        "max_usd": 1000000
       }
     },
     {
@@ -777,15 +777,15 @@
       "total_hospitals": 87,
       "independent_hospitals": 39,
       "cah_count": 76,
-      "awarded_hospitals_count": 43,
+      "awarded_hospitals_count": 42,
       "median_operating_margin_pct": -6.5,
       "median_days_cash": 150.1,
       "rhtp_peer_sizing": {
         "cohort_label": "Minnesota Critical Access Hospital RHTP awards",
-        "count": 37,
+        "count": 38,
         "min_usd": 62364,
         "median_usd": 1548600,
-        "max_usd": 5980687
+        "max_usd": 7689287
       }
     },
     {
@@ -1206,15 +1206,15 @@
       "total_hospitals": 62,
       "independent_hospitals": 29,
       "cah_count": 39,
-      "awarded_hospitals_count": 16,
+      "awarded_hospitals_count": 19,
       "median_operating_margin_pct": -9.9,
       "median_days_cash": 57.5,
       "rhtp_peer_sizing": {
         "cohort_label": "Oklahoma Critical Access Hospital RHTP awards",
-        "count": 8,
-        "min_usd": 67298,
-        "median_usd": 1496224,
-        "max_usd": 3938586
+        "count": 3,
+        "min_usd": 100000,
+        "median_usd": 286855,
+        "max_usd": 2385000
       }
     },
     {
@@ -1239,15 +1239,15 @@
       "total_hospitals": 28,
       "independent_hospitals": 11,
       "cah_count": 25,
-      "awarded_hospitals_count": 9,
+      "awarded_hospitals_count": 0,
       "median_operating_margin_pct": -11.7,
       "median_days_cash": 114.9,
       "rhtp_peer_sizing": {
-        "cohort_label": "Oregon Critical Access Hospital RHTP awards",
-        "count": 9,
-        "min_usd": 229084,
-        "median_usd": 1850000,
-        "max_usd": 3208988
+        "cohort_label": "No verified in-state hospital subawards published yet in Oregon",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
       }
     },
     {
@@ -1272,15 +1272,15 @@
       "total_hospitals": 29,
       "independent_hospitals": 5,
       "cah_count": 18,
-      "awarded_hospitals_count": 19,
+      "awarded_hospitals_count": 20,
       "median_operating_margin_pct": -21.4,
       "median_days_cash": 32.6,
       "rhtp_peer_sizing": {
         "cohort_label": "Pennsylvania Critical Access Hospital RHTP awards",
-        "count": 11,
-        "min_usd": 78895,
-        "median_usd": 988835,
-        "max_usd": 1000000
+        "count": 12,
+        "min_usd": 70000,
+        "median_usd": 930863,
+        "max_usd": 1070000
       }
     },
     {
@@ -1345,8 +1345,8 @@
         "cohort_label": "South Carolina Critical Access Hospital RHTP awards",
         "count": 2,
         "min_usd": 3046165,
-        "median_usd": 4110351,
-        "max_usd": 5174537
+        "median_usd": 4960351,
+        "max_usd": 6874537
       }
     },
     {
@@ -1409,9 +1409,9 @@
       "median_days_cash": 120.2,
       "rhtp_peer_sizing": {
         "cohort_label": "Tennessee rural hospital RHTP awards",
-        "count": 3,
-        "min_usd": 72727,
-        "median_usd": 818403,
+        "count": 2,
+        "min_usd": 818403,
+        "median_usd": 1187136,
         "max_usd": 1555869
       }
     },
@@ -1437,15 +1437,15 @@
       "total_hospitals": 139,
       "independent_hospitals": 74,
       "cah_count": 94,
-      "awarded_hospitals_count": 101,
+      "awarded_hospitals_count": 104,
       "median_operating_margin_pct": -30.7,
       "median_days_cash": 112.7,
       "rhtp_peer_sizing": {
         "cohort_label": "Texas Critical Access Hospital RHTP awards",
-        "count": 73,
-        "min_usd": 170803,
-        "median_usd": 1198848,
-        "max_usd": 6230444
+        "count": 71,
+        "min_usd": 125840,
+        "median_usd": 1497129,
+        "max_usd": 5929292
       }
     },
     {
@@ -1503,15 +1503,15 @@
       "total_hospitals": 12,
       "independent_hospitals": 8,
       "cah_count": 8,
-      "awarded_hospitals_count": 9,
+      "awarded_hospitals_count": 11,
       "median_operating_margin_pct": -21.8,
       "median_days_cash": 90.9,
       "rhtp_peer_sizing": {
         "cohort_label": "Vermont Critical Access Hospital RHTP awards",
-        "count": 5,
+        "count": 4,
         "min_usd": 348594,
-        "median_usd": 2737824,
-        "max_usd": 3432942
+        "median_usd": 1570426,
+        "max_usd": 2737824
       }
     },
     {
@@ -1610,7 +1610,7 @@
         "count": 8,
         "min_usd": 338191,
         "median_usd": 431500,
-        "max_usd": 4067771
+        "max_usd": 6067771
       }
     },
     {
