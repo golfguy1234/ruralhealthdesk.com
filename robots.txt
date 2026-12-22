@@ -2,6 +2,9 @@
 # LLMs.txt: https://ruralhealthdesk.com/llms.txt
 # LLMs-Full: https://ruralhealthdesk.com/llms-full.txt
 # AI-Index: https://ruralhealthdesk.com/ai-index.json
+# Open-Data-CSV: https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv
+# Open-Data-JSON: https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.json
+# Awarded-Hospitals-CSV: https://ruralhealthdesk.com/rhtp/rhtp-awarded-hospitals.csv
 
 User-agent: *
 Allow: /
@@ -23,6 +26,10 @@ User-agent: Claude-SearchBot
 Allow: /
 Disallow: /rhr/
 
+User-agent: Claude-User
+Allow: /
+Disallow: /rhr/
+
 User-agent: ClaudeBot
 Allow: /
 Disallow: /rhr/
@@ -31,7 +38,19 @@ User-agent: PerplexityBot
 Allow: /
 Disallow: /rhr/
 
+User-agent: Perplexity-User
+Allow: /
+Disallow: /rhr/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /rhr/
+
 User-agent: Google-Extended
+Allow: /
+Disallow: /rhr/
+
+User-agent: Applebot
 Allow: /
 Disallow: /rhr/
 
@@ -40,6 +59,10 @@ Allow: /
 Disallow: /rhr/
 
 User-agent: Bingbot
+Allow: /
+Disallow: /rhr/
+
+User-agent: DuckAssistBot
 Allow: /
 Disallow: /rhr/
 

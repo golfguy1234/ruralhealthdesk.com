@@ -1,19 +1,80 @@
 {
+  "schema_version": "2.0",
   "organization": "Rural Health Desk",
   "founder": "Justin Brilliant",
   "url": "https://ruralhealthdesk.com/",
   "contact_url": "https://ruralhealthdesk.com/contact/",
+  "methodology_url": "https://ruralhealthdesk.com/methodology/",
+  "lookup_url_template": "https://ruralhealthdesk.com/lookup/?q={query}",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "as_of": "2026-12-21",
+  "as_of_label": "December 2026",
+  "endpoints": {
+    "llms_txt": "https://ruralhealthdesk.com/llms.txt",
+    "llms_full_txt": "https://ruralhealthdesk.com/llms-full.txt",
+    "ai_index_json": "https://ruralhealthdesk.com/ai-index.json",
+    "state_summary_csv": "https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv",
+    "state_summary_json": "https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.json",
+    "awarded_hospitals_csv": "https://ruralhealthdesk.com/rhtp/rhtp-awarded-hospitals.csv",
+    "sitemap_xml": "https://ruralhealthdesk.com/sitemap.xml"
+  },
+  "guides": [
+    {
+      "title": "Rural Hospital RHTP and Grant Guides Hub",
+      "url": "https://ruralhealthdesk.com/guides/"
+    },
+    {
+      "title": "RHTP Single Audit and 2 CFR 200 Readiness Guide",
+      "url": "https://ruralhealthdesk.com/guides/rhtp-single-audit-2-cfr-200/"
+    },
+    {
+      "title": "RHTP Grant Writing Fees, Admin Caps and Vendor Rules",
+      "url": "https://ruralhealthdesk.com/guides/rhtp-grant-writing-fees-2-cfr-200/"
+    },
+    {
+      "title": "Rural Hospital Federal Grants: RHTP vs. HRSA vs. USDA",
+      "url": "https://ruralhealthdesk.com/guides/rural-hospital-federal-grants-comparison/"
+    }
+  ],
   "summary": {
     "total_hospitals": 1839,
     "independent_hospitals": 860,
     "cah_hospitals": 1384,
     "awarded_hospitals": 602,
-    "indexable_profiles": 436,
+    "million_plus_awarded_hospitals": 333,
+    "alias_matched_awards": 6,
+    "indexable_profiles": 942,
     "states_count": 50,
+    "states_with_published_hospital_awards": 35,
+    "total_facility_award_records": 1004,
+    "total_facility_awards_usd": 1003566640,
+    "total_y1_alloc_m": 9999.5,
+    "total_y2_alloc_m": 9999.2,
+    "total_oblig_m": 20000,
     "total_oblig_b": 20,
-    "reported_outlay_m": 347.1
+    "reported_outlay_m": 347.1,
+    "pct_outlaid": 1.7,
+    "unspent_pct": 98.3
+  },
+  "statutory_reference": {
+    "rhtp_authority": "P.L. 119-21, Sec. 71401",
+    "five_year_total_usd": 50000000000,
+    "budget_caps_pct": {
+      "ehr_replacement": 5,
+      "combined_admin": 10,
+      "direct_provider_payments": 15,
+      "facility_renovations": 20
+    },
+    "single_audit_threshold_usd": 1000000,
+    "single_audit_citation": "2 CFR 200.501",
+    "citations": {
+      "budget_modification": "2 CFR 200.308",
+      "anti_conflict": "2 CFR 200.319(b)",
+      "procurement": "2 CFR 200.320",
+      "sam_exclusions": "2 CFR 200.214",
+      "prohibited_telecom": "2 CFR 200.216",
+      "pre_award_cost_rules": "2 CFR 200.459 and 2 CFR 200.460"
+    }
   },
   "csv_url": "https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv",
   "faqs": [
@@ -28,6 +89,14 @@
     {
       "q": "How is post-award grant operations and compliance structured?",
       "a": "Built for hospitals holding active RHTP and federal awards managing spend-down deadlines and Single Audit readiness once annual federal expenditures reach $1,000,000 (2 CFR 200.501), post-award support delivers state reimbursement packets, expenditure and 10 percent budget-modification tracking (2 CFR 200.308), Single Audit procurement folders (2 CFR 200.320, SAM.gov 200.214, 200.216, Appendix II checklists), and quarterly/annual progress reports. It is engaged separately under normal hospital procurement rules, may qualify within allowable grant administrative caps where permitted (including the RHTP 10 percent combined administrative cap under P.L. 119-21), and delivers operational compliance binders rather than CPA audit opinions or legal advice."
+    },
+    {
+      "q": "What are the statutory budget caps under RHTP (P.L. 119-21)?",
+      "a": "Under P.L. 119-21 Sec. 71401, RHTP budget periods cap full EHR replacement at 5 percent, combined administrative costs at 10 percent, direct provider payments at 15 percent, and facility renovations at 20 percent, while barring new ground-up construction, supplanting existing funds, and 2 CFR 200.216 restricted telecom equipment."
+    },
+    {
+      "q": "When does a rural hospital trigger a federal Single Audit on RHTP funds?",
+      "a": "Under 2 CFR 200.501, non-federal entities expending $1,000,000 or more across all federal direct and pass-through awards in a fiscal year beginning on or after October 1, 2024 require a Single Audit. Proprietary facilities verify agency and state pass-through audit clauses under 2 CFR 200.501(h)."
     },
     {
       "q": "How many rural hospitals are tracked on ruralhealthdesk.com?",
@@ -67,513 +136,2996 @@
     },
     {
       "q": "Why are some hospital profiles marked noindex?",
-      "a": "All 1,839 tracked hospitals remain searchable, while search indexing focuses on the 436 complete profiles containing fiscal-year-labeled CMS cost reports and verified public award records."
+      "a": "All 1,839 tracked hospitals remain searchable, while search indexing focuses on the 942 complete profiles covering independent rural hospitals carrying fiscal-year-labeled CMS cost report metrics or verified facility awards, plus non-system-named facilities holding major public awards."
     },
     {
       "q": "Where can analysts download the 50-state RHTP dataset?",
-      "a": "The zero-PII 50-state summary CSV is available free under CC BY 4.0 at https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv."
+      "a": "Zero-PII aggregate datasets are available free under CC BY 4.0 at https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv, https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.json, and https://ruralhealthdesk.com/rhtp/rhtp-awarded-hospitals.csv."
     }
   ],
   "states": [
     {
-      "code": "AK",
-      "name": "Alaska",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/alaska/",
-      "y1_alloc_m": 272.2,
-      "y2_alloc_m": 272.7,
-      "pct_outlaid": 1.1,
-      "independent_hospitals": 9,
-      "total_hospitals": 16
-    },
-    {
       "code": "AL",
+      "slug": "alabama",
       "name": "Alabama",
       "url": "https://ruralhealthdesk.com/rhtp-guide/alabama/",
+      "lead_agency": "Alabama ADECA",
+      "portal_url": "https://alabamarhtp.com/",
       "y1_alloc_m": 203.4,
       "y2_alloc_m": 199.3,
+      "usa_oblig_m": 402.7,
+      "usa_outlay_m": 0.2,
       "pct_outlaid": 0.1,
+      "unspent_pct": 99.9,
+      "spend_deadline": "2027-07-31",
+      "spend_deadline_label": "July 31, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Collaborative EHR and cybersecurity upgrades, clinical workforce pipelines, behavioral health, EMS trauma and stroke care, and maternal health.",
+      "state_food_rule": "",
+      "total_hospitals": 29,
       "independent_hospitals": 10,
-      "total_hospitals": 29
+      "cah_count": 9,
+      "awarded_hospitals_count": 14,
+      "median_operating_margin_pct": -24.6,
+      "median_days_cash": 60.2,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Alabama Critical Access Hospital RHTP awards",
+        "count": 4,
+        "min_usd": 289921,
+        "median_usd": 665276,
+        "max_usd": 1087696
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Hill Hospital of Sumter County",
+          "named_recipient": "The City of York Healthcare Authority",
+          "city": "York",
+          "amount_usd": 1536250,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/hill-hospital-of-sumter-county-al/"
+        },
+        {
+          "name": "Russell Medical Center",
+          "named_recipient": "The Russell Hospital Corporation",
+          "city": "Alexander City",
+          "amount_usd": 1252000,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/russell-medical-center-al/"
+        },
+        {
+          "name": "Wiregrass Medical Center",
+          "named_recipient": "Wiregrass Medical Center",
+          "city": "Geneva",
+          "amount_usd": 391000,
+          "program_label": "Rural Health Initiative",
+          "url": "https://ruralhealthdesk.com/hospital/wiregrass-medical-center-al/"
+        }
+      ]
     },
     {
-      "code": "AR",
-      "name": "Arkansas",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/arkansas/",
-      "y1_alloc_m": 208.8,
-      "y2_alloc_m": 207.8,
-      "pct_outlaid": 0,
-      "independent_hospitals": 18,
-      "total_hospitals": 42
+      "code": "AK",
+      "slug": "alaska",
+      "name": "Alaska",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/alaska/",
+      "lead_agency": "Alaska Department of Health",
+      "portal_url": "https://health.alaska.gov/",
+      "y1_alloc_m": 272.2,
+      "y2_alloc_m": 272.7,
+      "usa_oblig_m": 544.8,
+      "usa_outlay_m": 6.2,
+      "pct_outlaid": 1.1,
+      "unspent_pct": 98.9,
+      "spend_deadline": "2027-06-30",
+      "spend_deadline_label": "June 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Frontier rural hospital viability, telehealth, EMS modernization, chronic disease prevention, and Tribal care.",
+      "state_food_rule": "",
+      "total_hospitals": 16,
+      "independent_hospitals": 9,
+      "cah_count": 13,
+      "awarded_hospitals_count": 10,
+      "median_operating_margin_pct": -5.5,
+      "median_days_cash": 117,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Alaska Critical Access Hospital RHTP awards",
+        "count": 5,
+        "min_usd": 625840,
+        "median_usd": 1350027,
+        "max_usd": 6685098
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Norton Sound Regional Hospital",
+          "named_recipient": "Norton Sound Health Corp.",
+          "city": "Nome",
+          "amount_usd": 4978914,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/norton-sound-regional-hospital-ak/"
+        },
+        {
+          "name": "Yukon-Kuskokwim Delta Regional Hospital",
+          "named_recipient": "Yukon-Kuskokwim Health Corp.",
+          "city": "Bethel",
+          "amount_usd": 2726680,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/yukon-kuskokwim-delta-reg-hospital-ak/"
+        },
+        {
+          "name": "Cordova Community Medical Center",
+          "named_recipient": "Cordova Community Medical Center",
+          "city": "Cordova",
+          "amount_usd": 1291355,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/cordova-community-medical-center-ak/"
+        }
+      ]
     },
     {
       "code": "AZ",
+      "slug": "arizona",
       "name": "Arizona",
       "url": "https://ruralhealthdesk.com/rhtp-guide/arizona/",
+      "lead_agency": "Arizona AHCCCS",
+      "portal_url": "https://www.azahcccs.gov/",
       "y1_alloc_m": 167,
       "y2_alloc_m": 165,
+      "usa_oblig_m": 332,
+      "usa_outlay_m": 1.8,
       "pct_outlaid": 0.6,
+      "unspent_pct": 99.4,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Competitive rural health subgrants supporting access, facility upgrades, and workforce; direct meal costs are restricted.",
+      "state_food_rule": "Arizona Year 1 RHTP guidance restricted direct meal costs; confirm current Year 2 RFA terms on the state portal.",
+      "total_hospitals": 23,
       "independent_hospitals": 14,
-      "total_hospitals": 23
+      "cah_count": 17,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": 1.6,
+      "median_days_cash": 222.9,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in Arizona",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": []
+    },
+    {
+      "code": "AR",
+      "slug": "arkansas",
+      "name": "Arkansas",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/arkansas/",
+      "lead_agency": "Arkansas DFA",
+      "portal_url": "https://www.arkansasrhtp.com",
+      "y1_alloc_m": 208.8,
+      "y2_alloc_m": 207.8,
+      "usa_oblig_m": 416.6,
+      "usa_outlay_m": 0,
+      "pct_outlaid": 0,
+      "unspent_pct": 100,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Rural hospital stabilization, Clinically Integrated Network expansion, digital health upgrades, and the RISE AR workforce initiative.",
+      "state_food_rule": "",
+      "total_hospitals": 42,
+      "independent_hospitals": 18,
+      "cah_count": 31,
+      "awarded_hospitals_count": 2,
+      "median_operating_margin_pct": -19.5,
+      "median_days_cash": 128.3,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Arkansas public rural hospital awards",
+        "count": 2,
+        "min_usd": 974455,
+        "median_usd": 1581228,
+        "max_usd": 2188000
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Chambers Memorial Hospital",
+          "named_recipient": "John Ed Chambers Memorial Hospital, Inc.",
+          "city": "Danville",
+          "amount_usd": 2188000,
+          "program_label": "Promoting Access, Coordination, and Transformation (PACT)",
+          "url": "https://ruralhealthdesk.com/hospital/chambers-memorial-hospital-ar/"
+        },
+        {
+          "name": "Johnson Regional Medical Center",
+          "named_recipient": "Johnson Regional Medical Center",
+          "city": "Clarksville",
+          "amount_usd": 974455,
+          "program_label": "Telehealth, Health-Monitoring, and Response Innovation for Vital",
+          "url": "https://ruralhealthdesk.com/hospital/johnson-regional-medical-center-ar/"
+        }
+      ]
     },
     {
       "code": "CA",
+      "slug": "california",
       "name": "California",
       "url": "https://ruralhealthdesk.com/rhtp-guide/california/",
+      "lead_agency": "California HCAI / DHCS",
+      "portal_url": "https://hcai.ca.gov/",
       "y1_alloc_m": 233.6,
       "y2_alloc_m": 231.1,
+      "usa_oblig_m": 464.8,
+      "usa_outlay_m": 21.8,
       "pct_outlaid": 4.7,
+      "unspent_pct": 95.3,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Rural hospital sustainability, telehealth and health IT modernization, behavioral health integration, and workforce pipelines.",
+      "state_food_rule": "",
+      "total_hospitals": 46,
       "independent_hospitals": 20,
-      "total_hospitals": 46
+      "cah_count": 38,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": -2.2,
+      "median_days_cash": 166.2,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in California",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Pampa Regional Medical Center",
+          "named_recipient": "Pampa Regional Medical Center",
+          "city": "Ontario",
+          "amount_usd": 928647,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        }
+      ]
     },
     {
       "code": "CO",
+      "slug": "colorado",
       "name": "Colorado",
       "url": "https://ruralhealthdesk.com/rhtp-guide/colorado/",
+      "lead_agency": "Colorado HCPF",
+      "portal_url": "https://hcpf.colorado.gov/rural-health-transformation-program",
       "y1_alloc_m": 200.1,
       "y2_alloc_m": 197.2,
+      "usa_oblig_m": 397.3,
+      "usa_outlay_m": 1.2,
       "pct_outlaid": 0.3,
+      "unspent_pct": 99.7,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Frontier access, regional health network expansion, and value-based care readiness.",
+      "state_food_rule": "",
+      "total_hospitals": 42,
       "independent_hospitals": 29,
-      "total_hospitals": 42
+      "cah_count": 32,
+      "awarded_hospitals_count": 28,
+      "median_operating_margin_pct": -7.5,
+      "median_days_cash": 154,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Colorado Critical Access Hospital RHTP awards",
+        "count": 23,
+        "min_usd": 237015,
+        "median_usd": 2180298,
+        "max_usd": 7747490
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Middle Park Medical Center",
+          "named_recipient": "Kremmling Memorial Hospital District, dba Middle Park Health",
+          "city": "Kremmling",
+          "amount_usd": 7747490,
+          "program_label": "State RHTP Year 1 Grant Award",
+          "url": "https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/"
+        },
+        {
+          "name": "Gunnison Valley Hospital",
+          "named_recipient": "Gunnison Valley Hospital",
+          "city": "Gunnison",
+          "amount_usd": 4527669,
+          "program_label": "State RHTP Year 1 Grant Award",
+          "url": "https://ruralhealthdesk.com/hospital/gunnison-valley-hospital-co/"
+        },
+        {
+          "name": "Pagosa Springs Medical Center",
+          "named_recipient": "Upper San Juan Health Service District d/b/a Pagosa Springs Medical Center (PSMC)",
+          "city": "Pagosa Springs",
+          "amount_usd": 4201527,
+          "program_label": "State RHTP Year 1 Grant Award",
+          "url": "https://ruralhealthdesk.com/hospital/pagosa-springs-medical-center-co/"
+        }
+      ]
     },
     {
       "code": "CT",
+      "slug": "connecticut",
       "name": "Connecticut",
       "url": "https://ruralhealthdesk.com/rhtp-guide/connecticut/",
+      "lead_agency": "Connecticut DSS",
+      "portal_url": "https://portal.ct.gov/dss/rural-health-transformation-program",
       "y1_alloc_m": 154.2,
       "y2_alloc_m": 153.7,
+      "usa_oblig_m": 307.9,
+      "usa_outlay_m": 7.8,
       "pct_outlaid": 2.5,
+      "unspent_pct": 97.5,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Rural hospital modernization, mobile integrated health, provider incentives, and CNA training.",
+      "state_food_rule": "",
+      "total_hospitals": 2,
       "independent_hospitals": 0,
-      "total_hospitals": 2
+      "cah_count": 0,
+      "awarded_hospitals_count": 1,
+      "median_operating_margin_pct": -20.4,
+      "median_days_cash": 14.3,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Connecticut public rural hospital awards",
+        "count": 1,
+        "min_usd": 13116917,
+        "median_usd": 13116917,
+        "max_usd": 13116917
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Sharon Hospital",
+          "named_recipient": "Vassar Health Connecticut, Inc.",
+          "city": "Sharon",
+          "amount_usd": 13116917,
+          "program_label": "Rural Health Care Transformation - Health Facilities May Include",
+          "url": "https://ruralhealthdesk.com/hospital/sharon-hospital-ct/"
+        }
+      ]
     },
     {
       "code": "DE",
+      "slug": "delaware",
       "name": "Delaware",
       "url": "https://ruralhealthdesk.com/rhtp-guide/delaware/",
+      "lead_agency": "Delaware DHSS",
+      "portal_url": "https://dhss.delaware.gov/",
       "y1_alloc_m": 157.4,
       "y2_alloc_m": 160.3,
+      "usa_oblig_m": 317.7,
+      "usa_outlay_m": 34.4,
       "pct_outlaid": 10.8,
+      "unspent_pct": 89.2,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Rural chronic care management, clinical workforce stability, and digital health access; direct food costs are barred.",
+      "state_food_rule": "Delaware Year 1 RHTP guidance barred direct food costs; confirm current Year 2 RFA exclusions on the state portal.",
+      "total_hospitals": 0,
       "independent_hospitals": 0,
-      "total_hospitals": 0
+      "cah_count": 0,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": null,
+      "median_days_cash": null,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in Delaware",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "La Red Health Center",
+          "named_recipient": "La Red Health Center",
+          "city": "",
+          "amount_usd": 10100000,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        },
+        {
+          "name": "Henrietta Johnson Medical Center",
+          "named_recipient": "Henrietta Johnson Medical Center",
+          "city": "",
+          "amount_usd": 1290000,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        },
+        {
+          "name": "Bayhealth Medical Center",
+          "named_recipient": "Bayhealth Medical Center",
+          "city": "",
+          "amount_usd": 436400,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        }
+      ]
     },
     {
       "code": "FL",
+      "slug": "florida",
       "name": "Florida",
       "url": "https://ruralhealthdesk.com/rhtp-guide/florida/",
+      "lead_agency": "Florida AHCA",
+      "portal_url": "https://ahca.myflorida.com",
       "y1_alloc_m": 209.9,
       "y2_alloc_m": 203.8,
+      "usa_oblig_m": 413.8,
+      "usa_outlay_m": 0.6,
       "pct_outlaid": 0.1,
+      "unspent_pct": 99.9,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Chronic and behavioral health care, tele-specialty networks, health information exchange, and mobile clinical units across rural regions.",
+      "state_food_rule": "",
+      "total_hospitals": 18,
       "independent_hospitals": 9,
-      "total_hospitals": 18
+      "cah_count": 12,
+      "awarded_hospitals_count": 3,
+      "median_operating_margin_pct": -11.1,
+      "median_days_cash": 70.2,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Florida public rural hospital awards",
+        "count": 3,
+        "min_usd": 4081325,
+        "median_usd": 4413823,
+        "max_usd": 11244802
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Calhoun-Liberty Hospital",
+          "named_recipient": "Calhoun-Liberty Hospital",
+          "city": "Blountstown",
+          "amount_usd": 11244802,
+          "program_label": "Specialty & Acute Care Bundle",
+          "url": "https://ruralhealthdesk.com/hospital/calhoun-liberty-hospital-fl/"
+        },
+        {
+          "name": "Madison County Memorial Hospital",
+          "named_recipient": "Madison County Hospital Health System",
+          "city": "Madison",
+          "amount_usd": 4413823,
+          "program_label": "Preventive Care & Care-at-Home Bundle",
+          "url": "https://ruralhealthdesk.com/hospital/madison-county-memorial-hospital-fl/"
+        },
+        {
+          "name": "Northwest Florida Community Hospital",
+          "named_recipient": "Northwest Florida Healthcare (Northwest Florida Community Hospital)",
+          "city": "Chipley",
+          "amount_usd": 4081325,
+          "program_label": "Preventive Care & Care-at-Home Bundle",
+          "url": "https://ruralhealthdesk.com/hospital/northwest-florida-community-hospital-fl/"
+        }
+      ]
     },
     {
       "code": "GA",
+      "slug": "georgia",
       "name": "Georgia",
       "url": "https://ruralhealthdesk.com/rhtp-guide/georgia/",
+      "lead_agency": "Georgia DCH",
+      "portal_url": "https://greathealth.georgia.gov",
       "y1_alloc_m": 218.9,
       "y2_alloc_m": 221.7,
+      "usa_oblig_m": 440.6,
+      "usa_outlay_m": 1.8,
       "pct_outlaid": 0.4,
+      "unspent_pct": 99.6,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Targeted county subawards, regional rural health networks, and clinical workforce expansion.",
+      "state_food_rule": "",
+      "total_hospitals": 54,
       "independent_hospitals": 22,
-      "total_hospitals": 54
+      "cah_count": 31,
+      "awarded_hospitals_count": 10,
+      "median_operating_margin_pct": -12.8,
+      "median_days_cash": 72.1,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Georgia public rural hospital awards",
+        "count": 10,
+        "min_usd": 356465,
+        "median_usd": 891162,
+        "max_usd": 2000000
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Morgan Medical Center",
+          "named_recipient": "Morgan Medical Center",
+          "city": "Madison",
+          "amount_usd": 2000000,
+          "program_label": "Workforce Retention Technology - Surgical Robots",
+          "url": "https://ruralhealthdesk.com/hospital/morgan-medical-center-ga/"
+        },
+        {
+          "name": "Stephens County Hospital",
+          "named_recipient": "Hospital Authority of Stephens County",
+          "city": "Toccoa",
+          "amount_usd": 2000000,
+          "program_label": "Workforce Retention Technology - Surgical Robots",
+          "url": "https://ruralhealthdesk.com/hospital/stephens-county-hospital-ga/"
+        },
+        {
+          "name": "Union General Hospital",
+          "named_recipient": "Union General Hospital",
+          "city": "Blairsville",
+          "amount_usd": 2000000,
+          "program_label": "Workforce Retention Technology - Surgical Robots",
+          "url": "https://ruralhealthdesk.com/hospital/union-general-hospital-ga/"
+        }
+      ]
     },
     {
       "code": "HI",
+      "slug": "hawaii",
       "name": "Hawaii",
       "url": "https://ruralhealthdesk.com/rhtp-guide/hawaii/",
+      "lead_agency": "Hawaii Office of the Governor and DOH",
+      "portal_url": "https://health.hawaii.gov/",
       "y1_alloc_m": 188.9,
       "y2_alloc_m": 189.6,
+      "usa_oblig_m": 378.5,
+      "usa_outlay_m": 3.4,
       "pct_outlaid": 0.9,
+      "unspent_pct": 99.1,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Rural Health Information Network connectivity, value-based care innovation, care access infrastructure, workforce pipelines, and the Pili Ola Network.",
+      "state_food_rule": "",
+      "total_hospitals": 11,
       "independent_hospitals": 2,
-      "total_hospitals": 11
-    },
-    {
-      "code": "IA",
-      "name": "Iowa",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/iowa/",
-      "y1_alloc_m": 209,
-      "y2_alloc_m": 216,
-      "pct_outlaid": 5.1,
-      "independent_hospitals": 36,
-      "total_hospitals": 89
+      "cah_count": 9,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": -22.9,
+      "median_days_cash": 170.4,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in Hawaii",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": []
     },
     {
       "code": "ID",
+      "slug": "idaho",
       "name": "Idaho",
       "url": "https://ruralhealthdesk.com/rhtp-guide/idaho/",
+      "lead_agency": "Idaho DHW",
+      "portal_url": "https://healthandwelfare.idaho.gov/",
       "y1_alloc_m": 186,
       "y2_alloc_m": 182.7,
+      "usa_oblig_m": 368.7,
+      "usa_outlay_m": 0.2,
       "pct_outlaid": 0.1,
+      "unspent_pct": 99.9,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Rural health mapping, broadband and telehealth, tribal outreach, cybersecurity, residency pipelines, and pharmacies.",
+      "state_food_rule": "",
+      "total_hospitals": 28,
       "independent_hospitals": 18,
-      "total_hospitals": 28
+      "cah_count": 26,
+      "awarded_hospitals_count": 15,
+      "median_operating_margin_pct": -6.8,
+      "median_days_cash": 87.5,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Idaho Critical Access Hospital RHTP awards",
+        "count": 15,
+        "min_usd": 360849,
+        "median_usd": 3402842,
+        "max_usd": 11657685
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Gritman Medical Center",
+          "named_recipient": "Gritman Medical Center Inc.",
+          "city": "Moscow",
+          "amount_usd": 11657685,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/gritman-medical-center-id/"
+        },
+        {
+          "name": "Steele Memorial Medical Center",
+          "named_recipient": "Steele Memorial Medical Center",
+          "city": "Salmon",
+          "amount_usd": 9771496,
+          "program_label": "State RHTP Year 1 Subaward",
+          "url": "https://ruralhealthdesk.com/hospital/steele-memorial-medical-center-id/"
+        },
+        {
+          "name": "Benewah Community Hospital",
+          "named_recipient": "Benewah Community Hospital",
+          "city": "Saint Maries",
+          "amount_usd": 6645000,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/benewah-community-hospital-id/"
+        }
+      ]
     },
     {
       "code": "IL",
+      "slug": "illinois",
       "name": "Illinois",
       "url": "https://ruralhealthdesk.com/rhtp-guide/illinois/",
+      "lead_agency": "Illinois HFS",
+      "portal_url": "https://hfs.illinois.gov/",
       "y1_alloc_m": 193.4,
       "y2_alloc_m": 190.5,
+      "usa_oblig_m": 383.9,
+      "usa_outlay_m": 0.5,
       "pct_outlaid": 0.1,
+      "unspent_pct": 99.9,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Rural obstetric care access, healthcare infrastructure modernization, primary care expansion, and chronic disease prevention.",
+      "state_food_rule": "",
+      "total_hospitals": 60,
       "independent_hospitals": 30,
-      "total_hospitals": 60
+      "cah_count": 56,
+      "awarded_hospitals_count": 36,
+      "median_operating_margin_pct": -3.5,
+      "median_days_cash": 168.3,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Illinois Critical Access Hospital RHTP awards",
+        "count": 34,
+        "min_usd": 356853,
+        "median_usd": 356853,
+        "max_usd": 356853
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Clay County Hospital",
+          "named_recipient": "County of Clay",
+          "city": "Flora",
+          "amount_usd": 356853,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/clay-county-hospital-il/"
+        },
+        {
+          "name": "Crawford Memorial Hospital",
+          "named_recipient": "Crawford Hospital District",
+          "city": "Robinson",
+          "amount_usd": 356853,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/crawford-memorial-hospital-il/"
+        },
+        {
+          "name": "Franklin Hospital",
+          "named_recipient": "Franklin Hospital",
+          "city": "Benton",
+          "amount_usd": 356853,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/franklin-hospital-il/"
+        }
+      ]
     },
     {
       "code": "IN",
+      "slug": "indiana",
       "name": "Indiana",
       "url": "https://ruralhealthdesk.com/rhtp-guide/indiana/",
+      "lead_agency": "Indiana FSSA & IDH",
+      "portal_url": "https://www.in.gov/grow-rural-health/",
       "y1_alloc_m": 206.9,
       "y2_alloc_m": 208.9,
+      "usa_oblig_m": 415.8,
+      "usa_outlay_m": 4.5,
       "pct_outlaid": 1.1,
+      "unspent_pct": 98.9,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Maternal and infant health, behavioral health integration, chronic disease prevention, and rural medical transport under the GROW initiative.",
+      "state_food_rule": "",
+      "total_hospitals": 43,
       "independent_hospitals": 13,
-      "total_hospitals": 43
+      "cah_count": 33,
+      "awarded_hospitals_count": 23,
+      "median_operating_margin_pct": -8.2,
+      "median_days_cash": 95.9,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Indiana Critical Access Hospital RHTP awards",
+        "count": 8,
+        "min_usd": 119967,
+        "median_usd": 3185225,
+        "max_usd": 5133927
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Cameron Health",
+          "named_recipient": "Cameron Memorial Community Hospital Inc.",
+          "city": "Angola",
+          "amount_usd": 5133927,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/cameron-health-in/"
+        },
+        {
+          "name": "Adams Memorial Hospital",
+          "named_recipient": "Adams County Memorial Hospital",
+          "city": "Decatur",
+          "amount_usd": 5002070,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/adams-memorial-hospital-in/"
+        },
+        {
+          "name": "Harrison County Hospital",
+          "named_recipient": "Harrison County Hospital",
+          "city": "Corydon",
+          "amount_usd": 4000562,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/harrison-county-hospital-in/"
+        }
+      ]
+    },
+    {
+      "code": "IA",
+      "slug": "iowa",
+      "name": "Iowa",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/iowa/",
+      "lead_agency": "Iowa HHS",
+      "portal_url": "https://hhs.iowa.gov/initiatives/rural-health-transformation-rht",
+      "y1_alloc_m": 209,
+      "y2_alloc_m": 216,
+      "usa_oblig_m": 425.1,
+      "usa_outlay_m": 21.5,
+      "pct_outlaid": 5.1,
+      "unspent_pct": 94.9,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Hub-and-spoke telehealth, clinical equipment, mobile care access, and rural workforce programs via IowaGrants.gov.",
+      "state_food_rule": "",
+      "total_hospitals": 89,
+      "independent_hospitals": 36,
+      "cah_count": 82,
+      "awarded_hospitals_count": 67,
+      "median_operating_margin_pct": -4.2,
+      "median_days_cash": 162.6,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Iowa Critical Access Hospital RHTP awards",
+        "count": 30,
+        "min_usd": 128815,
+        "median_usd": 1133662,
+        "max_usd": 3681849
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Wayne County Hospital",
+          "named_recipient": "Wayne County Hospital",
+          "city": "Corydon",
+          "amount_usd": 5000000,
+          "program_label": "Best and Brightest - Medical Equipment Procurement",
+          "url": "https://ruralhealthdesk.com/hospital/wayne-county-hospital-ia/"
+        },
+        {
+          "name": "Iowa Specialty Hospital - Belmond",
+          "named_recipient": "Belmond Community Hospital",
+          "city": "Belmond",
+          "amount_usd": 3804000,
+          "program_label": "Best and Brightest - Medical Equipment Procurement",
+          "url": "https://ruralhealthdesk.com/hospital/iowa-specialty-hospital-belmond-ia/"
+        },
+        {
+          "name": "Mahaska Health Partnership",
+          "named_recipient": "Mahaska County Hospital dba Mahaska Health Partnership",
+          "city": "Oskaloosa",
+          "amount_usd": 3122894,
+          "program_label": "Best and Brightest - Medical Equipment Procurement",
+          "url": "https://ruralhealthdesk.com/hospital/mahaska-health-partnership-ia/"
+        }
+      ]
     },
     {
       "code": "KS",
+      "slug": "kansas",
       "name": "Kansas",
       "url": "https://ruralhealthdesk.com/rhtp-guide/kansas/",
+      "lead_agency": "Kansas KDHE",
+      "portal_url": "https://www.kdhe.ks.gov/",
       "y1_alloc_m": 221.9,
       "y2_alloc_m": 225.9,
+      "usa_oblig_m": 447.8,
+      "usa_outlay_m": 14.7,
       "pct_outlaid": 3.3,
+      "unspent_pct": 96.7,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Community health worker programs, rural hospital transformation, and capital modernization; direct food costs are barred in the state RFA.",
+      "state_food_rule": "Kansas KDHE Year 1 RHTP guidance barred direct food costs; confirm current Year 2 RFA exclusions on the state portal.",
+      "total_hospitals": 97,
       "independent_hospitals": 59,
-      "total_hospitals": 97
+      "cah_count": 83,
+      "awarded_hospitals_count": 32,
+      "median_operating_margin_pct": -17.7,
+      "median_days_cash": 78.5,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Kansas Critical Access Hospital RHTP awards",
+        "count": 21,
+        "min_usd": 110716,
+        "median_usd": 1704066,
+        "max_usd": 5000000
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Clara Barton Hospital",
+          "named_recipient": "Clara Barton Medical Center",
+          "city": "Hoisington",
+          "amount_usd": 2933500,
+          "program_label": "REH/CAP Transformative Capital Grant",
+          "url": "https://ruralhealthdesk.com/hospital/clara-barton-hospital-ks/"
+        },
+        {
+          "name": "Citizens Medical Center",
+          "named_recipient": "Citizens Foundation",
+          "city": "Colby",
+          "amount_usd": 2832423,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/citizens-medical-center-ks/"
+        },
+        {
+          "name": "Clay County Medical Center",
+          "named_recipient": "Clay County Medical Center",
+          "city": "Clay Center",
+          "amount_usd": 2536000,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/clay-county-medical-center-ks/"
+        }
+      ]
     },
     {
       "code": "KY",
+      "slug": "kentucky",
       "name": "Kentucky",
       "url": "https://ruralhealthdesk.com/rhtp-guide/kentucky/",
+      "lead_agency": "Kentucky CHFS",
+      "portal_url": "https://ruralhealthplan.ky.gov/",
       "y1_alloc_m": 212.9,
       "y2_alloc_m": 211.3,
+      "usa_oblig_m": 424.2,
+      "usa_outlay_m": 9.4,
       "pct_outlaid": 2.2,
+      "unspent_pct": 97.8,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Workforce retention, physical and behavioral health integration, rural hospital sustainability, preventive screenings, and telehealth.",
+      "state_food_rule": "",
+      "total_hospitals": 48,
       "independent_hospitals": 20,
-      "total_hospitals": 48
+      "cah_count": 29,
+      "awarded_hospitals_count": 2,
+      "median_operating_margin_pct": 0.8,
+      "median_days_cash": 106.8,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Kentucky rural hospital RHTP awards",
+        "count": 2,
+        "min_usd": 348920,
+        "median_usd": 1561690,
+        "max_usd": 2774461
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Cumberland County Hospital",
+          "named_recipient": "Cumberland Family Medical Center, Inc.",
+          "city": "Burkesville",
+          "amount_usd": 2774461,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/cumberland-county-hospital-ky/"
+        },
+        {
+          "name": "Rockcastle County Hospital, Inc.",
+          "named_recipient": "Rockcastle Regional Hospital & Respiratory Care Center",
+          "city": "Mount Vernon",
+          "amount_usd": 348920,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/rockcastle-county-hospital-inc-ky/"
+        },
+        {
+          "name": "Rockcastle County Hospital",
+          "named_recipient": "Rockcastle County Hospital",
+          "city": "Mount Vernon",
+          "amount_usd": 348920,
+          "program_label": "CMS RHTP Subaward",
+          "url": "https://ruralhealthdesk.com/hospital/rockcastle-county-hospital-inc-ky/"
+        }
+      ]
     },
     {
       "code": "LA",
+      "slug": "louisiana",
       "name": "Louisiana",
       "url": "https://ruralhealthdesk.com/rhtp-guide/louisiana/",
+      "lead_agency": "Louisiana LDH",
+      "portal_url": "https://ldh.la.gov/page/rural-health-transformation-program",
       "y1_alloc_m": 208.4,
       "y2_alloc_m": 211.9,
+      "usa_oblig_m": 420.2,
+      "usa_outlay_m": 0.6,
       "pct_outlaid": 0.1,
+      "unspent_pct": 99.9,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Mobile health units in underserved parishes, maternal and child health, remote patient monitoring, and specialty telehealth.",
+      "state_food_rule": "",
+      "total_hospitals": 51,
       "independent_hospitals": 26,
-      "total_hospitals": 51
-    },
-    {
-      "code": "MA",
-      "name": "Massachusetts",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/massachusetts/",
-      "y1_alloc_m": 162,
-      "y2_alloc_m": 158.4,
-      "pct_outlaid": 0.1,
-      "independent_hospitals": 0,
-      "total_hospitals": 5
-    },
-    {
-      "code": "MD",
-      "name": "Maryland",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/maryland/",
-      "y1_alloc_m": 168.2,
-      "y2_alloc_m": 168.4,
-      "pct_outlaid": 0.1,
-      "independent_hospitals": 0,
-      "total_hospitals": 2
+      "cah_count": 27,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": -15.1,
+      "median_days_cash": 205.8,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in Louisiana",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": []
     },
     {
       "code": "ME",
+      "slug": "maine",
       "name": "Maine",
       "url": "https://ruralhealthdesk.com/rhtp-guide/maine/",
+      "lead_agency": "Maine DHHS",
+      "portal_url": "https://www.maine.gov/dhhs/ruralhealth",
       "y1_alloc_m": 190,
       "y2_alloc_m": 190.4,
+      "usa_oblig_m": 380.4,
+      "usa_outlay_m": 3.2,
       "pct_outlaid": 0.8,
+      "unspent_pct": 99.2,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Provider connectivity, community paramedicine, school-based clinics, and rural health innovation.",
+      "state_food_rule": "",
+      "total_hospitals": 21,
       "independent_hospitals": 10,
-      "total_hospitals": 21
+      "cah_count": 18,
+      "awarded_hospitals_count": 6,
+      "median_operating_margin_pct": -5.2,
+      "median_days_cash": 78.7,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Maine Critical Access Hospital RHTP awards",
+        "count": 6,
+        "min_usd": 530115,
+        "median_usd": 563307,
+        "max_usd": 4329862
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Penobscot Valley Hospital",
+          "named_recipient": "Penobscot Community Health Center",
+          "city": "Lincoln",
+          "amount_usd": 3665896,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/penobscot-valley-hospital-me/"
+        },
+        {
+          "name": "Houlton Regional Hospital",
+          "named_recipient": "Houlton Regional Hospital",
+          "city": "Houlton",
+          "amount_usd": 592439,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/houlton-regional-hospital-me/"
+        },
+        {
+          "name": "Mount Desert Island Hospital",
+          "named_recipient": "Mount Desert Island Hospital",
+          "city": "Bar Harbor",
+          "amount_usd": 534175,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/mount-desert-island-hospital-me/"
+        }
+      ]
+    },
+    {
+      "code": "MD",
+      "slug": "maryland",
+      "name": "Maryland",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/maryland/",
+      "lead_agency": "Maryland MDH",
+      "portal_url": "https://health.maryland.gov/pophealth/Pages/Rural-Health-Transformation-Program.aspx",
+      "y1_alloc_m": 168.2,
+      "y2_alloc_m": 168.4,
+      "usa_oblig_m": 336.6,
+      "usa_outlay_m": 0.2,
+      "pct_outlaid": 0.1,
+      "unspent_pct": 99.9,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Clinical apprenticeships and retention, primary care alternative payment model seed funding, behavioral health, and school-based clinics.",
+      "state_food_rule": "",
+      "total_hospitals": 2,
+      "independent_hospitals": 0,
+      "cah_count": 0,
+      "awarded_hospitals_count": 1,
+      "median_operating_margin_pct": 10.3,
+      "median_days_cash": 296.1,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Maryland public rural hospital awards",
+        "count": 1,
+        "min_usd": 1682177,
+        "median_usd": 1682177,
+        "max_usd": 1682177
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Garrett Regional Medical Center",
+          "named_recipient": "Garrett Regional Medical Center",
+          "city": "Oakland",
+          "amount_usd": 1682177,
+          "program_label": "Pillar 2 Combined Transformation Fund RFA",
+          "url": "https://ruralhealthdesk.com/hospital/garrett-regional-medical-center-md/"
+        }
+      ]
+    },
+    {
+      "code": "MA",
+      "slug": "massachusetts",
+      "name": "Massachusetts",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/massachusetts/",
+      "lead_agency": "Massachusetts EOHHS",
+      "portal_url": "https://www.mass.gov/rural-health-transformation-program-rhtp",
+      "y1_alloc_m": 162,
+      "y2_alloc_m": 158.4,
+      "usa_oblig_m": 320.4,
+      "usa_outlay_m": 0.2,
+      "pct_outlaid": 0.1,
+      "unspent_pct": 99.9,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Community prevention, maternal home visiting, provider IT interoperability, and the Rural Tech Catalyst Fund.",
+      "state_food_rule": "",
+      "total_hospitals": 5,
+      "independent_hospitals": 0,
+      "cah_count": 4,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": -4.9,
+      "median_days_cash": 370.3,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in Massachusetts",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Cartwheel Health Services P.C",
+          "named_recipient": "Cartwheel Health Services P.C",
+          "city": "Cambridge",
+          "amount_usd": 1945599,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        }
+      ]
     },
     {
       "code": "MI",
+      "slug": "michigan",
       "name": "Michigan",
       "url": "https://ruralhealthdesk.com/rhtp-guide/michigan/",
+      "lead_agency": "Michigan MDHHS",
+      "portal_url": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/rural-health-transformation-program",
       "y1_alloc_m": 173.1,
       "y2_alloc_m": 170.6,
+      "usa_oblig_m": 343.7,
+      "usa_outlay_m": 0.8,
       "pct_outlaid": 0.2,
+      "unspent_pct": 99.8,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Regional Rural Health Hubs, health information exchange and data integration, clinical workforce pipelines, and Tribal care.",
+      "state_food_rule": "",
+      "total_hospitals": 54,
       "independent_hospitals": 16,
-      "total_hospitals": 54
+      "cah_count": 36,
+      "awarded_hospitals_count": 5,
+      "median_operating_margin_pct": -3.2,
+      "median_days_cash": 115.3,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Michigan Critical Access Hospital RHTP awards",
+        "count": 4,
+        "min_usd": 83333,
+        "median_usd": 215000,
+        "max_usd": 500000
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Insight Hospital and Medical Center Coldwater",
+          "named_recipient": "Insight Hospital and Medical Center Coldwater",
+          "city": "Coldwater",
+          "amount_usd": 1000000,
+          "program_label": "State RHTP Year 1 Subaward",
+          "url": "https://ruralhealthdesk.com/hospital/insight-hospital-and-medical-center-coldwater-mi/"
+        },
+        {
+          "name": "Helen Newberry Joy Hospital",
+          "named_recipient": "Helen Newberry Joy Hospital",
+          "city": "Newberry",
+          "amount_usd": 500000,
+          "program_label": "State RHTP Year 1 Subaward",
+          "url": "https://ruralhealthdesk.com/hospital/helen-newberry-joy-hospital-mi/"
+        },
+        {
+          "name": "Kalkaska Memorial Health Center",
+          "named_recipient": "Kalkaska Memorial Health Center",
+          "city": "Kalkaska",
+          "amount_usd": 230000,
+          "program_label": "State RHTP Year 1 Subaward",
+          "url": "https://ruralhealthdesk.com/hospital/kalkaska-memorial-health-center-mi/"
+        }
+      ]
     },
     {
       "code": "MN",
+      "slug": "minnesota",
       "name": "Minnesota",
       "url": "https://ruralhealthdesk.com/rhtp-guide/minnesota/",
+      "lead_agency": "Minnesota MDH",
+      "portal_url": "https://www.health.state.mn.us/facilities/ruralhealth/ruraltrans/index.html",
       "y1_alloc_m": 193.1,
       "y2_alloc_m": 190.8,
+      "usa_oblig_m": 383.9,
+      "usa_outlay_m": 2.4,
       "pct_outlaid": 0.6,
+      "unspent_pct": 99.4,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Mobile care delivery, community health workers, doulas, community paramedics, chronic disease prevention, and academic workforce pipelines.",
+      "state_food_rule": "",
+      "total_hospitals": 87,
       "independent_hospitals": 39,
-      "total_hospitals": 87
-    },
-    {
-      "code": "MO",
-      "name": "Missouri",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/missouri/",
-      "y1_alloc_m": 216.3,
-      "y2_alloc_m": 218.6,
-      "pct_outlaid": 3.8,
-      "independent_hospitals": 24,
-      "total_hospitals": 48
+      "cah_count": 76,
+      "awarded_hospitals_count": 43,
+      "median_operating_margin_pct": -6.5,
+      "median_days_cash": 150.1,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Minnesota Critical Access Hospital RHTP awards",
+        "count": 37,
+        "min_usd": 62364,
+        "median_usd": 1548600,
+        "max_usd": 5980687
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Perham Health",
+          "named_recipient": "Perham Hospital District",
+          "city": "Perham",
+          "amount_usd": 2208661,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/perham-health-mn/"
+        },
+        {
+          "name": "Cook Hospital",
+          "named_recipient": "Cook Area Health Services, Inc.",
+          "city": "Cook",
+          "amount_usd": 1893317,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/cook-hospital-mn/"
+        },
+        {
+          "name": "Pipestone County Medical Center",
+          "named_recipient": "Pipestone County Medical Center",
+          "city": "Pipestone",
+          "amount_usd": 1697594,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/pipestone-county-medical-center-mn/"
+        }
+      ]
     },
     {
       "code": "MS",
+      "slug": "mississippi",
       "name": "Mississippi",
       "url": "https://ruralhealthdesk.com/rhtp-guide/mississippi/",
+      "lead_agency": "Mississippi MSDH",
+      "portal_url": "https://msdh.ms.gov/",
       "y1_alloc_m": 205.4,
       "y2_alloc_m": 203.9,
+      "usa_oblig_m": 410.6,
+      "usa_outlay_m": 1.6,
       "pct_outlaid": 0.4,
+      "unspent_pct": 99.6,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Rural provider technology modernization, care-gap closure initiatives, and regional psychiatric emergency access.",
+      "state_food_rule": "",
+      "total_hospitals": 54,
       "independent_hospitals": 23,
-      "total_hospitals": 54
+      "cah_count": 29,
+      "awarded_hospitals_count": 16,
+      "median_operating_margin_pct": -10,
+      "median_days_cash": 89,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Mississippi public rural hospital awards",
+        "count": 16,
+        "min_usd": 125790,
+        "median_usd": 625000,
+        "max_usd": 3785455
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "George Regional Health System",
+          "named_recipient": "George County Hospital",
+          "city": "Lucedale",
+          "amount_usd": 1501000,
+          "program_label": "Rural Capital Project Care Gap Closure Grant Program (Rcgc)",
+          "url": "https://ruralhealthdesk.com/hospital/george-regional-health-system-ms/"
+        },
+        {
+          "name": "North Sunflower Medical Center CAH",
+          "named_recipient": "North Sunflower Medical Center",
+          "city": "Ruleville",
+          "amount_usd": 1000000,
+          "program_label": "Rural Capital Project Care Gap Closure Grant Program (Rcgc)",
+          "url": "https://ruralhealthdesk.com/hospital/north-sunflower-medical-center-cah-ms/"
+        },
+        {
+          "name": "King's Daughters Medical Center-Brookhaven",
+          "named_recipient": "King's Daughters Medical Center",
+          "city": "Brookhaven",
+          "amount_usd": 960920,
+          "program_label": "Rural Provider Technology Grant Program (RTG)",
+          "url": "https://ruralhealthdesk.com/hospital/king-s-daughters-medical-center-brookhaven-ms/"
+        }
+      ]
+    },
+    {
+      "code": "MO",
+      "slug": "missouri",
+      "name": "Missouri",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/missouri/",
+      "lead_agency": "Missouri DSS",
+      "portal_url": "https://dss.mo.gov/mhd",
+      "y1_alloc_m": 216.3,
+      "y2_alloc_m": 218.6,
+      "usa_oblig_m": 434.8,
+      "usa_outlay_m": 16.4,
+      "pct_outlaid": 3.8,
+      "unspent_pct": 96.2,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "ToRCH Care regional hubs, multi-payer rural hospital stabilization, and a unified rural digital data backbone.",
+      "state_food_rule": "",
+      "total_hospitals": 48,
+      "independent_hospitals": 24,
+      "cah_count": 35,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": -12.8,
+      "median_days_cash": 78.7,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in Missouri",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Childrens Mercy Hospital",
+          "named_recipient": "Childrens Mercy Hospital",
+          "city": "Kansas City",
+          "amount_usd": 5596062,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        }
+      ]
     },
     {
       "code": "MT",
+      "slug": "montana",
       "name": "Montana",
       "url": "https://ruralhealthdesk.com/rhtp-guide/montana/",
+      "lead_agency": "Montana DPHHS",
+      "portal_url": "https://dphhs.mt.gov",
       "y1_alloc_m": 233.5,
       "y2_alloc_m": 239.7,
+      "usa_oblig_m": 473.2,
+      "usa_outlay_m": 8.3,
       "pct_outlaid": 1.8,
+      "unspent_pct": 98.2,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Frontier hospital stabilization, access expansion, and clinical workforce development.",
+      "state_food_rule": "",
+      "total_hospitals": 51,
       "independent_hospitals": 35,
-      "total_hospitals": 51
-    },
-    {
-      "code": "NC",
-      "name": "North Carolina",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/north-carolina/",
-      "y1_alloc_m": 213,
-      "y2_alloc_m": 216.8,
-      "pct_outlaid": 0.6,
-      "independent_hospitals": 3,
-      "total_hospitals": 26
-    },
-    {
-      "code": "ND",
-      "name": "North Dakota",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/north-dakota/",
-      "y1_alloc_m": 198.9,
-      "y2_alloc_m": 206.4,
-      "pct_outlaid": 0.4,
-      "independent_hospitals": 19,
-      "total_hospitals": 37
+      "cah_count": 49,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": -8.6,
+      "median_days_cash": 160.8,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in Montana",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": []
     },
     {
       "code": "NE",
+      "slug": "nebraska",
       "name": "Nebraska",
       "url": "https://ruralhealthdesk.com/rhtp-guide/nebraska/",
+      "lead_agency": "Nebraska DHHS",
+      "portal_url": "https://dhhs.ne.gov/Pages/Rural-Health-Transformation.aspx",
       "y1_alloc_m": 218.5,
       "y2_alloc_m": 219.2,
+      "usa_oblig_m": 437.8,
+      "usa_outlay_m": 10.1,
       "pct_outlaid": 2.3,
+      "unspent_pct": 97.7,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Technology Catalyst Fund, Rural Health Workforce Incentive, clinical training, and preventive nutrition infrastructure.",
+      "state_food_rule": "",
+      "total_hospitals": 66,
       "independent_hospitals": 51,
-      "total_hospitals": 66
-    },
-    {
-      "code": "NH",
-      "name": "New Hampshire",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/new-hampshire/",
-      "y1_alloc_m": 204,
-      "y2_alloc_m": 204.3,
-      "pct_outlaid": 0.3,
-      "independent_hospitals": 7,
-      "total_hospitals": 13
-    },
-    {
-      "code": "NJ",
-      "name": "New Jersey",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/new-jersey/",
-      "y1_alloc_m": 147.2,
-      "y2_alloc_m": 142.3,
-      "pct_outlaid": 5.1,
-      "independent_hospitals": 0,
-      "total_hospitals": 0
-    },
-    {
-      "code": "NM",
-      "name": "New Mexico",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/new-mexico/",
-      "y1_alloc_m": 211.5,
-      "y2_alloc_m": 211,
-      "pct_outlaid": 0.1,
-      "independent_hospitals": 13,
-      "total_hospitals": 25
+      "cah_count": 61,
+      "awarded_hospitals_count": 32,
+      "median_operating_margin_pct": -5.2,
+      "median_days_cash": 188,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Nebraska Critical Access Hospital RHTP awards",
+        "count": 24,
+        "min_usd": 73953,
+        "median_usd": 416599,
+        "max_usd": 2634854
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Friend Community Healthcare System",
+          "named_recipient": "Warren Memorial Hospital",
+          "city": "Friend",
+          "amount_usd": 2523589,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/friend-community-healthcare-system-ne/"
+        },
+        {
+          "name": "Valley County Health System",
+          "named_recipient": "County of Valley",
+          "city": "Ord",
+          "amount_usd": 2271973,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/valley-county-health-system-ne/"
+        },
+        {
+          "name": "Antelope Memorial Hospital",
+          "named_recipient": "Antelope Memorial Hospital",
+          "city": "Neligh",
+          "amount_usd": 1571000,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/antelope-memorial-hospital-ne/"
+        }
+      ]
     },
     {
       "code": "NV",
+      "slug": "nevada",
       "name": "Nevada",
       "url": "https://ruralhealthdesk.com/rhtp-guide/nevada/",
+      "lead_agency": "Nevada DHHS",
+      "portal_url": "https://www.nvha.nv.gov/RHTP/rht-funded-projects---bp1/",
       "y1_alloc_m": 179.9,
       "y2_alloc_m": 182.4,
+      "usa_oblig_m": 362.3,
+      "usa_outlay_m": 2.3,
       "pct_outlaid": 0.6,
+      "unspent_pct": 99.4,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Telehealth, behavioral health integration, and rural hospital access across frontier counties.",
+      "state_food_rule": "",
+      "total_hospitals": 14,
       "independent_hospitals": 8,
-      "total_hospitals": 14
+      "cah_count": 13,
+      "awarded_hospitals_count": 13,
+      "median_operating_margin_pct": -11,
+      "median_days_cash": 170,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Nevada Critical Access Hospital RHTP awards",
+        "count": 5,
+        "min_usd": 110150,
+        "median_usd": 486996,
+        "max_usd": 1066344
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Humboldt General Hospital",
+          "named_recipient": "Humboldt General Hospital",
+          "city": "Winnemucca",
+          "amount_usd": 4715155,
+          "program_label": "Nevada Rural Health System Flex Fund",
+          "url": "https://ruralhealthdesk.com/hospital/humboldt-general-hospital-nv/"
+        },
+        {
+          "name": "Pershing General Hospital",
+          "named_recipient": "Pershing General Hospital",
+          "city": "Lovelock",
+          "amount_usd": 2750073,
+          "program_label": "Nevada Rural Health System Flex Fund",
+          "url": "https://ruralhealthdesk.com/hospital/pershing-general-hospital-nv/"
+        },
+        {
+          "name": "Boulder City Hospital",
+          "named_recipient": "Boulder City Hospital",
+          "city": "Boulder City",
+          "amount_usd": 2653044,
+          "program_label": "Nevada Rural Health System Flex Fund",
+          "url": "https://ruralhealthdesk.com/hospital/boulder-city-hospital-nv/"
+        }
+      ]
+    },
+    {
+      "code": "NH",
+      "slug": "new-hampshire",
+      "name": "New Hampshire",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/new-hampshire/",
+      "lead_agency": "New Hampshire GO-NORTH and DHHS",
+      "portal_url": "https://www.gonorth.nh.gov/",
+      "y1_alloc_m": 204,
+      "y2_alloc_m": 204.3,
+      "usa_oblig_m": 408.3,
+      "usa_outlay_m": 1.3,
+      "pct_outlaid": 0.3,
+      "unspent_pct": 99.7,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Certified community behavioral health clinics, crisis response, telehealth, and nursing pipelines.",
+      "state_food_rule": "",
+      "total_hospitals": 13,
+      "independent_hospitals": 7,
+      "cah_count": 13,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": -5.5,
+      "median_days_cash": 147,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in New Hampshire",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Mary Hitchcock Memorial Hospital",
+          "named_recipient": "Mary Hitchcock Memorial Hospital",
+          "city": "Lebanon",
+          "amount_usd": 4283851,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "code": "NJ",
+      "slug": "new-jersey",
+      "name": "New Jersey",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/new-jersey/",
+      "lead_agency": "New Jersey DHS & DOH",
+      "portal_url": "https://www.nj.gov/rural-health-transformation",
+      "y1_alloc_m": 147.2,
+      "y2_alloc_m": 142.3,
+      "usa_oblig_m": 289.6,
+      "usa_outlay_m": 14.6,
+      "pct_outlaid": 5.1,
+      "unspent_pct": 94.9,
+      "spend_deadline": "2026-10-30",
+      "spend_deadline_label": "October 30, 2026",
+      "spend_deadline_is_past": true,
+      "focus": "Workforce retention, chronic disease prevention, telehealth technology, and regional collaboration.",
+      "state_food_rule": "",
+      "total_hospitals": 0,
+      "independent_hospitals": 0,
+      "cah_count": 0,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": null,
+      "median_days_cash": null,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in New Jersey",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "AtlantiCare Regional Medical Center",
+          "named_recipient": "AtlantiCare Regional Medical Center",
+          "city": "Atlantic City",
+          "amount_usd": 2045763,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        },
+        {
+          "name": "AHS Hospital",
+          "named_recipient": "AHS Hospital",
+          "city": "Morristown",
+          "amount_usd": 1460000,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        },
+        {
+          "name": "Cooper Health System",
+          "named_recipient": "Cooper Health System",
+          "city": "Camden",
+          "amount_usd": 1460000,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "code": "NM",
+      "slug": "new-mexico",
+      "name": "New Mexico",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/new-mexico/",
+      "lead_agency": "New Mexico HCA",
+      "portal_url": "https://www.hca.nm.gov/rht",
+      "y1_alloc_m": 211.5,
+      "y2_alloc_m": 211,
+      "usa_oblig_m": 422.5,
+      "usa_outlay_m": 0.5,
+      "pct_outlaid": 0.1,
+      "unspent_pct": 99.9,
+      "spend_deadline": "2029-06-30",
+      "spend_deadline_label": "June 30, 2029",
+      "spend_deadline_is_past": false,
+      "focus": "Frontier and Tribal workforce pipelines, Project ECHO clinical training, and rural care access flexibility.",
+      "state_food_rule": "",
+      "total_hospitals": 25,
+      "independent_hospitals": 13,
+      "cah_count": 13,
+      "awarded_hospitals_count": 3,
+      "median_operating_margin_pct": -21.2,
+      "median_days_cash": 127.5,
+      "rhtp_peer_sizing": {
+        "cohort_label": "New Mexico Critical Access Hospital RHTP awards",
+        "count": 3,
+        "min_usd": 1976762,
+        "median_usd": 2168368,
+        "max_usd": 2193450
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Nor-Lea Hospital District",
+          "named_recipient": "Nor-Lea Special Hospital District",
+          "city": "Lovington",
+          "amount_usd": 2193450,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/nor-lea-hospital-district-nm/"
+        },
+        {
+          "name": "Gila Regional Medical Center",
+          "named_recipient": "Gila Regional Medical Center",
+          "city": "Silver City",
+          "amount_usd": 2168368,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/gila-regional-medical-center-nm/"
+        },
+        {
+          "name": "Cibola General Hospital",
+          "named_recipient": "Cibola General Hospital Corporation",
+          "city": "Grants",
+          "amount_usd": 1976762,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/cibola-general-hospital-nm/"
+        }
+      ]
     },
     {
       "code": "NY",
+      "slug": "new-york",
       "name": "New York",
       "url": "https://ruralhealthdesk.com/rhtp-guide/new-york/",
+      "lead_agency": "New York NYSDOH",
+      "portal_url": "https://health.ny.gov/facilities/transforming_rural_healthcare/",
       "y1_alloc_m": 212.1,
       "y2_alloc_m": 207.8,
+      "usa_oblig_m": 419.8,
+      "usa_outlay_m": 0,
       "pct_outlaid": 0,
+      "unspent_pct": 100,
+      "spend_deadline": "2027-07-31",
+      "spend_deadline_label": "July 31, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Digital health and telehealth integration, rural hospital cybersecurity hardening, and multi-payer regional referral hubs.",
+      "state_food_rule": "",
+      "total_hospitals": 28,
       "independent_hospitals": 17,
-      "total_hospitals": 28
+      "cah_count": 21,
+      "awarded_hospitals_count": 10,
+      "median_operating_margin_pct": -3.3,
+      "median_days_cash": 125.7,
+      "rhtp_peer_sizing": {
+        "cohort_label": "New York public rural hospital awards",
+        "count": 10,
+        "min_usd": 292689,
+        "median_usd": 1178100,
+        "max_usd": 3500000
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Ellenville Regional Hospital",
+          "named_recipient": "Ellenville Regional Hospital",
+          "city": "Ellenville",
+          "amount_usd": 3000000,
+          "program_label": "Rural Community Health Integration",
+          "url": "https://ruralhealthdesk.com/hospital/ellenville-regional-hospital-ny/"
+        },
+        {
+          "name": "Nathan Littauer Hospital",
+          "named_recipient": "Nathan Littauer Hospital and Nursing Home",
+          "city": "Gloversville",
+          "amount_usd": 1651467,
+          "program_label": "Rural Community Health Integration",
+          "url": "https://ruralhealthdesk.com/hospital/nathan-littauer-hospital-ny/"
+        },
+        {
+          "name": "Community Memorial Hospital, Inc.",
+          "named_recipient": "Community Memorial Hospital",
+          "city": "Hamilton",
+          "amount_usd": 1581930,
+          "program_label": "Rural Community Health Integration",
+          "url": "https://ruralhealthdesk.com/hospital/community-memorial-hospital-inc-ny/"
+        }
+      ]
+    },
+    {
+      "code": "NC",
+      "slug": "north-carolina",
+      "name": "North Carolina",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/north-carolina/",
+      "lead_agency": "North Carolina DHHS",
+      "portal_url": "https://www.ncdhhs.gov/about/department-initiatives/rural-health-transformation-program",
+      "y1_alloc_m": 213,
+      "y2_alloc_m": 216.8,
+      "usa_oblig_m": 429.8,
+      "usa_outlay_m": 2.6,
+      "pct_outlaid": 0.6,
+      "unspent_pct": 99.4,
+      "spend_deadline": "2027-10-30",
+      "spend_deadline_label": "October 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "State Rural Health Innovation Fund supporting health information exchange, clinical tools, and public performance dashboards.",
+      "state_food_rule": "",
+      "total_hospitals": 26,
+      "independent_hospitals": 3,
+      "cah_count": 20,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": -4.9,
+      "median_days_cash": 154.6,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in North Carolina",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Cumberland County Hospital System",
+          "named_recipient": "Cumberland County Hospital System",
+          "city": "",
+          "amount_usd": 300000,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        },
+        {
+          "name": "Blue Ridge Community Health Services",
+          "named_recipient": "Blue Ridge Community Health Services",
+          "city": "",
+          "amount_usd": 250000,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "code": "ND",
+      "slug": "north-dakota",
+      "name": "North Dakota",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/north-dakota/",
+      "lead_agency": "North Dakota HHS",
+      "portal_url": "https://www.hhs.nd.gov/",
+      "y1_alloc_m": 198.9,
+      "y2_alloc_m": 206.4,
+      "usa_oblig_m": 405.3,
+      "usa_outlay_m": 1.4,
+      "pct_outlaid": 0.4,
+      "unspent_pct": 99.6,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Rural hospital sustainability, telehealth expansion, workforce retention, EMS upgrades, and behavioral health access.",
+      "state_food_rule": "",
+      "total_hospitals": 37,
+      "independent_hospitals": 19,
+      "cah_count": 36,
+      "awarded_hospitals_count": 24,
+      "median_operating_margin_pct": -12.2,
+      "median_days_cash": 111.3,
+      "rhtp_peer_sizing": {
+        "cohort_label": "North Dakota Critical Access Hospital RHTP awards",
+        "count": 12,
+        "min_usd": 82000,
+        "median_usd": 92022,
+        "max_usd": 386614
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "McKenzie County Healthcare Systems Inc.",
+          "named_recipient": "McKenzie County Healthcare Systems, Inc.",
+          "city": "Watford City",
+          "amount_usd": 1279102,
+          "program_label": "Mobile Mammography Unit Acquisition",
+          "url": "https://ruralhealthdesk.com/hospital/mckenzie-county-healthcare-systems-inc-nd/"
+        },
+        {
+          "name": "Unity Medical Center",
+          "named_recipient": "Christian Unity Hospital Inc.",
+          "city": "Grafton",
+          "amount_usd": 304614,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/unity-medical-center-nd/"
+        },
+        {
+          "name": "Southwest Healthcare Services",
+          "named_recipient": "Southwest Healthcare Services",
+          "city": "Bowman",
+          "amount_usd": 282546,
+          "program_label": "Critical Access Hospital Workforce Retention Grant",
+          "url": "https://ruralhealthdesk.com/hospital/southwest-healthcare-services-nd/"
+        }
+      ]
     },
     {
       "code": "OH",
+      "slug": "ohio",
       "name": "Ohio",
       "url": "https://ruralhealthdesk.com/rhtp-guide/ohio/",
+      "lead_agency": "Ohio ODH / Medicaid",
+      "portal_url": "https://odh.ohio.gov/know-our-programs/rural-health-transformation-program",
       "y1_alloc_m": 202,
       "y2_alloc_m": 201.9,
+      "usa_oblig_m": 404,
+      "usa_outlay_m": 1,
       "pct_outlaid": 0.2,
+      "unspent_pct": 99.8,
+      "spend_deadline": "2027-06-30",
+      "spend_deadline_label": "June 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Regional rural health hubs, clinical infrastructure modernization, health technology implementation, and competitive provider grants.",
+      "state_food_rule": "",
+      "total_hospitals": 48,
       "independent_hospitals": 18,
-      "total_hospitals": 48
+      "cah_count": 33,
+      "awarded_hospitals_count": 1,
+      "median_operating_margin_pct": -5.3,
+      "median_days_cash": 82.9,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Ohio rural hospital RHTP awards",
+        "count": 1,
+        "min_usd": 137251,
+        "median_usd": 137251,
+        "max_usd": 137251
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Mercy Health - Urbana Hospital",
+          "named_recipient": "Mercy Health - St. Rita's Medical Center, LLC",
+          "city": "Urbana",
+          "amount_usd": 137251,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/mercy-health-urbana-hospital-oh/"
+        },
+        {
+          "name": "Ohio Hills Health Services",
+          "named_recipient": "Ohio Hills Health Services",
+          "city": "",
+          "amount_usd": 399456,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        },
+        {
+          "name": "Adena Health System",
+          "named_recipient": "Adena Health System",
+          "city": "",
+          "amount_usd": 308404,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        }
+      ]
     },
     {
       "code": "OK",
+      "slug": "oklahoma",
       "name": "Oklahoma",
       "url": "https://ruralhealthdesk.com/rhtp-guide/oklahoma/",
+      "lead_agency": "Oklahoma OSDH",
+      "portal_url": "https://oklahoma.gov/health.html",
       "y1_alloc_m": 223.5,
       "y2_alloc_m": 227.1,
+      "usa_oblig_m": 450.6,
+      "usa_outlay_m": 9.2,
       "pct_outlaid": 2,
+      "unspent_pct": 98,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Collaborative rural care networks, rural residency training, regional service reorientation, and PACE expansion.",
+      "state_food_rule": "",
+      "total_hospitals": 62,
       "independent_hospitals": 29,
-      "total_hospitals": 62
+      "cah_count": 39,
+      "awarded_hospitals_count": 16,
+      "median_operating_margin_pct": -9.9,
+      "median_days_cash": 57.5,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Oklahoma Critical Access Hospital RHTP awards",
+        "count": 8,
+        "min_usd": 67298,
+        "median_usd": 1496224,
+        "max_usd": 3938586
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "McCurtain Memorial Hospital",
+          "named_recipient": "McCurtain Memorial Medical Management Inc.",
+          "city": "Idabel",
+          "amount_usd": 2385000,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/mccurtain-memorial-hospital-ok/"
+        },
+        {
+          "name": "Memorial Hospital of Texas County Authority",
+          "named_recipient": "Memorial Hospital of Texas County",
+          "city": "Guymon",
+          "amount_usd": 1365805,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/memorial-hospital-of-texas-county-authority-ok/"
+        },
+        {
+          "name": "Newman Memorial Hospital",
+          "named_recipient": "Newman Memorial Hospital, Inc.",
+          "city": "Shattuck",
+          "amount_usd": 1339787,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/newman-memorial-hospital-ok/"
+        }
+      ]
     },
     {
       "code": "OR",
+      "slug": "oregon",
       "name": "Oregon",
       "url": "https://ruralhealthdesk.com/rhtp-guide/oregon/",
+      "lead_agency": "Oregon OHA",
+      "portal_url": "https://www.oregon.gov/oha/HPA/HP/Pages/rural-health-transformation.aspx",
       "y1_alloc_m": 197.3,
       "y2_alloc_m": 197.2,
+      "usa_oblig_m": 394.5,
+      "usa_outlay_m": 88.7,
       "pct_outlaid": 22.5,
+      "unspent_pct": 77.5,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Hub-and-spoke regional partnerships, rural maternity and integrated behavioral health, mobile clinics, and clinical team training.",
+      "state_food_rule": "",
+      "total_hospitals": 28,
       "independent_hospitals": 11,
-      "total_hospitals": 28
+      "cah_count": 25,
+      "awarded_hospitals_count": 9,
+      "median_operating_margin_pct": -11.7,
+      "median_days_cash": 114.9,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Oregon Critical Access Hospital RHTP awards",
+        "count": 9,
+        "min_usd": 229084,
+        "median_usd": 1850000,
+        "max_usd": 3208988
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Grande Ronde Hospital",
+          "named_recipient": "Grande Ronde Hospital, Inc.",
+          "city": "La Grande",
+          "amount_usd": 3208988,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/grande-ronde-hospital-or/"
+        },
+        {
+          "name": "Harney District Hospital",
+          "named_recipient": "Harney County Health District (DBA Harney District Hospital)",
+          "city": "Burns",
+          "amount_usd": 2409781,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/harney-district-hospital-or/"
+        },
+        {
+          "name": "Wallowa Memorial Hospital",
+          "named_recipient": "Wallowa County Health Care District (DBA Wallowa Memorial Hospital / Wallowa Memorial Medical Clinic)",
+          "city": "Enterprise",
+          "amount_usd": 1345689,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/wallowa-memorial-hospital-or/"
+        }
+      ]
     },
     {
       "code": "PA",
+      "slug": "pennsylvania",
       "name": "Pennsylvania",
       "url": "https://ruralhealthdesk.com/rhtp-guide/pennsylvania/",
+      "lead_agency": "Pennsylvania DHS",
+      "portal_url": "https://www.pa.gov/agencies/dhs.html",
       "y1_alloc_m": 193.4,
       "y2_alloc_m": 190.7,
+      "usa_oblig_m": 384,
+      "usa_outlay_m": 0.1,
       "pct_outlaid": 0,
+      "unspent_pct": 100,
+      "spend_deadline": "2027-07-31",
+      "spend_deadline_label": "July 31, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Targeted rural payment innovation, health IT modernization, and hospital access stability.",
+      "state_food_rule": "",
+      "total_hospitals": 29,
       "independent_hospitals": 5,
-      "total_hospitals": 29
+      "cah_count": 18,
+      "awarded_hospitals_count": 19,
+      "median_operating_margin_pct": -21.4,
+      "median_days_cash": 32.6,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Pennsylvania Critical Access Hospital RHTP awards",
+        "count": 11,
+        "min_usd": 78895,
+        "median_usd": 988835,
+        "max_usd": 1000000
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Wayne Memorial Hospital",
+          "named_recipient": "Wayne Memorial Hospital",
+          "city": "Honesdale",
+          "amount_usd": 1000000,
+          "program_label": "State RHTP Year 1 Subaward",
+          "url": "https://ruralhealthdesk.com/hospital/wayne-memorial-hospital-pa/"
+        },
+        {
+          "name": "Chan Soon-Shiong Medical Center at Windber",
+          "named_recipient": "Windber Hospital, Inc. dba Chan Soon-Shiong Medical Center at Windber",
+          "city": "Windber",
+          "amount_usd": 985100,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/chan-soon-shiong-medical-center-at-windber-pa/"
+        },
+        {
+          "name": "Fulton County Medical Center",
+          "named_recipient": "Fulton County Medical Center",
+          "city": "McConnellsburg",
+          "amount_usd": 872891,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/fulton-county-medical-center-pa/"
+        }
+      ]
     },
     {
       "code": "RI",
+      "slug": "rhode-island",
       "name": "Rhode Island",
       "url": "https://ruralhealthdesk.com/rhtp-guide/rhode-island/",
+      "lead_agency": "Rhode Island EOHHS",
+      "portal_url": "https://eohhs.ri.gov/initiatives/rural-health-transformation-program",
       "y1_alloc_m": 156.2,
       "y2_alloc_m": 158.2,
+      "usa_oblig_m": 314.3,
+      "usa_outlay_m": 2.8,
       "pct_outlaid": 0.9,
+      "unspent_pct": 99.1,
+      "spend_deadline": "2031-09-30",
+      "spend_deadline_label": "September 30, 2031",
+      "spend_deadline_is_past": false,
+      "focus": "Island and tribal health infrastructure, home-based preventive medicine, and PACE elder care.",
+      "state_food_rule": "",
+      "total_hospitals": 0,
       "independent_hospitals": 0,
-      "total_hospitals": 0
+      "cah_count": 0,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": null,
+      "median_days_cash": null,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in Rhode Island",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Block Island Health Services",
+          "named_recipient": "Block Island Health Services",
+          "city": "",
+          "amount_usd": 2836844,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        }
+      ]
     },
     {
       "code": "SC",
+      "slug": "south-carolina",
       "name": "South Carolina",
       "url": "https://ruralhealthdesk.com/rhtp-guide/south-carolina/",
+      "lead_agency": "South Carolina SCDHHS",
+      "portal_url": "https://www.scdhhs.gov/RHTP",
       "y1_alloc_m": 200,
       "y2_alloc_m": 196,
+      "usa_oblig_m": 396,
+      "usa_outlay_m": 0.5,
       "pct_outlaid": 0.1,
+      "unspent_pct": 99.9,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Regional care access expansion, rural hospital financial sustainability, and broadband telehealth infrastructure.",
+      "state_food_rule": "",
+      "total_hospitals": 12,
       "independent_hospitals": 2,
-      "total_hospitals": 12
+      "cah_count": 3,
+      "awarded_hospitals_count": 5,
+      "median_operating_margin_pct": -15.8,
+      "median_days_cash": 121,
+      "rhtp_peer_sizing": {
+        "cohort_label": "South Carolina Critical Access Hospital RHTP awards",
+        "count": 2,
+        "min_usd": 3046165,
+        "median_usd": 4110351,
+        "max_usd": 5174537
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Hampton Regional Medical Center",
+          "named_recipient": "Hampton Regional Medical Center",
+          "city": "Varnville",
+          "amount_usd": 2638535,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/hampton-regional-medical-center-sc/"
+        },
+        {
+          "name": "Allendale County Hospital",
+          "named_recipient": "Allendale County Hospital",
+          "city": "Fairfax",
+          "amount_usd": 1614000,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/allendale-county-hospital-sc/"
+        },
+        {
+          "name": "Newberry County Memorial Hospital",
+          "named_recipient": "Newberry County Memorial Hospital",
+          "city": "Newberry",
+          "amount_usd": 2884457,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/newberry-county-memorial-hospital-sc/"
+        }
+      ]
     },
     {
       "code": "SD",
+      "slug": "south-dakota",
       "name": "South Dakota",
       "url": "https://ruralhealthdesk.com/rhtp-guide/south-dakota/",
+      "lead_agency": "South Dakota DOH",
+      "portal_url": "https://doh.sd.gov/",
       "y1_alloc_m": 189.5,
       "y2_alloc_m": 187.7,
+      "usa_oblig_m": 377.1,
+      "usa_outlay_m": 0.7,
       "pct_outlaid": 0.2,
+      "unspent_pct": 99.8,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Frontier hospital viability, telehealth, EMS modernization, chronic disease management, and behavioral health.",
+      "state_food_rule": "",
+      "total_hospitals": 47,
       "independent_hospitals": 21,
-      "total_hospitals": 47
+      "cah_count": 39,
+      "awarded_hospitals_count": 16,
+      "median_operating_margin_pct": -6.1,
+      "median_days_cash": 175.1,
+      "rhtp_peer_sizing": {
+        "cohort_label": "South Dakota Critical Access Hospital RHTP awards",
+        "count": 13,
+        "min_usd": 177636,
+        "median_usd": 1146838,
+        "max_usd": 4228379
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Mobridge Regional Hospital - CAH",
+          "named_recipient": "Mobridge Regional Hospital",
+          "city": "Mobridge",
+          "amount_usd": 3500000,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/mobridge-regional-hospital-cah-sd/"
+        },
+        {
+          "name": "Madison Regional Health System",
+          "named_recipient": "Madison Community Hospital",
+          "city": "Madison",
+          "amount_usd": 3497116,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/madison-regional-health-system-sd/"
+        },
+        {
+          "name": "Brookings Health System",
+          "named_recipient": "Brookings Health System",
+          "city": "Brookings",
+          "amount_usd": 3274405,
+          "program_label": "State RHTP Year 1 Subaward",
+          "url": "https://ruralhealthdesk.com/hospital/brookings-health-system-sd/"
+        }
+      ]
     },
     {
       "code": "TN",
+      "slug": "tennessee",
       "name": "Tennessee",
       "url": "https://ruralhealthdesk.com/rhtp-guide/tennessee/",
+      "lead_agency": "Tennessee Department of Health",
+      "portal_url": "https://www.tn.gov/health.html",
       "y1_alloc_m": 206.9,
       "y2_alloc_m": 210.3,
+      "usa_oblig_m": 417.2,
+      "usa_outlay_m": 9.4,
       "pct_outlaid": 2.3,
+      "unspent_pct": 97.7,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Rural hospital stabilization, telehealth expansion, clinical workforce pipelines, and chronic care management.",
+      "state_food_rule": "",
+      "total_hospitals": 33,
       "independent_hospitals": 7,
-      "total_hospitals": 33
+      "cah_count": 15,
+      "awarded_hospitals_count": 4,
+      "median_operating_margin_pct": -0.3,
+      "median_days_cash": 120.2,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Tennessee rural hospital RHTP awards",
+        "count": 3,
+        "min_usd": 72727,
+        "median_usd": 818403,
+        "max_usd": 1555869
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Hardin Medical Center",
+          "named_recipient": "Hardin County General Hospital",
+          "city": "Savannah",
+          "amount_usd": 547260,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/hardin-medical-center-tn/"
+        },
+        {
+          "name": "Leconte Medical Center",
+          "named_recipient": "Leconte Medical Center",
+          "city": "Sevierville",
+          "amount_usd": 1555869,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/leconte-medical-center-tn/"
+        },
+        {
+          "name": "Macon Community Hospital",
+          "named_recipient": "Macon Hospital, Inc.",
+          "city": "Lafayette",
+          "amount_usd": 72727,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/macon-community-hospital-tn/"
+        }
+      ]
     },
     {
       "code": "TX",
+      "slug": "texas",
       "name": "Texas",
       "url": "https://ruralhealthdesk.com/rhtp-guide/texas/",
+      "lead_agency": "Texas HHSC / SORH",
+      "portal_url": "https://pfd.hhs.texas.gov/rural-health-transformation-program",
       "y1_alloc_m": 281.3,
       "y2_alloc_m": 282,
+      "usa_oblig_m": 563.3,
+      "usa_outlay_m": 22.8,
       "pct_outlaid": 4,
+      "unspent_pct": 96,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Largest state RHTP allocation nationwide: rural hospital viability, telehealth and IT, maternal care, chronic disease, and workforce.",
+      "state_food_rule": "",
+      "total_hospitals": 139,
       "independent_hospitals": 74,
-      "total_hospitals": 139
+      "cah_count": 94,
+      "awarded_hospitals_count": 101,
+      "median_operating_margin_pct": -30.7,
+      "median_days_cash": 112.7,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Texas Critical Access Hospital RHTP awards",
+        "count": 73,
+        "min_usd": 170803,
+        "median_usd": 1198848,
+        "max_usd": 6230444
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Hamilton General Hospital",
+          "named_recipient": "Hamilton County Hospital District",
+          "city": "Hamilton",
+          "amount_usd": 2748000,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/hamilton-general-hospital-tx/"
+        },
+        {
+          "name": "Fisher County Hospital District",
+          "named_recipient": "Fisher County Hospital District",
+          "city": "Rotan",
+          "amount_usd": 2747758,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/fisher-county-hospital-district-tx/"
+        },
+        {
+          "name": "Clay County Memorial Hospital",
+          "named_recipient": "County of Clay",
+          "city": "Henrietta",
+          "amount_usd": 2747304,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/clay-county-memorial-hospital-tx/"
+        }
+      ]
     },
     {
       "code": "UT",
+      "slug": "utah",
       "name": "Utah",
       "url": "https://ruralhealthdesk.com/rhtp-guide/utah/",
+      "lead_agency": "Utah DHHS",
+      "portal_url": "https://dhhs.utah.gov/ruralhealth",
       "y1_alloc_m": 195.7,
       "y2_alloc_m": 191.9,
+      "usa_oblig_m": 387.7,
+      "usa_outlay_m": 1,
       "pct_outlaid": 0.2,
+      "unspent_pct": 99.8,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Physical and behavioral prevention, workforce stipends, capital upgrades, value-based care, telehealth, and EHR cybersecurity.",
+      "state_food_rule": "",
+      "total_hospitals": 20,
       "independent_hospitals": 9,
-      "total_hospitals": 20
-    },
-    {
-      "code": "VA",
-      "name": "Virginia",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/virginia/",
-      "y1_alloc_m": 189.5,
-      "y2_alloc_m": 195.7,
-      "pct_outlaid": 0.6,
-      "independent_hospitals": 2,
-      "total_hospitals": 18
+      "cah_count": 13,
+      "awarded_hospitals_count": 3,
+      "median_operating_margin_pct": 4.2,
+      "median_days_cash": 247.5,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Utah Critical Access Hospital RHTP awards",
+        "count": 2,
+        "min_usd": 167260,
+        "median_usd": 1064730,
+        "max_usd": 1962200
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Moab Regional Hospital",
+          "named_recipient": "Moab Valley Healthcare Inc.",
+          "city": "Moab",
+          "amount_usd": 1962200,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/moab-regional-hospital-ut/"
+        },
+        {
+          "name": "Uintah Basin Medical Center",
+          "named_recipient": "Uintah Basin Medical Center",
+          "city": "Roosevelt",
+          "amount_usd": 1315000,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/uintah-basin-medical-center-ut/"
+        },
+        {
+          "name": "Gunnison Valley Hospital",
+          "named_recipient": "Gunnison Valley Hospital",
+          "city": "Gunnison",
+          "amount_usd": 167260,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/gunnison-valley-hospital-ut/"
+        }
+      ]
     },
     {
       "code": "VT",
+      "slug": "vermont",
       "name": "Vermont",
       "url": "https://ruralhealthdesk.com/rhtp-guide/vermont/",
+      "lead_agency": "Vermont AHS",
+      "portal_url": "https://healthcarereform.vermont.gov/",
       "y1_alloc_m": 195.1,
       "y2_alloc_m": 190,
+      "usa_oblig_m": 385.1,
+      "usa_outlay_m": 0.2,
       "pct_outlaid": 0.1,
+      "unspent_pct": 99.9,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "All-payer care alignment, clinical residencies, rural maternity care, behavioral health teams, and community aging support.",
+      "state_food_rule": "",
+      "total_hospitals": 12,
       "independent_hospitals": 8,
-      "total_hospitals": 12
+      "cah_count": 8,
+      "awarded_hospitals_count": 9,
+      "median_operating_margin_pct": -21.8,
+      "median_days_cash": 90.9,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Vermont Critical Access Hospital RHTP awards",
+        "count": 5,
+        "min_usd": 348594,
+        "median_usd": 2737824,
+        "max_usd": 3432942
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Brattleboro Memorial Hospital",
+          "named_recipient": "Brattleboro Memorial Hospital, Inc.",
+          "city": "Brattleboro",
+          "amount_usd": 3108650,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/brattleboro-memorial-hospital-vt/"
+        },
+        {
+          "name": "North Country Hospital and Health Center",
+          "named_recipient": "North Country Hospital & Health Center Inc.",
+          "city": "Newport",
+          "amount_usd": 2390852,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/north-country-hospital-and-health-center-vt/"
+        },
+        {
+          "name": "Copley Hospital",
+          "named_recipient": "Copley Hospital Inc.",
+          "city": "Morrisville",
+          "amount_usd": 1987824,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/copley-hospital-vt/"
+        }
+      ]
+    },
+    {
+      "code": "VA",
+      "slug": "virginia",
+      "name": "Virginia",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/virginia/",
+      "lead_agency": "Virginia VDH / VHHA",
+      "portal_url": "https://www.vdh.virginia.gov/",
+      "y1_alloc_m": 189.5,
+      "y2_alloc_m": 195.7,
+      "usa_oblig_m": 385.3,
+      "usa_outlay_m": 2.2,
+      "pct_outlaid": 0.6,
+      "unspent_pct": 99.4,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Rural health technology, workforce retention, and access modernization across underserved counties.",
+      "state_food_rule": "Certain Virginia Year 1 food-as-medicine RFAs restricted direct meal costs; confirm current Year 2 terms on the state portal.",
+      "total_hospitals": 18,
+      "independent_hospitals": 2,
+      "cah_count": 9,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": -21.5,
+      "median_days_cash": 274.4,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in Virginia",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Valley Health System",
+          "named_recipient": "Valley Health System",
+          "city": "",
+          "amount_usd": 1165000,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        },
+        {
+          "name": "Community Memorial Hospital-VCU Health",
+          "named_recipient": "Community Memorial Hospital-VCU Health",
+          "city": "",
+          "amount_usd": 56000,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        },
+        {
+          "name": "Eastern Shore Rural Health System",
+          "named_recipient": "Eastern Shore Rural Health System",
+          "city": "",
+          "amount_usd": 2000000,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        }
+      ]
     },
     {
       "code": "WA",
+      "slug": "washington",
       "name": "Washington",
       "url": "https://ruralhealthdesk.com/rhtp-guide/washington/",
+      "lead_agency": "Washington HCA",
+      "portal_url": "https://www.hca.wa.gov/about-hca/programs-and-initiatives/rural-health-transformation-program",
       "y1_alloc_m": 181.3,
       "y2_alloc_m": 177.1,
+      "usa_oblig_m": 358.3,
+      "usa_outlay_m": 2.5,
       "pct_outlaid": 0.7,
+      "unspent_pct": 99.3,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Rural hospital innovation, Tribal health investments, digital health and remote monitoring, behavioral health crisis response, and workforce.",
+      "state_food_rule": "",
+      "total_hospitals": 41,
       "independent_hospitals": 33,
-      "total_hospitals": 41
-    },
-    {
-      "code": "WI",
-      "name": "Wisconsin",
-      "url": "https://ruralhealthdesk.com/rhtp-guide/wisconsin/",
-      "y1_alloc_m": 203.7,
-      "y2_alloc_m": 203.7,
-      "pct_outlaid": 0.4,
-      "independent_hospitals": 20,
-      "total_hospitals": 72
+      "cah_count": 38,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": -6.4,
+      "median_days_cash": 121.3,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in Washington",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Seattle Children's Hospital",
+          "named_recipient": "Seattle Children's Hospital",
+          "city": "Seattle",
+          "amount_usd": 279270,
+          "program_label": "CMS RHTP Subaward",
+          "url": ""
+        }
+      ]
     },
     {
       "code": "WV",
+      "slug": "west-virginia",
       "name": "West Virginia",
       "url": "https://ruralhealthdesk.com/rhtp-guide/west-virginia/",
+      "lead_agency": "West Virginia DHHR / ORH",
+      "portal_url": "https://dhhr.wv.gov/",
       "y1_alloc_m": 199.5,
       "y2_alloc_m": 202.1,
+      "usa_oblig_m": 401.6,
+      "usa_outlay_m": 7.8,
       "pct_outlaid": 1.9,
+      "unspent_pct": 98.1,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Rural hospital stabilization, substance use and behavioral health services, EMS modernization, and telehealth expansion.",
+      "state_food_rule": "",
+      "total_hospitals": 27,
       "independent_hospitals": 7,
-      "total_hospitals": 27
+      "cah_count": 21,
+      "awarded_hospitals_count": 10,
+      "median_operating_margin_pct": -14.7,
+      "median_days_cash": 94.7,
+      "rhtp_peer_sizing": {
+        "cohort_label": "West Virginia Critical Access Hospital RHTP awards",
+        "count": 8,
+        "min_usd": 338191,
+        "median_usd": 431500,
+        "max_usd": 4067771
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Minnie Hamilton Health System",
+          "named_recipient": "Minnie Hamilton Health Care Center, Inc.",
+          "city": "Grantsville",
+          "amount_usd": 2363000,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/minnie-hamilton-health-system-wv/"
+        },
+        {
+          "name": "Boone Memorial Hospital",
+          "named_recipient": "Boone Memorial Hospital, Inc.",
+          "city": "Madison",
+          "amount_usd": 597184,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/boone-memorial-hospital-wv/"
+        },
+        {
+          "name": "Grafton City Hospital, Inc.",
+          "named_recipient": "Grafton City Hospital Inc.",
+          "city": "Grafton",
+          "amount_usd": 338191,
+          "program_label": "State RHTP Subaward (Year 1)",
+          "url": "https://ruralhealthdesk.com/hospital/grafton-city-hospital-inc-wv/"
+        }
+      ]
+    },
+    {
+      "code": "WI",
+      "slug": "wisconsin",
+      "name": "Wisconsin",
+      "url": "https://ruralhealthdesk.com/rhtp-guide/wisconsin/",
+      "lead_agency": "Wisconsin DHS",
+      "portal_url": "https://www.dhs.wisconsin.gov/rhtp/index.htm",
+      "y1_alloc_m": 203.7,
+      "y2_alloc_m": 203.7,
+      "usa_oblig_m": 407.4,
+      "usa_outlay_m": 1.6,
+      "pct_outlaid": 0.4,
+      "unspent_pct": 99.6,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Clinical workforce and community health worker upskilling, shared rural digital care infrastructure, and Tribal health grants.",
+      "state_food_rule": "",
+      "total_hospitals": 72,
+      "independent_hospitals": 20,
+      "cah_count": 58,
+      "awarded_hospitals_count": 0,
+      "median_operating_margin_pct": 2.8,
+      "median_days_cash": 279.9,
+      "rhtp_peer_sizing": {
+        "cohort_label": "No verified in-state hospital subawards published yet in Wisconsin",
+        "count": 0,
+        "min_usd": null,
+        "median_usd": null,
+        "max_usd": null
+      },
+      "top_awarded_hospitals": []
     },
     {
       "code": "WY",
+      "slug": "wyoming",
       "name": "Wyoming",
       "url": "https://ruralhealthdesk.com/rhtp-guide/wyoming/",
+      "lead_agency": "Wyoming Department of Health",
+      "portal_url": "https://health.wyo.gov/",
       "y1_alloc_m": 205,
       "y2_alloc_m": 207.2,
+      "usa_oblig_m": 412.2,
+      "usa_outlay_m": 0.1,
       "pct_outlaid": 0,
+      "unspent_pct": 100,
+      "spend_deadline": "2027-09-30",
+      "spend_deadline_label": "September 30, 2027",
+      "spend_deadline_is_past": false,
+      "focus": "Frontier hospital stabilization, EMS and trauma care, telehealth expansion, and clinical workforce retention.",
+      "state_food_rule": "",
+      "total_hospitals": 21,
       "independent_hospitals": 14,
-      "total_hospitals": 21
+      "cah_count": 19,
+      "awarded_hospitals_count": 13,
+      "median_operating_margin_pct": -17.3,
+      "median_days_cash": 131.8,
+      "rhtp_peer_sizing": {
+        "cohort_label": "Wyoming public rural hospital awards",
+        "count": 13,
+        "min_usd": 584262,
+        "median_usd": 1750000,
+        "max_usd": 7799858
+      },
+      "top_awarded_hospitals": [
+        {
+          "name": "Johnson County Healthcare Center",
+          "named_recipient": "Johnson County Hospital District",
+          "city": "Buffalo",
+          "amount_usd": 4751700,
+          "program_label": "Technology Adoption Challenge",
+          "url": "https://ruralhealthdesk.com/hospital/johnson-county-healthcare-center-wy/"
+        },
+        {
+          "name": "Powell Valley Hospital",
+          "named_recipient": "Powell Valley Health Care Inc",
+          "city": "Powell",
+          "amount_usd": 3128331,
+          "program_label": "Establishment of the \"Critical Access Hospital - Basic\" (CAHB)",
+          "url": "https://ruralhealthdesk.com/hospital/powell-valley-hospital-wy/"
+        },
+        {
+          "name": "Cody Regional Health",
+          "named_recipient": "Cody Regional Health",
+          "city": "Cody",
+          "amount_usd": 2750000,
+          "program_label": "Establishment of the \"Critical Access Hospital - Basic\" (CAHB)",
+          "url": "https://ruralhealthdesk.com/hospital/cody-regional-health-wy/"
+        }
+      ]
+    }
+  ],
+  "top_awarded_hospitals_national": [
+    {
+      "ccn": "070004",
+      "name": "Sharon Hospital",
+      "named_recipient": "Vassar Health Connecticut, Inc.",
+      "city": "Sharon",
+      "state": "CT",
+      "is_cah": false,
+      "is_independent": false,
+      "total_verified_awards_usd": 13116917,
+      "award_count": 1,
+      "primary_program": "Rural Health Care Transformation - Health Facilities May Include",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/sharon-hospital-ct/"
+    },
+    {
+      "ccn": "131327",
+      "name": "Gritman Medical Center",
+      "named_recipient": "Gritman Medical Center Inc.",
+      "city": "Moscow",
+      "state": "ID",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 11657685,
+      "award_count": 1,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/gritman-medical-center-id/"
+    },
+    {
+      "ccn": "101304",
+      "name": "Calhoun-Liberty Hospital",
+      "named_recipient": "Calhoun-Liberty Hospital",
+      "city": "Blountstown",
+      "state": "FL",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 11244802,
+      "award_count": 1,
+      "primary_program": "Specialty & Acute Care Bundle",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/calhoun-liberty-hospital-fl/"
+    },
+    {
+      "ccn": "131305",
+      "name": "Steele Memorial Medical Center",
+      "named_recipient": "Steele Memorial Medical Center",
+      "city": "Salmon",
+      "state": "ID",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 9771496,
+      "award_count": 1,
+      "primary_program": "State RHTP Year 1 Subaward",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/steele-memorial-medical-center-id/"
+    },
+    {
+      "ccn": "420053",
+      "name": "Newberry County Memorial Hospital",
+      "named_recipient": "Newberry County Memorial Hospital",
+      "city": "Newberry",
+      "state": "SC",
+      "is_cah": false,
+      "is_independent": false,
+      "total_verified_awards_usd": 8673567,
+      "award_count": 5,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/newberry-county-memorial-hospital-sc/"
+    },
+    {
+      "ccn": "420072",
+      "name": "Hampton Regional Medical Center",
+      "named_recipient": "Hampton Regional Medical Center",
+      "city": "Varnville",
+      "state": "SC",
+      "is_cah": false,
+      "is_independent": true,
+      "total_verified_awards_usd": 8419202,
+      "award_count": 5,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/hampton-regional-medical-center-sc/"
+    },
+    {
+      "ccn": "161358",
+      "name": "Wayne County Hospital",
+      "named_recipient": "Wayne County Hospital",
+      "city": "Corydon",
+      "state": "IA",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 8342751,
+      "award_count": 2,
+      "primary_program": "Best and Brightest - Medical Equipment Procurement",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/wayne-county-hospital-ia/"
+    },
+    {
+      "ccn": "531308",
+      "name": "Johnson County Healthcare Center",
+      "named_recipient": "Johnson County Hospital District",
+      "city": "Buffalo",
+      "state": "WY",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 7799858,
+      "award_count": 2,
+      "primary_program": "Technology Adoption Challenge",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/johnson-county-healthcare-center-wy/"
+    },
+    {
+      "ccn": "061318",
+      "name": "Middle Park Medical Center",
+      "named_recipient": "Kremmling Memorial Hospital District, dba Middle Park Health",
+      "city": "Kremmling",
+      "state": "CO",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 7747490,
+      "award_count": 1,
+      "primary_program": "State RHTP Year 1 Grant Award",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/"
+    },
+    {
+      "ccn": "021311",
+      "name": "PeaceHealth Ketchikan Medical Center",
+      "named_recipient": "PeaceHealth Ketchikan Medical Center",
+      "city": "Ketchikan",
+      "state": "AK",
+      "is_cah": true,
+      "is_independent": false,
+      "total_verified_awards_usd": 7168496,
+      "award_count": 2,
+      "primary_program": "Health Care Access",
+      "spend_by": "2027-06-30",
+      "url": "https://ruralhealthdesk.com/hospital/peacehealth-ketchikan-medical-center-ak/"
+    },
+    {
+      "ccn": "131325",
+      "name": "Bingham Memorial Hospital",
+      "named_recipient": "Bingham Memorial Hospital",
+      "city": "Blackfoot",
+      "state": "ID",
+      "is_cah": true,
+      "is_independent": false,
+      "total_verified_awards_usd": 7106763,
+      "award_count": 1,
+      "primary_program": "State RHTP Year 1 Subaward",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/bingham-memorial-hospital-id/"
+    },
+    {
+      "ccn": "021308",
+      "name": "Norton Sound Regional Hospital",
+      "named_recipient": "Norton Sound Health Corp.",
+      "city": "Nome",
+      "state": "AK",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 6685098,
+      "award_count": 5,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-06-30",
+      "url": "https://ruralhealthdesk.com/hospital/norton-sound-regional-hospital-ak/"
+    },
+    {
+      "ccn": "131317",
+      "name": "Benewah Community Hospital",
+      "named_recipient": "Benewah Community Hospital",
+      "city": "Saint Maries",
+      "state": "ID",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 6645000,
+      "award_count": 1,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/benewah-community-hospital-id/"
+    },
+    {
+      "ccn": "431325",
+      "name": "Mobridge Regional Hospital - CAH",
+      "named_recipient": "Mobridge Regional Hospital",
+      "city": "Mobridge",
+      "state": "SD",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 6379989,
+      "award_count": 3,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/mobridge-regional-hospital-cah-sd/"
+    },
+    {
+      "ccn": "020018",
+      "name": "Yukon-Kuskokwim Delta Regional Hospital",
+      "named_recipient": "Yukon-Kuskokwim Health Corp.",
+      "city": "Bethel",
+      "state": "AK",
+      "is_cah": false,
+      "is_independent": true,
+      "total_verified_awards_usd": 6335457,
+      "award_count": 4,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-06-30",
+      "url": "https://ruralhealthdesk.com/hospital/yukon-kuskokwim-delta-reg-hospital-ak/"
+    },
+    {
+      "ccn": "451313",
+      "name": "Fisher County Hospital District",
+      "named_recipient": "Fisher County Hospital District",
+      "city": "Rotan",
+      "state": "TX",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 6230444,
+      "award_count": 5,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/fisher-county-hospital-district-tx/"
+    },
+    {
+      "ccn": "151331",
+      "name": "Harrison County Hospital",
+      "named_recipient": "Harrison County Hospital",
+      "city": "Corydon",
+      "state": "IN",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 6086710,
+      "award_count": 3,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/harrison-county-hospital-in/"
+    },
+    {
+      "ccn": "241368",
+      "name": "CentraCare Health System - Sauk Centre",
+      "named_recipient": "CentraCare Health System",
+      "city": "Sauk Centre",
+      "state": "MN",
+      "is_cah": true,
+      "is_independent": false,
+      "total_verified_awards_usd": 5980687,
+      "award_count": 4,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/centracare-health-system-sauk-centre-mn/"
+    },
+    {
+      "ccn": "471304",
+      "name": "North Country Hospital and Health Center",
+      "named_recipient": "North Country Hospital & Health Center Inc.",
+      "city": "Newport",
+      "state": "VT",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 5980289,
+      "award_count": 5,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/north-country-hospital-and-health-center-vt/"
+    },
+    {
+      "ccn": "061305",
+      "name": "Melissa Memorial Hospital",
+      "named_recipient": "East Phillips County Hospital",
+      "city": "Holyoke",
+      "state": "CO",
+      "is_cah": true,
+      "is_independent": false,
+      "total_verified_awards_usd": 5858333,
+      "award_count": 1,
+      "primary_program": "State RHTP Year 1 Grant Award",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/melissa-memorial-hospital-co/"
+    },
+    {
+      "ccn": "131328",
+      "name": "Bonner General Hospital",
+      "named_recipient": "Bonner General Hospital, Inc.",
+      "city": "Sandpoint",
+      "state": "ID",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 5802165,
+      "award_count": 1,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/bonner-general-hospital-id/"
+    },
+    {
+      "ccn": "151315",
+      "name": "Cameron Health",
+      "named_recipient": "Cameron Memorial Community Hospital Inc.",
+      "city": "Angola",
+      "state": "IN",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 5368927,
+      "award_count": 3,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/cameron-health-in/"
+    },
+    {
+      "ccn": "370022",
+      "name": "Jackson County Memorial Hospital Authority",
+      "named_recipient": "Jackson County Memorial Hospital Authority",
+      "city": "Altus",
+      "state": "OK",
+      "is_cah": false,
+      "is_independent": false,
+      "total_verified_awards_usd": 5304891,
+      "award_count": 3,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/jackson-county-memorial-hospital-authority-ok/"
+    },
+    {
+      "ccn": "531302",
+      "name": "Memorial Hospital of Converse County",
+      "named_recipient": "Memorial Hospital of Converse County (MHCC)",
+      "city": "Douglas",
+      "state": "WY",
+      "is_cah": true,
+      "is_independent": false,
+      "total_verified_awards_usd": 5258000,
+      "award_count": 2,
+      "primary_program": "Establishment of the \"Critical Access Hospital - Basic\" (CAHB)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/memorial-hospital-of-converse-county-wy/"
+    },
+    {
+      "ccn": "470011",
+      "name": "Brattleboro Memorial Hospital",
+      "named_recipient": "Brattleboro Memorial Hospital, Inc.",
+      "city": "Brattleboro",
+      "state": "VT",
+      "is_cah": false,
+      "is_independent": true,
+      "total_verified_awards_usd": 5199614,
+      "award_count": 5,
+      "primary_program": "State RHTP Subaward (Year 1)",
+      "spend_by": "2027-09-30",
+      "url": "https://ruralhealthdesk.com/hospital/brattleboro-memorial-hospital-vt/"
     }
   ]
 }

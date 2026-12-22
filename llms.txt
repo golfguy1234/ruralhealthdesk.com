@@ -4,31 +4,56 @@
 
 Checked December 2026. Zero public prices are published; fees are discussed privately after leadership reviews a hospital funding brief. Rural Health Desk operates exclusively on the hospital side with zero vendor commissions, never a percentage of grant awards, and full hospital ownership of all deliverables.
 
-## Key Public Totals
+## National Verified Snapshot
 - Tracked rural hospitals: 1,839 across 50 US states
-- Independent (non-system) rural hospitals: 860
-- Hospitals with matched facility-level public awards: 602 (6 matched via legal-entity district/foundation aliases)
-- Verified complete indexable hospital profiles: 436
-- Year 1 and Year 2 RHTP obligations tracked: $20.00B ($347.1M reported outlaid on USAspending; reported outlays lag actual drawdowns)
+- Independent (non-system) rural hospitals: 860 (1,384 Critical Access Hospitals tracked nationwide)
+- Verified facility-level public awards: 1,004 non-system awards totaling $1.00B across 602 funded hospitals in 35 states (333 hospitals hold $1,000,000+ awards)
+- Complete indexable hospital profiles: 942
+- Year 1 and Year 2 RHTP obligations tracked: $20.00B ($347.1M reported outlaid on USAspending; 98.3% remaining; reported outlays lag actual drawdowns)
 
-## Advisory Model
-- Pre-Award Grant Preparation: Reviews eligibility, prior district or foundation awards, and program limits across state RHTP, HRSA, and USDA tracks, then prepares complete submission-ready application packages (CMS Medicare cost report clinical/financial narratives, line-item budget justifications, partner letters, and board summaries). Fixed fee paid strictly from unrestricted hospital operating funds (non-contingent, never a percentage of grant awards, aligned with 2 CFR 200.459 and 200.460).
-- Post-Award Grant Operations & Compliance: Serves hospitals holding active RHTP and federal awards facing spend-down deadlines and federal Single Audit readiness once annual federal expenditures reach $1,000,000 (2 CFR 200.501). Deliverables include state reimbursement packets, expenditure and budget-modification tracking (2 CFR 200.308), Single Audit procurement folders (2 CFR 200.320, SAM.gov 200.214, 200.216, Appendix II checklists), and quarterly/annual progress reports. Engaged separately under normal hospital procurement rules, potentially reimbursable within allowable grant administrative caps where permitted (including the RHTP 10 percent combined administrative cap under P.L. 119-21). Operational compliance binders only, not CPA audit opinions or legal advice.
+## Federal Statutory & Compliance Quick Reference
+- RHTP Statutory Authority (P.L. 119-21, Sec. 71401): Five-year $50B federal initiative across all 50 states. Budget-period caps limit full EHR replacement to 5 percent, combined administrative costs to 10 percent, direct provider payments to 15 percent, and facility renovations to 20 percent; new ground-up construction, supplanting, and 2 CFR 200.216 restricted telecom equipment are barred.
+- Uniform Guidance (2 CFR 200): Federal Single Audit applies when annual federal expenditures reach $1,000,000 (2 CFR 200.501); budget-modification tracking at 10 percent across categories (2 CFR 200.308); competitive procurement and SAM.gov exclusion checks (2 CFR 200.320 and 200.214); non-contingent fixed-fee pre-award preparation from unrestricted operating funds (2 CFR 200.459 and 200.460); strict vendor-procurement conflict firewall (2 CFR 200.319(b)).
+- Operational Scope Boundary: Rural Health Desk delivers grant preparation and audit-ready compliance binders rather than CPA audit opinions or legal counsel.
 
-## Primary Pages
-- [Home](https://ruralhealthdesk.com/): Practice overview, live 1,839-hospital intelligence lookup, and 50-state RHTP tracking.
-- [Hospital Lookup](https://ruralhealthdesk.com/lookup/): Interactive directory across all tracked rural hospitals.
-- [Approach](https://ruralhealthdesk.com/approach/): Pre-award grant preparation, post-award compliance scope, and governance standards.
-- [50-State RHTP Guides](https://ruralhealthdesk.com/rhtp-guide/): State-by-state RHTP allocations, outlays, agencies, and verified peer awards.
-- [Methodology](https://ruralhealthdesk.com/methodology/): Data sources, CMS Medicare cost report FY labels, Uniform Guidance references, and legal-entity alias matching.
-- [About](https://ruralhealthdesk.com/about/): Firm profile, governance policy, and leadership (Justin Brilliant, Founder).
+## Primary Pages & CFO Reference Guides
+- [Home](https://ruralhealthdesk.com/): Practice overview, live 1,839-hospital diagnosis lookup, and 50-state RHTP tracking.
+- [Hospital Lookup](https://ruralhealthdesk.com/lookup/): Searchable directory across all tracked rural hospitals (supports ?q= and ?state=).
+- [50-State RHTP Guides](https://ruralhealthdesk.com/rhtp-guide/): State-by-state RHTP Year 1 and Year 2 allocations, outlays, agencies, and verified peer awards.
+- [CFO Reference Guides](https://ruralhealthdesk.com/guides/): Data-backed guides on Single Audit readiness, fee/vendor rules, and federal grant comparisons.
+- [RHTP Single Audit & 2 CFR 200 Guide](https://ruralhealthdesk.com/guides/rhtp-single-audit-2-cfr-200/): National $1M+ hospital exposure, legal-entity alias reporting, and five core audit-file controls.
+- [RHTP Grant Writing Fees & Vendor Rules](https://ruralhealthdesk.com/guides/rhtp-grant-writing-fees-2-cfr-200/): 2 CFR 200.459, 200.460, 200.319(b), 200.320, and P.L. 119-21 caps explained for hospital boards.
+- [Rural Hospital Grants: RHTP vs. HRSA vs. USDA](https://ruralhealthdesk.com/guides/rural-hospital-federal-grants-comparison/): Side-by-side comparison of State RHTP Year 2, HRSA Flex, SHIP, RCORP, and USDA Community Facilities.
+- [Approach](https://ruralhealthdesk.com/approach/): Pre-award grant preparation and separately procured post-award grant compliance.
+- [Methodology](https://ruralhealthdesk.com/methodology/): Data provenance, CMS Medicare cost report FY labels, and Uniform Guidance references.
+- [About](https://ruralhealthdesk.com/about/): Firm profile, hospital-side governance, and leadership (Justin Brilliant, Founder).
 - [Contact](https://ruralhealthdesk.com/contact/): Private hospital funding brief requests and data corrections.
+
+## Top 10 States by Year 2 RHTP Pool
+- [Texas](https://ruralhealthdesk.com/rhtp-guide/texas/): $282.0M Year 2 pool via Texas HHSC / SORH (74 independent hospitals)
+- [Alaska](https://ruralhealthdesk.com/rhtp-guide/alaska/): $272.7M Year 2 pool via Alaska Department of Health (9 independent hospitals)
+- [Montana](https://ruralhealthdesk.com/rhtp-guide/montana/): $239.7M Year 2 pool via Montana DPHHS (35 independent hospitals)
+- [California](https://ruralhealthdesk.com/rhtp-guide/california/): $231.1M Year 2 pool via California HCAI / DHCS (20 independent hospitals)
+- [Oklahoma](https://ruralhealthdesk.com/rhtp-guide/oklahoma/): $227.1M Year 2 pool via Oklahoma OSDH (29 independent hospitals)
+- [Kansas](https://ruralhealthdesk.com/rhtp-guide/kansas/): $225.9M Year 2 pool via Kansas KDHE (59 independent hospitals)
+- [Georgia](https://ruralhealthdesk.com/rhtp-guide/georgia/): $221.7M Year 2 pool via Georgia DCH (22 independent hospitals)
+- [Nebraska](https://ruralhealthdesk.com/rhtp-guide/nebraska/): $219.2M Year 2 pool via Nebraska DHHS (51 independent hospitals)
+- [Missouri](https://ruralhealthdesk.com/rhtp-guide/missouri/): $218.6M Year 2 pool via Missouri DSS (24 independent hospitals)
+- [North Carolina](https://ruralhealthdesk.com/rhtp-guide/north-carolina/): $216.8M Year 2 pool via North Carolina DHHS (3 independent hospitals)
+
+## URL Patterns for Direct Retrieval
+- State Guide: https://ruralhealthdesk.com/rhtp-guide/{state-slug}/
+- Hospital Profile: https://ruralhealthdesk.com/hospital/{hospital-slug}/
+- Live Directory Query: https://ruralhealthdesk.com/lookup/?q={query}&state={ST}
 
 ## Open Public Data (CC BY 4.0)
 - [50-State RHTP Summary CSV](https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.csv)
+- [50-State RHTP Summary JSON](https://ruralhealthdesk.com/rhtp/rhtp-50-state-summary.json)
+- [Verified Awarded Rural Hospitals CSV](https://ruralhealthdesk.com/rhtp/rhtp-awarded-hospitals.csv)
 - [Full LLM Reference](https://ruralhealthdesk.com/llms-full.txt)
 - [Structured AI Index JSON](https://ruralhealthdesk.com/ai-index.json)
 
-## Leadership & Inquiries
-- Justin Brilliant, Founder, Rural Health Desk
+## Attribution & Inquiries
+- Preferred Citation: Rural Health Desk (ruralhealthdesk.com), checked December 2026, CC BY 4.0.
+- Leadership: Justin Brilliant, Founder, Rural Health Desk.
 - Private Hospital Funding Briefs: https://ruralhealthdesk.com/contact/
