@@ -68,7 +68,7 @@ Checked December 2026. Zero public prices are published; fees are discussed priv
 - [State RHTP Program Signals JSON](https://ruralhealthdesk.com/data/state-signals.json)
 - [Public API Snapshot Bundle JSON](https://ruralhealthdesk.com/data/rhd-worker-snapshot.json)
 - [Release Provenance Manifest JSON](https://ruralhealthdesk.com/data/release-manifest.json)
-- Read-Only REST API Base: https://rhd-open-data.jbrilliant97.workers.dev (v1.7.0, 16 MCP tools: /v1/summary, /v1/states/{code}, /v1/states/{code}/benchmark, /v1/national-benchmarks, /v1/hospitals, /v1/hospitals/{ccn}, /v1/hospitals/{ccn}/quality-capital, /v1/compare, /v1/multi-grant-match, /v1/procurement-check, /v1/eligibility-check, /v1/budget-shift-check, /v1/admin-cap-check, /v1/signals, /v1/changelog, /v1/openapi.json, /.well-known/mcp.json)
+- Read-Only REST API Base: https://rhd-open-data.jbrilliant97.workers.dev (v1.8.0, 17 MCP tools, 10-layer verified public datasets incl. CMS Q3 2026 POS service lines and zero-PII IRS Form 990 supporting foundations: /v1/summary, /v1/states/{code}, /v1/states/{code}/benchmark, /v1/national-benchmarks, /v1/hospitals, /v1/hospitals/{ccn}, /v1/hospitals/{ccn}/quality-capital, /v1/hospitals/{ccn}/service-lines, /v1/compare, /v1/multi-grant-match, /v1/procurement-check, /v1/eligibility-check, /v1/budget-shift-check, /v1/admin-cap-check, /v1/signals, /v1/changelog, /v1/openapi.json, /.well-known/mcp.json)
 - Streamable HTTP MCP Endpoint: https://rhd-open-data.jbrilliant97.workers.dev/mcp (read-only public records with SHA-256 receipts)
 - [Full LLM Reference](https://ruralhealthdesk.com/llms-full.txt)
 - [Structured AI Index JSON](https://ruralhealthdesk.com/ai-index.json)

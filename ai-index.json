@@ -34,6 +34,7 @@
     "rest_state_benchmark": "https://rhd-open-data.jbrilliant97.workers.dev/v1/states/{code}/benchmark",
     "rest_national_benchmarks": "https://rhd-open-data.jbrilliant97.workers.dev/v1/national-benchmarks",
     "rest_hospital_quality_capital": "https://rhd-open-data.jbrilliant97.workers.dev/v1/hospitals/{ccn}/quality-capital",
+    "rest_hospital_service_lines": "https://rhd-open-data.jbrilliant97.workers.dev/v1/hospitals/{ccn}/service-lines",
     "rest_multi_grant_match": "https://rhd-open-data.jbrilliant97.workers.dev/v1/multi-grant-match",
     "rest_changelog": "https://rhd-open-data.jbrilliant97.workers.dev/v1/changelog",
     "rest_openapi_json": "https://rhd-open-data.jbrilliant97.workers.dev/v1/openapi.json",
