@@ -25,8 +25,14 @@
     "hospitals_benchmark_csv": "https://ruralhealthdesk.com/data/rural-hospitals-benchmark.csv",
     "state_signals_json": "https://ruralhealthdesk.com/data/state-signals.json",
     "worker_snapshot_json": "https://ruralhealthdesk.com/data/rhd-worker-snapshot.json",
+    "rural_universe_summary_json": "https://ruralhealthdesk.com/data/rural-universe-summary.json",
     "release_manifest_json": "https://ruralhealthdesk.com/data/release-manifest.json",
+    "github_parquet_toolkit": "https://github.com/rural-health-desk/rural-health-open-data",
     "rest_api_base": "https://rhd-open-data.jbrilliant97.workers.dev",
+    "rest_universe_summary": "https://rhd-open-data.jbrilliant97.workers.dev/v1/universe/summary",
+    "rest_organizations": "https://rhd-open-data.jbrilliant97.workers.dev/v1/organizations",
+    "rest_state_ecosystem": "https://rhd-open-data.jbrilliant97.workers.dev/v1/states/{code}/ecosystem",
+    "rest_audit_exposure": "https://rhd-open-data.jbrilliant97.workers.dev/v1/organizations/audit-exposure",
     "rest_procurement_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/procurement-check",
     "rest_eligibility_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/eligibility-check",
     "rest_budget_shift_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/budget-shift-check",
@@ -124,7 +130,17 @@
     "total_oblig_b": 20,
     "reported_outlay_m": 347.1,
     "pct_outlaid": 1.7,
-    "unspent_pct": 98.3
+    "unspent_pct": 98.3,
+    "universe_release_id": "2026-12-23-universe-v1",
+    "universe_sha256": "a0812aa1538c4406ab1196216f872a2f43914251ddb2ca7c647a0996f20dc757",
+    "universe_total_organizations": 6816,
+    "universe_total_facilities_and_sites": 19542,
+    "universe_funded_organizations": 3482,
+    "universe_disclosed_funding_usd": 11956245192.65,
+    "universe_single_audit_1m_organizations": 2159,
+    "mcp_api_version": "2.0.0",
+    "mcp_tools_count": 21,
+    "parquet_tables_count": 9
   },
   "statutory_reference": {
     "rhtp_authority": "P.L. 119-21, Sec. 71401",
@@ -150,7 +166,7 @@
   "faqs": [
     {
       "q": "What does Rural Health Desk do?",
-      "a": "Rural Health Desk serves independent rural and Critical Access Hospitals across two standalone hospital-side engagements: pre-award grant preparation for state RHTP, HRSA, and USDA applications, and separately engaged post-award grant operations and compliance documentation for active federal awards."
+      "a": "Rural Health Desk serves independent rural hospitals and rural safety-net healthcare organizations (Critical Access Hospitals, FQHCs, Rural Health Clinics, rural behavioral health centers, county public health departments, rural EMS, and tribal health authorities) across two standalone provider-side engagements: pre-award grant preparation for state RHTP, HRSA, and USDA applications, and separately engaged post-award grant operations and compliance documentation for active federal awards."
     },
     {
       "q": "How is pre-award grant preparation structured?",
@@ -210,7 +226,7 @@
     },
     {
       "q": "Where can analysts download the 50-state RHTP dataset or query the read-only API?",
-      "a": "Zero-PII CSV and JSON datasets are available free under CC BY 4.0 at https://ruralhealthdesk.com/open-data/, and live read-only REST and Streamable HTTP MCP endpoints run without authentication at https://rhd-open-data.jbrilliant97.workers.dev (/v1/summary, /v1/states/{code}, /v1/hospitals, /v1/compare, /v1/signals, /v1/openapi.json, and POST /mcp)."
+      "a": "Zero-PII CSV, JSON, and 9 ZSTD Apache Parquet datasets covering 6,816 rural healthcare safety-net organizations (19,542 sites) are available free under CC BY 4.0 at https://ruralhealthdesk.com/open-data/ and https://github.com/rural-health-desk/rural-health-open-data, and live v2.0.0 read-only REST and 21-tool Streamable HTTP MCP endpoints run without authentication at https://rhd-open-data.jbrilliant97.workers.dev (/v1/summary, /v1/universe/summary, /v1/organizations, /v1/states/{code}/ecosystem, /v1/organizations/audit-exposure, /v1/hospitals, /v1/compare, /v1/openapi.json, and POST /mcp)."
     }
   ],
   "states": [

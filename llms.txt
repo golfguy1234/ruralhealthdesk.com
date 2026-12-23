@@ -1,13 +1,16 @@
 # Rural Health Desk
 
-> Independent, hospital-side pre-award grant preparation, separately engaged post-award grant operations compliance, and live verified funding intelligence for independent rural and Critical Access Hospitals.
+> Independent, provider-side pre-award grant preparation, separately engaged post-award grant operations compliance, and live verified funding intelligence for independent rural hospitals and rural safety-net healthcare organizations.
 
-Checked December 2026. Zero public prices are published; fees are discussed privately after leadership reviews a hospital funding brief. Rural Health Desk operates exclusively on the hospital side with zero vendor commissions, never a percentage of grant awards, and full hospital ownership of all deliverables.
+Checked December 2026 (Universe Release 2026-12-23-universe-v1). Zero public prices are published; fees are discussed privately after leadership reviews a funding brief. Rural Health Desk operates exclusively on the rural provider side with zero vendor commissions, never a percentage of grant awards, and full client ownership of all deliverables.
 
-## National Verified Snapshot
-- Tracked rural hospitals: 1,839 across 50 US states
-- Independent (non-system) rural hospitals: 860 (1,384 Critical Access Hospitals tracked nationwide)
-- Verified facility-level public awards: 1,379 non-system awards totaling $1.22B across 763 funded hospitals in 36 states (397 hospitals hold $1,000,000+ awards)
+## National Verified Snapshot (v2.0.0 Full Rural Safety-Net Universe)
+- Expanded rural healthcare safety-net universe: 6,816 public organizations covering 19,542 facilities and sites (3,482 funded organizations, $11.96B disclosed recent funding, 2,159 organizations at $1,000,000+ Single Audit exposure; universe SHA-256 a0812aa1538c4406ab1196216f872a2f43914251ddb2ca7c647a0996f20dc757)
+- Rural hospitals: 1,839 across 50 US states (860 independent, 1,384 Critical Access Hospitals)
+- Federally Qualified Health Centers (FQHCs): 1,542 organizations across 11,136 CMS PECOS sites (1,289 funded, 1,187 at $1,000,000+ Single Audit exposure)
+- Institutional Rural Health Clinics (RHCs): 2,449 organizations across 5,581 CMS clinics (622 independent or group, 1,827 provider-based; 444 non-hospital-linked funded)
+- Rural community safety-net grantees: 986 funded organizations (330 behavioral health/CMHC, 197 county public health, 149 rural EMS, 310 tribal/IHS health; 356 at $1,000,000+ Single Audit exposure)
+- Verified facility-level public hospital awards: 1,379 non-system awards totaling $1.22B across 763 funded hospitals in 36 states (397 hospitals hold $1,000,000+ awards)
 - Complete indexable hospital profiles: 962
 - Year 1 and Year 2 RHTP obligations tracked: $20.00B ($347.1M reported outlaid on USAspending; 98.3% undrawn on federal outlay reports; reported outlays lag actual drawdowns)
 
@@ -67,9 +70,11 @@ Checked December 2026. Zero public prices are published; fees are discussed priv
 - [Rural Hospitals Benchmark CSV](https://ruralhealthdesk.com/data/rural-hospitals-benchmark.csv)
 - [State RHTP Program Signals JSON](https://ruralhealthdesk.com/data/state-signals.json)
 - [Public API Snapshot Bundle JSON](https://ruralhealthdesk.com/data/rhd-worker-snapshot.json)
+- [Rural Safety-Net Universe Summary JSON](https://ruralhealthdesk.com/data/rural-universe-summary.json)
 - [Release Provenance Manifest JSON](https://ruralhealthdesk.com/data/release-manifest.json)
-- Read-Only REST API Base: https://rhd-open-data.jbrilliant97.workers.dev (v1.8.0, 17 MCP tools, 10-layer verified public datasets incl. CMS Q3 2026 POS service lines and zero-PII IRS Form 990 supporting foundations: /v1/summary, /v1/states/{code}, /v1/states/{code}/benchmark, /v1/national-benchmarks, /v1/hospitals, /v1/hospitals/{ccn}, /v1/hospitals/{ccn}/quality-capital, /v1/hospitals/{ccn}/service-lines, /v1/compare, /v1/multi-grant-match, /v1/procurement-check, /v1/eligibility-check, /v1/budget-shift-check, /v1/admin-cap-check, /v1/signals, /v1/changelog, /v1/openapi.json, /.well-known/mcp.json)
-- Streamable HTTP MCP Endpoint: https://rhd-open-data.jbrilliant97.workers.dev/mcp (read-only public records with SHA-256 receipts)
+- [GitHub Open-Source Parquet & DuckDB Toolkit v2.0.0](https://github.com/rural-health-desk/rural-health-open-data): 9 ZSTD Apache Parquet tables (rural_hospitals, rural_fqhcs, rural_rhcs, rural_safety_net_orgs, rhtp_award_actions, rhtp_states, state_signals, hospital_service_line_deserts, hospital_supporting_foundations)
+- Read-Only REST API Base: https://rhd-open-data.jbrilliant97.workers.dev (v2.0.0, 21 read-only MCP tools, 6,816 rural safety-net organizations covering 19,542 sites: /v1/summary, /v1/universe/summary, /v1/organizations, /v1/organizations/audit-exposure, /v1/states/{code}, /v1/states/{code}/benchmark, /v1/states/{code}/ecosystem, /v1/national-benchmarks, /v1/hospitals, /v1/hospitals/{ccn}, /v1/hospitals/{ccn}/quality-capital, /v1/hospitals/{ccn}/service-lines, /v1/compare, /v1/multi-grant-match, /v1/grant-deadlines, /v1/compliance/pbc-crosswalk, /v1/compliance/pbc-readiness, /v1/procurement-check, /v1/eligibility-check, /v1/budget-shift-check, /v1/admin-cap-check, /v1/signals, /v1/changelog, /v1/openapi.json, /.well-known/mcp.json)
+- Streamable HTTP MCP Endpoint: https://rhd-open-data.jbrilliant97.workers.dev/mcp (v2.0.0, 21 read-only tools with SHA-256 receipts)
 - [Full LLM Reference](https://ruralhealthdesk.com/llms-full.txt)
 - [Structured AI Index JSON](https://ruralhealthdesk.com/ai-index.json)
 
