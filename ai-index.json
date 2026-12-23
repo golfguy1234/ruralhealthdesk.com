@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "organization": "Rural Health Desk",
   "founder": "Justin Brilliant",
   "url": "https://ruralhealthdesk.com/",
@@ -33,7 +33,10 @@
     "rest_api_base": "https://rhd-open-data.jbrilliant97.workers.dev",
     "rest_universe_summary": "https://rhd-open-data.jbrilliant97.workers.dev/v1/universe/summary",
     "rest_organizations": "https://rhd-open-data.jbrilliant97.workers.dev/v1/organizations",
+    "rest_organization_match_grants": "https://rhd-open-data.jbrilliant97.workers.dev/v1/organizations/{id}/match-grants",
+    "rest_deadlines": "https://rhd-open-data.jbrilliant97.workers.dev/v1/deadlines",
     "rest_state_ecosystem": "https://rhd-open-data.jbrilliant97.workers.dev/v1/states/{code}/ecosystem",
+    "rest_state_rfa_brief": "https://rhd-open-data.jbrilliant97.workers.dev/v1/states/{code}/rfa-brief",
     "rest_audit_exposure": "https://rhd-open-data.jbrilliant97.workers.dev/v1/organizations/audit-exposure",
     "rest_procurement_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/procurement-check",
     "rest_eligibility_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/eligibility-check",
@@ -144,9 +147,14 @@
     "universe_funded_organizations": 3482,
     "universe_disclosed_funding_usd": 11956245192.65,
     "universe_single_audit_1m_organizations": 2159,
-    "mcp_api_version": "2.0.0",
-    "mcp_tools_count": 21,
-    "parquet_tables_count": 9
+    "mcp_api_version": "2.1.0",
+    "mcp_tools_count": 24,
+    "parquet_tables_count": 10,
+    "deadlines_release_id": "2026-12-23-deadlines-v1",
+    "deadlines_sha256": "837ff37483bc5ce3fa85e3af0fa93f148fa8d33a82cf8c2c002e25e81619a5d6",
+    "active_2027_grant_deadlines": 95,
+    "state_rhtp_deadlines": 54,
+    "federal_nofo_deadlines": 41
   },
   "statutory_reference": {
     "rhtp_authority": "P.L. 119-21, Sec. 71401",
@@ -232,7 +240,7 @@
     },
     {
       "q": "Where can analysts download the 50-state RHTP dataset or query the read-only API?",
-      "a": "Zero-PII CSV, JSON, and 9 ZSTD Apache Parquet datasets covering 6,816 rural healthcare safety-net organizations (19,542 sites) are available free under CC BY 4.0 at https://ruralhealthdesk.com/open-data/ and https://github.com/rural-health-desk/rural-health-open-data, and live v2.0.0 read-only REST and 21-tool Streamable HTTP MCP endpoints run without authentication at https://rhd-open-data.jbrilliant97.workers.dev (/v1/summary, /v1/universe/summary, /v1/organizations, /v1/states/{code}/ecosystem, /v1/organizations/audit-exposure, /v1/hospitals, /v1/compare, /v1/openapi.json, and POST /mcp)."
+      "a": "Zero-PII CSV, JSON, and 10 ZSTD Apache Parquet datasets covering 6,816 rural healthcare safety-net organizations (19,542 sites) and 95 verified active 2027 rural grant deadlines (SHA-256 837ff37483bc) are available free under CC BY 4.0 at https://ruralhealthdesk.com/open-data/ and https://github.com/rural-health-desk/rural-health-open-data, and live v2.1.0 read-only REST and 24-tool Streamable HTTP MCP endpoints run without authentication at https://rhd-open-data.jbrilliant97.workers.dev (/v1/summary, /v1/universe/summary, /v1/organizations, /v1/organizations/{id}/match-grants, /v1/deadlines, /v1/states/{code}/ecosystem, /v1/states/{code}/rfa-brief, /v1/organizations/audit-exposure, /v1/hospitals, /v1/compare, /v1/openapi.json, and POST /mcp)."
     }
   ],
   "states": [
