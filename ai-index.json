@@ -6,6 +6,7 @@
   "contact_url": "https://ruralhealthdesk.com/contact/",
   "methodology_url": "https://ruralhealthdesk.com/methodology/",
   "open_data_url": "https://ruralhealthdesk.com/open-data/",
+  "directory_url": "https://ruralhealthdesk.com/directory/",
   "lookup_url_template": "https://ruralhealthdesk.com/lookup/?q={query}",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "as_of": "2026-12-22",
@@ -15,6 +16,7 @@
     "llms_full_txt": "https://ruralhealthdesk.com/llms-full.txt",
     "ai_index_json": "https://ruralhealthdesk.com/ai-index.json",
     "open_data_hub": "https://ruralhealthdesk.com/open-data/",
+    "safety_net_directory": "https://ruralhealthdesk.com/directory/",
     "press_data_room": "https://ruralhealthdesk.com/press/",
     "research_hub": "https://ruralhealthdesk.com/research/",
     "tools_hub": "https://ruralhealthdesk.com/tools/",
@@ -80,6 +82,10 @@
     {
       "title": "2027 National Multi-Grant Funding Calendar",
       "url": "https://ruralhealthdesk.com/tools/funding-calendar/"
+    },
+    {
+      "title": "Rural Safety-Net Single Audit and Federal Grant Readiness Checker",
+      "url": "https://ruralhealthdesk.com/tools/safety-net-audit-checker/"
     }
   ],
   "guides": [
