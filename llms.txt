@@ -21,7 +21,8 @@ Checked December 2026 (Universe Release 2026-12-23-universe-v1). Zero public pri
 - Operational Scope Boundary: Rural Health Desk delivers grant preparation and audit-ready compliance binders rather than CPA audit opinions or legal counsel.
 
 ## Primary Pages & CFO Reference Guides
-- [Home](https://ruralhealthdesk.com/): Practice overview, live 1,839-hospital diagnosis lookup, and 50-state RHTP tracking.
+- [Home](https://ruralhealthdesk.com/): Practice overview, universal 6,816-organization safety-net lookup (hospitals, FQHCs, Rural Health Clinics, behavioral health, public health, EMS, tribal health), Private Executive Briefing Room showcase, and 50-state RHTP tracking.
+- [Private Executive Briefing Rooms](https://ruralhealthdesk.com/briefing-rooms/): Interactive tour of 4,733 pre-built unlisted executive briefing rooms (1,838 active rural hospitals + 2,895 non-hospital safety-net organizations), live interactive post-award Single Audit workspaces with read-only external CPA auditor links, and 167 state association and rural CPA partner portals.
 - [Hospital Lookup](https://ruralhealthdesk.com/lookup/): Searchable directory across all tracked rural hospitals (supports ?q= and ?state=).
 - [Rural Safety-Net Organization Directory](https://ruralhealthdesk.com/directory/): Live filterable public directory across 6,816 rural healthcare safety-net organizations (19,542 sites) spanning rural hospitals, FQHCs, Rural Health Clinics, rural behavioral health centers, county public health departments, rural EMS, and tribal health authorities with one-click live 2027 Grant Matcher modal, RFC 5545 calendar (.ics) export, and CSV export.
 - [50-State RHTP Guides](https://ruralhealthdesk.com/rhtp-guide/): State-by-state RHTP Year 1 and Year 2 allocations, outlays, agencies, and verified peer awards.
@@ -62,6 +63,8 @@ Checked December 2026 (Universe Release 2026-12-23-universe-v1). Zero public pri
 ## URL Patterns for Direct Retrieval
 - State Guide: https://ruralhealthdesk.com/rhtp-guide/{state-slug}/
 - Hospital Profile: https://ruralhealthdesk.com/hospital/{hospital-slug}/
+- Safety-Net Organization Profile (FQHCs, RHCs, Behavioral Health, Public Health, EMS, Tribal): https://ruralhealthdesk.com/org/{org-slug}/
+- Private Executive Briefing Rooms Overview: https://ruralhealthdesk.com/briefing-rooms/
 - Live Hospital Directory Query: https://ruralhealthdesk.com/lookup/?q={query}&state={ST}
 - Live Safety-Net Directory Query: https://ruralhealthdesk.com/directory/?state={ST}&org_type={type}&q={query}
 
