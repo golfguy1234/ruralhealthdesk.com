@@ -30,6 +30,7 @@
     "state_signals_json": "https://ruralhealthdesk.com/data/state-signals.json",
     "worker_snapshot_json": "https://ruralhealthdesk.com/data/rhd-worker-snapshot.json",
     "rural_universe_summary_json": "https://ruralhealthdesk.com/data/rural-universe-summary.json",
+    "rulebook_json": "https://ruralhealthdesk.com/data/rhd-rulebook-v1.json",
     "release_manifest_json": "https://ruralhealthdesk.com/data/release-manifest.json",
     "github_parquet_toolkit": "https://github.com/rural-health-desk/rural-health-open-data",
     "rest_api_base": "https://rhd-open-data.jbrilliant97.workers.dev",
@@ -40,6 +41,8 @@
     "rest_state_ecosystem": "https://rhd-open-data.jbrilliant97.workers.dev/v1/states/{code}/ecosystem",
     "rest_state_rfa_brief": "https://rhd-open-data.jbrilliant97.workers.dev/v1/states/{code}/rfa-brief",
     "rest_audit_exposure": "https://rhd-open-data.jbrilliant97.workers.dev/v1/organizations/audit-exposure",
+    "rest_rulebook": "https://rhd-open-data.jbrilliant97.workers.dev/v1/rulebook",
+    "rest_rulebook_evaluate": "https://rhd-open-data.jbrilliant97.workers.dev/v1/rulebook/evaluate",
     "rest_procurement_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/procurement-check",
     "rest_eligibility_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/eligibility-check",
     "rest_budget_shift_check": "https://rhd-open-data.jbrilliant97.workers.dev/v1/budget-shift-check",
@@ -59,6 +62,10 @@
     {
       "title": "Free Rural Hospital CFO Grant Tools Hub",
       "url": "https://ruralhealthdesk.com/tools/"
+    },
+    {
+      "title": "Plain-English Rural Grant and Compliance Rulebook",
+      "url": "https://ruralhealthdesk.com/tools/grant-rulebook/"
     },
     {
       "title": "Rural Hospital Grant Eligibility and Peer Winner Finder",
@@ -149,9 +156,12 @@
     "universe_funded_organizations": 3482,
     "universe_disclosed_funding_usd": 11956245192.65,
     "universe_single_audit_1m_organizations": 2159,
-    "mcp_api_version": "2.1.0",
-    "mcp_tools_count": 24,
-    "parquet_tables_count": 10,
+    "mcp_api_version": "2.2.0",
+    "mcp_tools_count": 26,
+    "parquet_tables_count": 11,
+    "rulebook_release_id": "2026-12-24-rulebook-v1",
+    "rulebook_sha256": "8a2ac90972b4ac573f1875e09ba6425236d9d420bb4976f8ae3661e99079218f",
+    "rulebook_total_rules": 76,
     "deadlines_release_id": "2026-12-23-deadlines-v1",
     "deadlines_sha256": "837ff37483bc5ce3fa85e3af0fa93f148fa8d33a82cf8c2c002e25e81619a5d6",
     "active_2027_grant_deadlines": 95,
@@ -246,7 +256,7 @@
     },
     {
       "q": "Where can analysts download the 50-state RHTP dataset or query the read-only API?",
-      "a": "Free CC BY 4.0 CSV, JSON, and 10 Apache Parquet datasets covering 6,816 rural healthcare safety-net organizations (19,542 sites) and 95 verified active 2027 rural grant deadlines are published with no personal contact data at https://ruralhealthdesk.com/open-data/ and https://github.com/rural-health-desk/rural-health-open-data. Live read-only REST and 24-tool Streamable HTTP MCP endpoints run without an API key at https://rhd-open-data.jbrilliant97.workers.dev (/v1/summary, /v1/universe/summary, /v1/organizations, /v1/organizations/{id}/match-grants, /v1/deadlines, /v1/states/{code}/ecosystem, /v1/states/{code}/rfa-brief, /v1/organizations/audit-exposure, /v1/hospitals, /v1/compare, /v1/openapi.json, and POST /mcp)."
+      "a": "Free CC BY 4.0 CSV, JSON, and 11 Apache Parquet datasets covering 6,816 rural healthcare safety-net organizations (19,542 sites), 95 verified active 2027 rural grant deadlines, and 76 plain-English grant compliance rules are published with no personal contact data at https://ruralhealthdesk.com/open-data/ and https://github.com/rural-health-desk/rural-health-open-data. Live read-only REST and 26-tool Streamable HTTP MCP endpoints run without an API key at https://rhd-open-data.jbrilliant97.workers.dev (/v1/summary, /v1/universe/summary, /v1/organizations, /v1/organizations/{id}/match-grants, /v1/deadlines, /v1/rulebook, /v1/rulebook/evaluate, /v1/states/{code}/ecosystem, /v1/states/{code}/rfa-brief, /v1/organizations/audit-exposure, /v1/hospitals, /v1/compare, /v1/openapi.json, and POST /mcp)."
     }
   ],
   "states": [
