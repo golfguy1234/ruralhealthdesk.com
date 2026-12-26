@@ -19,7 +19,7 @@
     "total_hospitals": 1839,
     "independent_hospitals": 858,
     "cah_hospitals": 1384,
-    "awarded_hospitals": 763,
+    "awarded_hospitals": 762,
     "indexable_profiles": 962,
     "total_y1_alloc_m": 9999.5,
     "total_y2_alloc_m": 9999.2,
@@ -221,10 +221,10 @@
       "median_days_cash": 137.6,
       "rhtp_peer_sizing": {
         "cohort_label": "Colorado Critical Access Hospital RHTP awards",
-        "count": 24,
+        "count": 29,
         "min_usd": 237015,
-        "median_usd": 2137352,
-        "max_usd": 7259898
+        "median_usd": 2180298,
+        "max_usd": 7889561
       }
     },
     {
@@ -848,10 +848,10 @@
       "median_days_cash": 77.8,
       "rhtp_peer_sizing": {
         "cohort_label": "Missouri Critical Access Hospital RHTP awards",
-        "count": 6,
-        "min_usd": 1700600,
-        "median_usd": 2034770,
-        "max_usd": 2337494
+        "count": 13,
+        "min_usd": 216377,
+        "median_usd": 2175000,
+        "max_usd": 2500000
       }
     },
     {
@@ -909,14 +909,14 @@
       "total_hospitals": 66,
       "independent_hospitals": 51,
       "cah_count": 61,
-      "awarded_hospitals_count": 34,
+      "awarded_hospitals_count": 33,
       "median_operating_margin_pct": -4.4,
       "median_days_cash": 184.7,
       "rhtp_peer_sizing": {
         "cohort_label": "Verified Nebraska executed RHTP hospital awards",
-        "count": 34,
+        "count": 33,
         "min_usd": 73953,
-        "median_usd": 453551,
+        "median_usd": 446741,
         "max_usd": 2634854
       }
     },

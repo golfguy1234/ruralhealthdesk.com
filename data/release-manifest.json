@@ -44,10 +44,10 @@
   },
   "files": {
     "src/data/rhd-public-data.json": {
-      "bytes": 27463165,
+      "bytes": 33658877,
       "rows": 1839,
       "format": "json",
-      "sha256": "da0cc36a881f9eb47790da7d42dfe4dea3227dfb86ee12f9fe1911034b5d48ed"
+      "sha256": "2ed65046b2113a428080f5e005b8eca82f62f0c0f0137c422a1d920d3a24e803"
     },
     "public/data/lookup-index.json": {
       "bytes": 746265,

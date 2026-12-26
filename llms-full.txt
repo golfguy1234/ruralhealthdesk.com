@@ -14,7 +14,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Independent (non-system) rural hospitals: 858
 - Critical Access Hospitals: 1,384
 - Complete indexable hospital profiles: 962
-- Hospitals with verified facility-level public awards: 738 across 36 states (1,379 non-system awards totaling $1.22B)
+- Hospitals with verified facility-level public awards: 737 across 36 states (1,378 non-system awards totaling $1.22B)
 - Hospitals holding $1,000,000+ awards (Single Audit scale): 397 (298 total funded hospitals awarded under a district, county authority, or foundation legal-entity alias)
 - Year 1 RHTP allocations: $9999.5M
 - Year 2 RHTP allocations: $9999.2M
@@ -50,7 +50,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 | Mississippi | MS | Mississippi MSDH | 205.4 | 203.9 | 410.6 | 1.6 | 99.6% | September 30, 2027 | 22 | 24 | https://ruralhealthdesk.com/rhtp-guide/mississippi/ |
 | Missouri | MO | Missouri DSS | 216.3 | 218.6 | 434.8 | 16.4 | 96.2% | September 30, 2027 | 23 | 13 | https://ruralhealthdesk.com/rhtp-guide/missouri/ |
 | Montana | MT | Montana DPHHS | 233.5 | 239.7 | 473.2 | 8.3 | 98.2% | September 30, 2027 | 35 | 0 | https://ruralhealthdesk.com/rhtp-guide/montana/ |
-| Nebraska | NE | Nebraska DHHS | 218.5 | 219.2 | 437.8 | 10.1 | 97.7% | September 30, 2027 | 51 | 34 | https://ruralhealthdesk.com/rhtp-guide/nebraska/ |
+| Nebraska | NE | Nebraska DHHS | 218.5 | 219.2 | 437.8 | 10.1 | 97.7% | September 30, 2027 | 51 | 33 | https://ruralhealthdesk.com/rhtp-guide/nebraska/ |
 | Nevada | NV | Nevada DHHS | 179.9 | 182.4 | 362.3 | 2.3 | 99.4% | September 30, 2027 | 8 | 13 | https://ruralhealthdesk.com/rhtp-guide/nevada/ |
 | New Hampshire | NH | New Hampshire GO-NORTH and DHHS | 204.0 | 204.3 | 408.3 | 1.3 | 99.7% | September 30, 2027 | 7 | 0 | https://ruralhealthdesk.com/rhtp-guide/new-hampshire/ |
 | New Jersey | NJ | New Jersey DHS & DOH | 147.2 | 142.3 | 289.6 | 14.6 | 94.9% | October 30, 2026 (ended) | 0 | 0 | https://ruralhealthdesk.com/rhtp-guide/new-jersey/ |
@@ -130,7 +130,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 42 tracked (29 independent, 32 CAH, 29 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -11.4%; Median days cash 137.6 days
 - Stated Priorities: Frontier access, regional health network expansion, and value-based care readiness
-- Peer Award Sizing (24 awards): Min $237,015, Median $2.14M, Max $7.26M
+- Peer Award Sizing (29 awards): Min $237,015, Median $2.18M, Max $7.89M
 - Top Verified Awards: San Luis Valley Regional Medical Center (Alamosa): $7.89M via Lutheran Hospital Association of the San Luis Valley dba San Luis Valley Health (Regional Medical Center) (https://ruralhealthdesk.com/hospital/san-luis-valley-regional-medical-center-co/); Middle Park Medical Center (Kremmling): $7.26M via Kremmling Memorial Hospital District, dba Middle Park Health (https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/); Gunnison Valley Hospital (Gunnison): $4.53M (https://ruralhealthdesk.com/hospital/gunnison-valley-hospital-co/)
 
 ### Connecticut (CT)
@@ -311,7 +311,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 48 tracked (23 independent, 35 CAH, 13 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -14.8%; Median days cash 77.8 days
 - Stated Priorities: ToRCH Care regional hubs, multi-payer rural hospital stabilization, and a unified rural digital data backbone
-- Peer Award Sizing (6 awards): Min $1.70M, Median $2.03M, Max $2.34M
+- Peer Award Sizing (13 awards): Min $216,377, Median $2.17M, Max $2.50M
 - Top Verified Awards: Fitzgibbon Hospital (Marshall): $2.45M via John Fitzgibbon Memorial Hospital (https://ruralhealthdesk.com/hospital/fitzgibbon-hospital-mo/); Nevada Regional Medical Center (Nevada): $2.43M (https://ruralhealthdesk.com/hospital/nevada-regional-medical-center-mo/); Bothwell Regional Health Center (Sedalia): $2.41M (https://ruralhealthdesk.com/hospital/bothwell-regional-health-center-mo/)
 
 ### Montana (MT)
@@ -326,10 +326,10 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Agency: Nebraska DHHS | Official Portal: https://dhhs.ne.gov/Pages/Rural-Health-Transformation.aspx
 - Guide: https://ruralhealthdesk.com/rhtp-guide/nebraska/
 - Allocations & Outlays: Year 1 $218.5M, Year 2 $219.2M, Obligated $437.8M, Reported Outlaid $10.1M (97.7% undrawn)
-- Hospitals & Deadline: 66 tracked (51 independent, 61 CAH, 34 awarded) | Year 1 spend-by September 30, 2027
+- Hospitals & Deadline: 66 tracked (51 independent, 61 CAH, 33 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -4.4%; Median days cash 184.7 days
 - Stated Priorities: Technology Catalyst Fund, Rural Health Workforce Incentive, clinical training, and preventive nutrition infrastructure
-- Peer Award Sizing (34 awards): Min $73,953, Median $453,551, Max $2.63M
+- Peer Award Sizing (33 awards): Min $73,953, Median $446,741, Max $2.63M
 - Top Verified Awards: Antelope Memorial Hospital (Neligh): $2.63M (https://ruralhealthdesk.com/hospital/antelope-memorial-hospital-ne/); Friend Community Healthcare System (Friend): $2.52M via Warren Memorial Hospital (https://ruralhealthdesk.com/hospital/friend-community-healthcare-system-ne/); Valley County Health System (Ord): $2.27M via County of Valley (https://ruralhealthdesk.com/hospital/valley-county-health-system-ne/)
 
 ### Nevada (NV)
