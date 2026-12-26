@@ -83,8 +83,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 29 tracked (10 independent, 9 CAH, 15 awarded) | Year 1 spend-by July 31, 2027
 - CMS Financial Benchmarks: Median operating margin -21.3%; Median days cash 64.1 days
 - Stated Priorities: Collaborative EHR and cybersecurity upgrades, clinical workforce pipelines, behavioral health, EMS trauma and stroke care, and maternal health
-- Peer Award Sizing (15 awards): Min $27,000, Median $623,000, Max $4.2M
-- Top Verified Awards: The Health Care Authority of the City of Greenville - L.V. Stabler Hospital (Greenville): $4.2M (https://ruralhealthdesk.com/hospital/the-health-care-authority-of-the-city-of-greenville-lv-al/); Russell Medical Center (Alexander City): $3.1M via The Russell Hospital Corporation (https://ruralhealthdesk.com/hospital/russell-medical-center-al/); Hill Hospital of Sumter County (York): $2.6M via The City of York Healthcare Authority (https://ruralhealthdesk.com/hospital/hill-hospital-of-sumter-county-al/)
+- Peer Award Sizing (15 awards): Min $27,000, Median $623,000, Max $4.18M
+- Top Verified Awards: The Health Care Authority of the City of Greenville - L.V. Stabler Hospital (Greenville): $4.18M (https://ruralhealthdesk.com/hospital/the-health-care-authority-of-the-city-of-greenville-lv-al/); Russell Medical Center (Alexander City): $3.09M via The Russell Hospital Corporation (https://ruralhealthdesk.com/hospital/russell-medical-center-al/); Hill Hospital of Sumter County (York): $2.56M via The City of York Healthcare Authority (https://ruralhealthdesk.com/hospital/hill-hospital-of-sumter-county-al/)
 
 ### Alaska (AK)
 - Agency: Alaska Department of Health | Official Portal: https://health.alaska.gov/
@@ -93,8 +93,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 16 tracked (9 independent, 13 CAH, 9 awarded) | Year 1 spend-by June 30, 2027
 - CMS Financial Benchmarks: Median operating margin -5.5%; Median days cash 120.7 days
 - Stated Priorities: Frontier rural hospital viability, telehealth, EMS modernization, chronic disease prevention, and Tribal care
-- Peer Award Sizing (9 awards): Min $341,943, Median $1.4M, Max $7.2M
-- Top Verified Awards: Norton Sound Regional Hospital (Nome): $7.2M via Norton Sound Health Corp. (https://ruralhealthdesk.com/hospital/norton-sound-regional-hospital-ak/); Yukon-Kuskokwim Delta Regional Hospital (Bethel): $6.3M via Yukon-Kuskokwim Health Corp. (https://ruralhealthdesk.com/hospital/yukon-kuskokwim-delta-reg-hospital-ak/); Central Peninsula General Hospital (Soldotna): $2.0M via Central Peninsula General Hospital Inc. (https://ruralhealthdesk.com/hospital/central-peninsula-general-hospital-ak/)
+- Peer Award Sizing (9 awards): Min $341,943, Median $1.35M, Max $7.23M
+- Top Verified Awards: Norton Sound Regional Hospital (Nome): $7.23M via Norton Sound Health Corp. (https://ruralhealthdesk.com/hospital/norton-sound-regional-hospital-ak/); Yukon-Kuskokwim Delta Regional Hospital (Bethel): $6.34M via Yukon-Kuskokwim Health Corp. (https://ruralhealthdesk.com/hospital/yukon-kuskokwim-delta-reg-hospital-ak/); Central Peninsula General Hospital (Soldotna): $1.95M via Central Peninsula General Hospital Inc. (https://ruralhealthdesk.com/hospital/central-peninsula-general-hospital-ak/)
 
 ### Arizona (AZ)
 - Agency: Arizona AHCCCS | Official Portal: https://www.azahcccs.gov/
@@ -112,8 +112,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 42 tracked (18 independent, 31 CAH, 3 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -18.4%; Median days cash 107.6 days
 - Stated Priorities: Rural hospital stabilization, Clinically Integrated Network expansion, digital health upgrades, and the RISE AR workforce initiative
-- Peer Award Sizing (2 awards): Min $974,455, Median $1.6M, Max $2.2M
-- Top Verified Awards: Chambers Memorial Hospital (Danville): $2.2M via John Ed Chambers Memorial Hospital, Inc. (https://ruralhealthdesk.com/hospital/chambers-memorial-hospital-ar/); Johnson Regional Medical Center (Clarksville): $974,455 (https://ruralhealthdesk.com/hospital/johnson-regional-medical-center-ar/)
+- Peer Award Sizing (2 awards): Min $974,455, Median $1.58M, Max $2.19M
+- Top Verified Awards: Chambers Memorial Hospital (Danville): $2.19M via John Ed Chambers Memorial Hospital, Inc. (https://ruralhealthdesk.com/hospital/chambers-memorial-hospital-ar/); Johnson Regional Medical Center (Clarksville): $974,455 (https://ruralhealthdesk.com/hospital/johnson-regional-medical-center-ar/)
 
 ### California (CA)
 - Agency: California HCAI / DHCS | Official Portal: https://hcai.ca.gov/rural-health/calrht/
@@ -130,8 +130,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 42 tracked (29 independent, 32 CAH, 29 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -11.4%; Median days cash 137.6 days
 - Stated Priorities: Frontier access, regional health network expansion, and value-based care readiness
-- Peer Award Sizing (24 awards): Min $237,015, Median $2.1M, Max $7.7M
-- Top Verified Awards: San Luis Valley Regional Medical Center (Alamosa): $7.9M via Lutheran Hospital Association of the San Luis Valley dba San Luis Valley Health (Regional Medical Center) (https://ruralhealthdesk.com/hospital/san-luis-valley-regional-medical-center-co/); Middle Park Medical Center (Kremmling): $7.7M via Kremmling Memorial Hospital District, dba Middle Park Health (https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/); Gunnison Valley Hospital (Gunnison): $4.5M (https://ruralhealthdesk.com/hospital/gunnison-valley-hospital-co/)
+- Peer Award Sizing (24 awards): Min $237,015, Median $2.14M, Max $7.75M
+- Top Verified Awards: San Luis Valley Regional Medical Center (Alamosa): $7.89M via Lutheran Hospital Association of the San Luis Valley dba San Luis Valley Health (Regional Medical Center) (https://ruralhealthdesk.com/hospital/san-luis-valley-regional-medical-center-co/); Middle Park Medical Center (Kremmling): $7.75M via Kremmling Memorial Hospital District, dba Middle Park Health (https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/); Gunnison Valley Hospital (Gunnison): $4.53M (https://ruralhealthdesk.com/hospital/gunnison-valley-hospital-co/)
 
 ### Connecticut (CT)
 - Agency: Connecticut DSS | Official Portal: https://portal.ct.gov/dss/rural-health-transformation-program
@@ -158,8 +158,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 18 tracked (9 independent, 12 CAH, 3 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -5.7%; Median days cash 57.0 days
 - Stated Priorities: Chronic and behavioral health care, tele-specialty networks, health information exchange, and mobile clinical units across rural regions
-- Peer Award Sizing (3 awards): Min $4.1M, Median $4.4M, Max $11.2M
-- Top Verified Awards: Calhoun-Liberty Hospital (Blountstown): $11.2M (https://ruralhealthdesk.com/hospital/calhoun-liberty-hospital-fl/); Madison County Memorial Hospital (Madison): $4.4M via Madison County Hospital Health System (https://ruralhealthdesk.com/hospital/madison-county-memorial-hospital-fl/); Northwest Florida Community Hospital (Chipley): $4.1M via Northwest Florida Healthcare (Northwest Florida Community Hospital) (https://ruralhealthdesk.com/hospital/northwest-florida-community-hospital-fl/)
+- Peer Award Sizing (3 awards): Min $4.08M, Median $4.41M, Max $11.2M
+- Top Verified Awards: Calhoun-Liberty Hospital (Blountstown): $11.2M (https://ruralhealthdesk.com/hospital/calhoun-liberty-hospital-fl/); Madison County Memorial Hospital (Madison): $4.41M via Madison County Hospital Health System (https://ruralhealthdesk.com/hospital/madison-county-memorial-hospital-fl/); Northwest Florida Community Hospital (Chipley): $4.08M via Northwest Florida Healthcare (Northwest Florida Community Hospital) (https://ruralhealthdesk.com/hospital/northwest-florida-community-hospital-fl/)
 
 ### Georgia (GA)
 - Agency: Georgia DCH | Official Portal: https://greathealth.georgia.gov
@@ -168,8 +168,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 54 tracked (22 independent, 31 CAH, 51 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -9.6%; Median days cash 62.0 days
 - Stated Priorities: Targeted county subawards, regional rural health networks, and clinical workforce expansion
-- Peer Award Sizing (51 awards): Min $750,000, Median $750,000, Max $3.3M
-- Top Verified Awards: Morgan Medical Center (Madison): $2.8M (https://ruralhealthdesk.com/hospital/morgan-medical-center-ga/); Stephens County Hospital (Toccoa): $2.8M via Hospital Authority of Stephens County (https://ruralhealthdesk.com/hospital/stephens-county-hospital-ga/); Union General Hospital (Blairsville): $2.8M (https://ruralhealthdesk.com/hospital/union-general-hospital-ga/)
+- Peer Award Sizing (51 awards): Min $750,000, Median $750,000, Max $3.25M
+- Top Verified Awards: Morgan Medical Center (Madison): $2.75M (https://ruralhealthdesk.com/hospital/morgan-medical-center-ga/); Stephens County Hospital (Toccoa): $2.75M via Hospital Authority of Stephens County (https://ruralhealthdesk.com/hospital/stephens-county-hospital-ga/); Union General Hospital (Blairsville): $2.75M (https://ruralhealthdesk.com/hospital/union-general-hospital-ga/)
 
 ### Hawaii (HI)
 - Agency: Hawaii Office of the Governor and DOH | Official Portal: https://health.hawaii.gov/
@@ -186,8 +186,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 28 tracked (18 independent, 26 CAH, 15 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -6.8%; Median days cash 72.5 days
 - Stated Priorities: Rural health mapping, broadband and telehealth, tribal outreach, cybersecurity, residency pipelines, and pharmacies
-- Peer Award Sizing (15 awards): Min $709,698, Median $3.4M, Max $17.1M
-- Top Verified Awards: Gritman Medical Center (Moscow): $11.7M (https://ruralhealthdesk.com/hospital/gritman-medical-center-id/); Steele Memorial Medical Center (Salmon): $9.8M (https://ruralhealthdesk.com/hospital/steele-memorial-medical-center-id/); Benewah Community Hospital (Saint Maries): $6.6M (https://ruralhealthdesk.com/hospital/benewah-community-hospital-id/)
+- Peer Award Sizing (15 awards): Min $709,698, Median $3.40M, Max $17.1M
+- Top Verified Awards: Gritman Medical Center (Moscow): $11.7M (https://ruralhealthdesk.com/hospital/gritman-medical-center-id/); Steele Memorial Medical Center (Salmon): $9.77M (https://ruralhealthdesk.com/hospital/steele-memorial-medical-center-id/); Benewah Community Hospital (Saint Maries): $6.64M (https://ruralhealthdesk.com/hospital/benewah-community-hospital-id/)
 
 ### Illinois (IL)
 - Agency: Illinois HFS | Official Portal: https://hfs.illinois.gov/
@@ -206,8 +206,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 43 tracked (13 independent, 33 CAH, 22 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -13.3%; Median days cash 83.8 days
 - Stated Priorities: Maternal and infant health, behavioral health integration, chronic disease prevention, and rural medical transport under the GROW initiative
-- Peer Award Sizing (22 awards): Min $56,885, Median $1.2M, Max $6.1M
-- Top Verified Awards: Harrison County Hospital (Corydon): $6.1M (https://ruralhealthdesk.com/hospital/harrison-county-hospital-in/); Cameron Health (Angola): $5.4M via Cameron Memorial Community Hospital Inc. (https://ruralhealthdesk.com/hospital/cameron-health-in/); Adams Memorial Hospital (Decatur): $5.1M via Adams County Memorial Hospital (https://ruralhealthdesk.com/hospital/adams-memorial-hospital-in/)
+- Peer Award Sizing (22 awards): Min $56,885, Median $1.16M, Max $6.09M
+- Top Verified Awards: Harrison County Hospital (Corydon): $6.09M (https://ruralhealthdesk.com/hospital/harrison-county-hospital-in/); Cameron Health (Angola): $5.37M via Cameron Memorial Community Hospital Inc. (https://ruralhealthdesk.com/hospital/cameron-health-in/); Adams Memorial Hospital (Decatur): $5.12M via Adams County Memorial Hospital (https://ruralhealthdesk.com/hospital/adams-memorial-hospital-in/)
 
 ### Iowa (IA)
 - Agency: Iowa HHS | Official Portal: https://hhs.iowa.gov/initiatives/healthy-hometowns-iowas-rural-health-transformation-plan
@@ -216,8 +216,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 89 tracked (36 independent, 82 CAH, 77 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -3.2%; Median days cash 162.6 days
 - Stated Priorities: Hub-and-spoke telehealth, clinical equipment, mobile care access, and rural workforce programs via IowaGrants.gov
-- Peer Award Sizing (77 awards): Min $120,000, Median $1.5M, Max $8.5M
-- Top Verified Awards: Wayne County Hospital (Corydon): $8.5M (https://ruralhealthdesk.com/hospital/wayne-county-hospital-ia/); Iowa Specialty Hospital - Belmond (Belmond): $4.1M via Belmond Community Hospital (https://ruralhealthdesk.com/hospital/iowa-specialty-hospital-belmond-ia/); Shenandoah Medical Center (Shenandoah): $3.8M (https://ruralhealthdesk.com/hospital/shenandoah-medical-center-ia/)
+- Peer Award Sizing (77 awards): Min $120,000, Median $1.49M, Max $8.46M
+- Top Verified Awards: Wayne County Hospital (Corydon): $8.46M (https://ruralhealthdesk.com/hospital/wayne-county-hospital-ia/); Iowa Specialty Hospital - Belmond (Belmond): $4.12M via Belmond Community Hospital (https://ruralhealthdesk.com/hospital/iowa-specialty-hospital-belmond-ia/); Shenandoah Medical Center (Shenandoah): $3.80M (https://ruralhealthdesk.com/hospital/shenandoah-medical-center-ia/)
 
 ### Kansas (KS)
 - Agency: Kansas KDHE | Official Portal: https://www.kdhe.ks.gov/
@@ -227,8 +227,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - CMS Financial Benchmarks: Median operating margin -17.3%; Median days cash 71.3 days
 - Stated Priorities: Community health worker programs, rural hospital transformation, and capital modernization; direct food costs are barred in the state RFA
 - State Restriction: Kansas KDHE Year 1 RHTP guidance barred direct food costs; confirm current Year 2 RFA exclusions on the state portal.
-- Peer Award Sizing (3 awards): Min $150,000, Median $239,683, Max $1.1M
-- Top Verified Awards: Labette Health (Parsons): $3.9M (https://ruralhealthdesk.com/hospital/labette-health-ks/); Citizens Medical Center (Colby): $3.0M via Citizen's Foundation (Citizens Health) (https://ruralhealthdesk.com/hospital/citizens-medical-center-ks/); Clara Barton Hospital (Hoisington): $2.9M via Clara Barton Medical Center (https://ruralhealthdesk.com/hospital/clara-barton-hospital-ks/)
+- Peer Award Sizing (3 awards): Min $150,000, Median $239,683, Max $1.09M
+- Top Verified Awards: Labette Health (Parsons): $3.85M (https://ruralhealthdesk.com/hospital/labette-health-ks/); Citizens Medical Center (Colby): $2.98M via Citizen's Foundation (Citizens Health) (https://ruralhealthdesk.com/hospital/citizens-medical-center-ks/); Clara Barton Hospital (Hoisington): $2.93M via Clara Barton Medical Center (https://ruralhealthdesk.com/hospital/clara-barton-hospital-ks/)
 
 ### Kentucky (KY)
 - Agency: Kentucky CHFS | Official Portal: https://ruralhealthplan.ky.gov/
@@ -237,8 +237,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 48 tracked (20 independent, 29 CAH, 2 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -0.4%; Median days cash 135.9 days
 - Stated Priorities: Workforce retention, physical and behavioral health integration, rural hospital sustainability, preventive screenings, and telehealth
-- Peer Award Sizing (2 awards): Min $348,920, Median $1.6M, Max $2.8M
-- Top Verified Awards: Cumberland County Hospital (Burkesville): $2.8M via Cumberland Family Medical Center, Inc. (https://ruralhealthdesk.com/hospital/cumberland-county-hospital-ky/); Rockcastle County Hospital, Inc. (Mount Vernon): $348,920 via Rockcastle Regional Hospital & Respiratory Care Center (https://ruralhealthdesk.com/hospital/rockcastle-county-hospital-inc-ky/)
+- Peer Award Sizing (2 awards): Min $348,920, Median $1.56M, Max $2.77M
+- Top Verified Awards: Cumberland County Hospital (Burkesville): $2.77M via Cumberland Family Medical Center, Inc. (https://ruralhealthdesk.com/hospital/cumberland-county-hospital-ky/); Rockcastle County Hospital, Inc. (Mount Vernon): $348,920 via Rockcastle Regional Hospital & Respiratory Care Center (https://ruralhealthdesk.com/hospital/rockcastle-county-hospital-inc-ky/)
 
 ### Louisiana (LA)
 - Agency: Louisiana LDH | Official Portal: https://ldh.la.gov/page/rural-health-transformation-program
@@ -255,8 +255,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 21 tracked (10 independent, 18 CAH, 6 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -7.8%; Median days cash 87.9 days
 - Stated Priorities: Provider connectivity, community paramedicine, school-based clinics, and rural health innovation
-- Peer Award Sizing (2 awards): Min $601,147, Median $2.2M, Max $3.8M
-- Top Verified Awards: Penobscot Valley Hospital (Lincoln): $4.4M via Penobscot Community Health Center (https://ruralhealthdesk.com/hospital/penobscot-valley-hospital-me/); Redington Fairview General Hospital (Skowhegan): $601,147 via Redington-Fairview General Hospital (https://ruralhealthdesk.com/hospital/redington-fairview-general-hospital-me/); Houlton Regional Hospital (Houlton): $592,439 (https://ruralhealthdesk.com/hospital/houlton-regional-hospital-me/)
+- Peer Award Sizing (2 awards): Min $601,147, Median $2.20M, Max $3.80M
+- Top Verified Awards: Penobscot Valley Hospital (Lincoln): $4.40M via Penobscot Community Health Center (https://ruralhealthdesk.com/hospital/penobscot-valley-hospital-me/); Redington Fairview General Hospital (Skowhegan): $601,147 via Redington-Fairview General Hospital (https://ruralhealthdesk.com/hospital/redington-fairview-general-hospital-me/); Houlton Regional Hospital (Houlton): $592,439 (https://ruralhealthdesk.com/hospital/houlton-regional-hospital-me/)
 
 ### Maryland (MD)
 - Agency: Maryland MDH | Official Portal: https://health.maryland.gov/pophealth/Pages/Rural-Health-Transformation-Program.aspx
@@ -265,8 +265,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 2 tracked (0 independent, 0 CAH, 1 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin 10.3%; Median days cash 296.1 days
 - Stated Priorities: Clinical apprenticeships and retention, primary care alternative payment model seed funding, behavioral health, and school-based clinics
-- Peer Award Sizing (1 awards): Min $1.7M, Median $1.7M, Max $1.7M
-- Top Verified Awards: Garrett Regional Medical Center (Oakland): $1.7M (https://ruralhealthdesk.com/hospital/garrett-regional-medical-center-md/)
+- Peer Award Sizing (1 awards): Min $1.68M, Median $1.68M, Max $1.68M
+- Top Verified Awards: Garrett Regional Medical Center (Oakland): $1.68M (https://ruralhealthdesk.com/hospital/garrett-regional-medical-center-md/)
 
 ### Massachusetts (MA)
 - Agency: Massachusetts EOHHS | Official Portal: https://www.mass.gov/rural-health-transformation-program-rhtp
@@ -291,8 +291,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 87 tracked (39 independent, 76 CAH, 51 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -7.8%; Median days cash 153.6 days
 - Stated Priorities: Mobile care delivery, community health workers, doulas, community paramedics, chronic disease prevention, and academic workforce pipelines
-- Peer Award Sizing (51 awards): Min $36,459, Median $1.5M, Max $7.7M
-- Top Verified Awards: CentraCare Health System - Sauk Centre (Sauk Centre): $7.7M via CentraCare Health System (https://ruralhealthdesk.com/hospital/centracare-health-system-sauk-centre-mn/); Winona Health Services (Winona): $3.7M (https://ruralhealthdesk.com/hospital/winona-health-services-mn/); Lakewood Health System (Staples): $3.5M (https://ruralhealthdesk.com/hospital/lakewood-health-system-mn/)
+- Peer Award Sizing (51 awards): Min $36,459, Median $1.55M, Max $7.69M
+- Top Verified Awards: CentraCare Health System - Sauk Centre (Sauk Centre): $7.69M via CentraCare Health System (https://ruralhealthdesk.com/hospital/centracare-health-system-sauk-centre-mn/); Winona Health Services (Winona): $3.71M (https://ruralhealthdesk.com/hospital/winona-health-services-mn/); Lakewood Health System (Staples): $3.50M (https://ruralhealthdesk.com/hospital/lakewood-health-system-mn/)
 
 ### Mississippi (MS)
 - Agency: Mississippi MSDH | Official Portal: https://mississippirhtp.com/
@@ -302,7 +302,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - CMS Financial Benchmarks: Median operating margin -9.6%; Median days cash 113.1 days
 - Stated Priorities: Rural provider technology modernization, care-gap closure initiatives, and regional psychiatric emergency access
 - Peer Award Sizing (6 awards): Min $115,742, Median $408,697, Max $830,000
-- Top Verified Awards: Greenwood Leflore Hospital (Greenwood): $7.3M via University of Mississippi Medical Center Greenwood Hospital (https://ruralhealthdesk.com/hospital/greenwood-leflore-hospital-ms/); George Regional Health System (Lucedale): $2.8M via George County Hospital (https://ruralhealthdesk.com/hospital/george-regional-health-system-ms/); King's Daughters Medical Center-Brookhaven (Brookhaven): $1.8M via King's Daughters Medical Center (https://ruralhealthdesk.com/hospital/king-s-daughters-medical-center-brookhaven-ms/)
+- Top Verified Awards: Greenwood Leflore Hospital (Greenwood): $7.32M via University of Mississippi Medical Center Greenwood Hospital (https://ruralhealthdesk.com/hospital/greenwood-leflore-hospital-ms/); George Regional Health System (Lucedale): $2.79M via George County Hospital (https://ruralhealthdesk.com/hospital/george-regional-health-system-ms/); King's Daughters Medical Center-Brookhaven (Brookhaven): $1.83M via King's Daughters Medical Center (https://ruralhealthdesk.com/hospital/king-s-daughters-medical-center-brookhaven-ms/)
 
 ### Missouri (MO)
 - Agency: Missouri DSS | Official Portal: https://dss.mo.gov/mhd/rural-health
@@ -311,8 +311,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 48 tracked (24 independent, 35 CAH, 13 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -14.8%; Median days cash 77.8 days
 - Stated Priorities: ToRCH Care regional hubs, multi-payer rural hospital stabilization, and a unified rural digital data backbone
-- Peer Award Sizing (6 awards): Min $1.7M, Median $2.0M, Max $2.3M
-- Top Verified Awards: Fitzgibbon Hospital (Marshall): $2.5M via John Fitzgibbon Memorial Hospital (https://ruralhealthdesk.com/hospital/fitzgibbon-hospital-mo/); Nevada Regional Medical Center (Nevada): $2.4M (https://ruralhealthdesk.com/hospital/nevada-regional-medical-center-mo/); Bothwell Regional Health Center (Sedalia): $2.4M (https://ruralhealthdesk.com/hospital/bothwell-regional-health-center-mo/)
+- Peer Award Sizing (6 awards): Min $1.70M, Median $2.03M, Max $2.34M
+- Top Verified Awards: Fitzgibbon Hospital (Marshall): $2.45M via John Fitzgibbon Memorial Hospital (https://ruralhealthdesk.com/hospital/fitzgibbon-hospital-mo/); Nevada Regional Medical Center (Nevada): $2.43M (https://ruralhealthdesk.com/hospital/nevada-regional-medical-center-mo/); Bothwell Regional Health Center (Sedalia): $2.41M (https://ruralhealthdesk.com/hospital/bothwell-regional-health-center-mo/)
 
 ### Montana (MT)
 - Agency: Montana DPHHS | Official Portal: https://dphhs.mt.gov
@@ -329,8 +329,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 66 tracked (51 independent, 61 CAH, 34 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -4.4%; Median days cash 184.7 days
 - Stated Priorities: Technology Catalyst Fund, Rural Health Workforce Incentive, clinical training, and preventive nutrition infrastructure
-- Peer Award Sizing (34 awards): Min $73,953, Median $453,551, Max $2.6M
-- Top Verified Awards: Antelope Memorial Hospital (Neligh): $2.6M (https://ruralhealthdesk.com/hospital/antelope-memorial-hospital-ne/); Friend Community Healthcare System (Friend): $2.5M via Warren Memorial Hospital (https://ruralhealthdesk.com/hospital/friend-community-healthcare-system-ne/); Valley County Health System (Ord): $2.3M via County of Valley (https://ruralhealthdesk.com/hospital/valley-county-health-system-ne/)
+- Peer Award Sizing (34 awards): Min $73,953, Median $453,551, Max $2.63M
+- Top Verified Awards: Antelope Memorial Hospital (Neligh): $2.63M (https://ruralhealthdesk.com/hospital/antelope-memorial-hospital-ne/); Friend Community Healthcare System (Friend): $2.52M via Warren Memorial Hospital (https://ruralhealthdesk.com/hospital/friend-community-healthcare-system-ne/); Valley County Health System (Ord): $2.27M via County of Valley (https://ruralhealthdesk.com/hospital/valley-county-health-system-ne/)
 
 ### Nevada (NV)
 - Agency: Nevada DHHS | Official Portal: https://www.nvha.nv.gov/RHTP/rht-funded-projects---bp1/
@@ -339,8 +339,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 14 tracked (8 independent, 13 CAH, 13 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -11.0%; Median days cash 170.0 days
 - Stated Priorities: Telehealth, behavioral health integration, and rural hospital access across frontier counties
-- Peer Award Sizing (5 awards): Min $110,150, Median $486,996, Max $1.1M
-- Top Verified Awards: Humboldt General Hospital (Winnemucca): $4.8M (https://ruralhealthdesk.com/hospital/humboldt-general-hospital-nv/); Desert View Hospital (Pahrump): $4.5M via DVH Hospital Alliance LLN dba Desert View Hospital (https://ruralhealthdesk.com/hospital/desert-view-hospital-nv/); Mesa View Regional Hospital (Mesquite): $4.5M (https://ruralhealthdesk.com/hospital/mesa-view-regional-hospital-nv/)
+- Peer Award Sizing (5 awards): Min $110,150, Median $486,996, Max $1.07M
+- Top Verified Awards: Humboldt General Hospital (Winnemucca): $4.83M (https://ruralhealthdesk.com/hospital/humboldt-general-hospital-nv/); Desert View Hospital (Pahrump): $4.53M via DVH Hospital Alliance LLN dba Desert View Hospital (https://ruralhealthdesk.com/hospital/desert-view-hospital-nv/); Mesa View Regional Hospital (Mesquite): $4.49M (https://ruralhealthdesk.com/hospital/mesa-view-regional-hospital-nv/)
 
 ### New Hampshire (NH)
 - Agency: New Hampshire GO-NORTH and DHHS | Official Portal: https://www.gonorth.nh.gov/
@@ -364,8 +364,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 25 tracked (13 independent, 13 CAH, 3 awarded) | Year 1 spend-by June 30, 2029
 - CMS Financial Benchmarks: Median operating margin -21.2%; Median days cash 127.5 days
 - Stated Priorities: Frontier and Tribal workforce pipelines, Project ECHO clinical training, and rural care access flexibility
-- Peer Award Sizing (3 awards): Min $2.0M, Median $2.2M, Max $2.2M
-- Top Verified Awards: Nor-Lea Hospital District (Lovington): $2.2M via Nor-Lea Special Hospital District (https://ruralhealthdesk.com/hospital/nor-lea-hospital-district-nm/); Gila Regional Medical Center (Silver City): $2.2M (https://ruralhealthdesk.com/hospital/gila-regional-medical-center-nm/); Cibola General Hospital (Grants): $2.0M via Cibola General Hospital Corporation (https://ruralhealthdesk.com/hospital/cibola-general-hospital-nm/)
+- Peer Award Sizing (3 awards): Min $1.98M, Median $2.17M, Max $2.19M
+- Top Verified Awards: Nor-Lea Hospital District (Lovington): $2.19M via Nor-Lea Special Hospital District (https://ruralhealthdesk.com/hospital/nor-lea-hospital-district-nm/); Gila Regional Medical Center (Silver City): $2.17M (https://ruralhealthdesk.com/hospital/gila-regional-medical-center-nm/); Cibola General Hospital (Grants): $1.98M via Cibola General Hospital Corporation (https://ruralhealthdesk.com/hospital/cibola-general-hospital-nm/)
 
 ### New York (NY)
 - Agency: New York NYSDOH | Official Portal: https://health.ny.gov/facilities/transforming_rural_healthcare/
@@ -374,8 +374,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 28 tracked (17 independent, 21 CAH, 10 awarded) | Year 1 spend-by July 31, 2027
 - CMS Financial Benchmarks: Median operating margin -7.1%; Median days cash 105.5 days
 - Stated Priorities: Digital health and telehealth integration, rural hospital cybersecurity hardening, and multi-payer regional referral hubs
-- Peer Award Sizing (10 awards): Min $292,689, Median $1.2M, Max $3.5M
-- Top Verified Awards: Ellenville Regional Hospital (Ellenville): $3.5M (https://ruralhealthdesk.com/hospital/ellenville-regional-hospital-ny/); Nathan Littauer Hospital (Gloversville): $1.7M via Nathan Littauer Hospital and Nursing Home (https://ruralhealthdesk.com/hospital/nathan-littauer-hospital-ny/); Community Memorial Hospital, Inc. (Hamilton): $1.6M via Community Memorial Hospital (https://ruralhealthdesk.com/hospital/community-memorial-hospital-inc-ny/)
+- Peer Award Sizing (10 awards): Min $292,689, Median $1.18M, Max $3.50M
+- Top Verified Awards: Ellenville Regional Hospital (Ellenville): $3.50M (https://ruralhealthdesk.com/hospital/ellenville-regional-hospital-ny/); Nathan Littauer Hospital (Gloversville): $1.65M via Nathan Littauer Hospital and Nursing Home (https://ruralhealthdesk.com/hospital/nathan-littauer-hospital-ny/); Community Memorial Hospital, Inc. (Hamilton): $1.58M via Community Memorial Hospital (https://ruralhealthdesk.com/hospital/community-memorial-hospital-inc-ny/)
 
 ### North Carolina (NC)
 - Agency: North Carolina DHHS | Official Portal: https://www.ncdhhs.gov/about/department-initiatives/rural-health-transformation-program
@@ -392,8 +392,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 37 tracked (19 independent, 36 CAH, 31 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -12.3%; Median days cash 109.3 days
 - Stated Priorities: Rural hospital sustainability, telehealth expansion, workforce retention, EMS upgrades, and behavioral health access
-- Peer Award Sizing (31 awards): Min $40,000, Median $310,000, Max $1.5M
-- Top Verified Awards: McKenzie County Healthcare Systems Inc. (Watford City): $1.5M via McKenzie County Healthcare Systems, Inc. (https://ruralhealthdesk.com/hospital/mckenzie-county-healthcare-systems-inc-nd/); Tioga Medical Center (Tioga): $484,546 (https://ruralhealthdesk.com/hospital/tioga-medical-center-nd/); First Care Health Center (Park River): $473,781 via P. R. Health Corporation (https://ruralhealthdesk.com/hospital/first-care-health-center-nd/)
+- Peer Award Sizing (31 awards): Min $40,000, Median $310,000, Max $1.54M
+- Top Verified Awards: McKenzie County Healthcare Systems Inc. (Watford City): $1.54M via McKenzie County Healthcare Systems, Inc. (https://ruralhealthdesk.com/hospital/mckenzie-county-healthcare-systems-inc-nd/); Tioga Medical Center (Tioga): $484,546 (https://ruralhealthdesk.com/hospital/tioga-medical-center-nd/); First Care Health Center (Park River): $473,781 via P. R. Health Corporation (https://ruralhealthdesk.com/hospital/first-care-health-center-nd/)
 
 ### Ohio (OH)
 - Agency: Ohio ODH / Medicaid | Official Portal: https://odh.ohio.gov/know-our-programs/rural-health-transformation-program
@@ -412,8 +412,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 62 tracked (29 independent, 39 CAH, 19 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -9.9%; Median days cash 65.3 days
 - Stated Priorities: Collaborative rural care networks, rural residency training, regional service reorientation, and PACE expansion
-- Peer Award Sizing (19 awards): Min $29,950, Median $67,298, Max $5.4M
-- Top Verified Awards: Jackson County Memorial Hospital Authority (Altus): $5.4M (https://ruralhealthdesk.com/hospital/jackson-county-memorial-hospital-authority-ok/); Fairview Regional Medical Center Authority (Fairview): $2.7M via Fairview Regional Medical Center (https://ruralhealthdesk.com/hospital/fairview-regional-medical-center-authority-ok/); McCurtain Memorial Hospital (Idabel): $2.4M via McCurtain Memorial Medical Management Inc. (https://ruralhealthdesk.com/hospital/mccurtain-memorial-hospital-ok/)
+- Peer Award Sizing (19 awards): Min $29,950, Median $67,298, Max $5.35M
+- Top Verified Awards: Jackson County Memorial Hospital Authority (Altus): $5.35M (https://ruralhealthdesk.com/hospital/jackson-county-memorial-hospital-authority-ok/); Fairview Regional Medical Center Authority (Fairview): $2.68M via Fairview Regional Medical Center (https://ruralhealthdesk.com/hospital/fairview-regional-medical-center-authority-ok/); McCurtain Memorial Hospital (Idabel): $2.38M via McCurtain Memorial Medical Management Inc. (https://ruralhealthdesk.com/hospital/mccurtain-memorial-hospital-ok/)
 
 ### Oregon (OR)
 - Agency: Oregon OHA | Official Portal: https://www.oregon.gov/oha/HPA/HP/Pages/rural-health-transformation.aspx
@@ -422,8 +422,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 28 tracked (11 independent, 25 CAH, 9 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -11.7%; Median days cash 114.9 days
 - Stated Priorities: Hub-and-spoke regional partnerships, rural maternity and integrated behavioral health, mobile clinics, and clinical team training
-- Peer Award Sizing (9 awards): Min $229,084, Median $1.9M, Max $3.2M
-- Top Verified Awards: Grande Ronde Hospital (La Grande): $3.2M via Grande Ronde Hospital, Inc. (https://ruralhealthdesk.com/hospital/grande-ronde-hospital-or/); Harney District Hospital (Burns): $2.4M via Harney County Health District (DBA Harney District Hospital) (https://ruralhealthdesk.com/hospital/harney-district-hospital-or/); Providence Hood River Memorial Hospital (Hood River): $2.3M via Providence Health & Services - Oregon (DBA Providence Hood River Memorial Hospital) (https://ruralhealthdesk.com/hospital/providence-hood-river-memorial-hospital-or/)
+- Peer Award Sizing (9 awards): Min $229,084, Median $1.85M, Max $3.21M
+- Top Verified Awards: Grande Ronde Hospital (La Grande): $3.21M via Grande Ronde Hospital, Inc. (https://ruralhealthdesk.com/hospital/grande-ronde-hospital-or/); Harney District Hospital (Burns): $2.41M via Harney County Health District (DBA Harney District Hospital) (https://ruralhealthdesk.com/hospital/harney-district-hospital-or/); Providence Hood River Memorial Hospital (Hood River): $2.29M via Providence Health & Services - Oregon (DBA Providence Hood River Memorial Hospital) (https://ruralhealthdesk.com/hospital/providence-hood-river-memorial-hospital-or/)
 
 ### Pennsylvania (PA)
 - Agency: Pennsylvania DHS | Official Portal: https://www.pa.gov/agencies/dhs
@@ -432,8 +432,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 29 tracked (5 independent, 18 CAH, 20 awarded) | Year 1 spend-by July 31, 2027
 - CMS Financial Benchmarks: Median operating margin -22.1%; Median days cash 32.6 days
 - Stated Priorities: Targeted rural payment innovation, health IT modernization, and hospital access stability
-- Peer Award Sizing (12 awards): Min $70,000, Median $930,863, Max $1.1M
-- Top Verified Awards: Barnes-Kasson County Hospital (Susquehanna): $1.1M (https://ruralhealthdesk.com/hospital/barnes-kasson-county-hospital-pa/); Penn Highlands Elk (Saint Marys): $1.0M (https://ruralhealthdesk.com/hospital/penn-highlands-elk-pa/); Wayne Memorial Hospital (Honesdale): $1.0M (https://ruralhealthdesk.com/hospital/wayne-memorial-hospital-pa/)
+- Peer Award Sizing (12 awards): Min $70,000, Median $930,863, Max $1.07M
+- Top Verified Awards: Barnes-Kasson County Hospital (Susquehanna): $1.07M (https://ruralhealthdesk.com/hospital/barnes-kasson-county-hospital-pa/); Penn Highlands Elk (Saint Marys): $1.03M (https://ruralhealthdesk.com/hospital/penn-highlands-elk-pa/); Wayne Memorial Hospital (Honesdale): $1.00M (https://ruralhealthdesk.com/hospital/wayne-memorial-hospital-pa/)
 
 ### Rhode Island (RI)
 - Agency: Rhode Island EOHHS | Official Portal: https://eohhs.ri.gov/initiatives/rural-health-transformation-program
@@ -449,8 +449,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 12 tracked (2 independent, 3 CAH, 3 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -13.3%; Median days cash 161.9 days
 - Stated Priorities: Regional care access expansion, rural hospital financial sustainability, and broadband telehealth infrastructure
-- Peer Award Sizing (3 awards): Min $3.0M, Median $9.7M, Max $13.4M
-- Top Verified Awards: Hampton Regional Medical Center (Varnville): $13.4M (https://ruralhealthdesk.com/hospital/hampton-regional-medical-center-sc/); Newberry County Memorial Hospital (Newberry): $9.7M (https://ruralhealthdesk.com/hospital/newberry-county-memorial-hospital-sc/); Allendale County Hospital (Fairfax): $3.0M (https://ruralhealthdesk.com/hospital/allendale-county-hospital-sc/)
+- Peer Award Sizing (3 awards): Min $3.05M, Median $9.71M, Max $13.4M
+- Top Verified Awards: Hampton Regional Medical Center (Varnville): $13.4M (https://ruralhealthdesk.com/hospital/hampton-regional-medical-center-sc/); Newberry County Memorial Hospital (Newberry): $9.71M (https://ruralhealthdesk.com/hospital/newberry-county-memorial-hospital-sc/); Allendale County Hospital (Fairfax): $3.05M (https://ruralhealthdesk.com/hospital/allendale-county-hospital-sc/)
 
 ### South Dakota (SD)
 - Agency: South Dakota DOH | Official Portal: https://doh.sd.gov/
@@ -459,8 +459,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 47 tracked (21 independent, 39 CAH, 18 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -5.5%; Median days cash 221.2 days
 - Stated Priorities: Frontier hospital viability, telehealth, EMS modernization, chronic disease management, and behavioral health
-- Peer Award Sizing (18 awards): Min $115,432, Median $808,620, Max $6.4M
-- Top Verified Awards: Mobridge Regional Hospital - CAH (Mobridge): $6.4M via Mobridge Regional Hospital (https://ruralhealthdesk.com/hospital/mobridge-regional-hospital-cah-sd/); Fall River Hospital - CAH (Hot Springs): $4.2M via Fall River Health Services (https://ruralhealthdesk.com/hospital/fall-river-hospital-cah-sd/); Madison Regional Health System (Madison): $3.6M via Madison Community Hospital (https://ruralhealthdesk.com/hospital/madison-regional-health-system-sd/)
+- Peer Award Sizing (18 awards): Min $115,432, Median $808,620, Max $6.38M
+- Top Verified Awards: Mobridge Regional Hospital - CAH (Mobridge): $6.38M via Mobridge Regional Hospital (https://ruralhealthdesk.com/hospital/mobridge-regional-hospital-cah-sd/); Fall River Hospital - CAH (Hot Springs): $4.23M via Fall River Health Services (https://ruralhealthdesk.com/hospital/fall-river-hospital-cah-sd/); Madison Regional Health System (Madison): $3.58M via Madison Community Hospital (https://ruralhealthdesk.com/hospital/madison-regional-health-system-sd/)
 
 ### Tennessee (TN)
 - Agency: Tennessee Department of Health | Official Portal: https://www.tn.gov/health.html
@@ -469,8 +469,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 33 tracked (7 independent, 15 CAH, 4 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -0.3%; Median days cash 120.2 days
 - Stated Priorities: Rural hospital stabilization, telehealth expansion, clinical workforce pipelines, and chronic care management
-- Peer Award Sizing (2 awards): Min $818,403, Median $1.2M, Max $1.6M
-- Top Verified Awards: Leconte Medical Center (Sevierville): $1.6M (https://ruralhealthdesk.com/hospital/leconte-medical-center-tn/); Hardin Medical Center (Savannah): $818,403 via Hardin County General Hospital (https://ruralhealthdesk.com/hospital/hardin-medical-center-tn/); Macon Community Hospital (Lafayette): $72,727 via Macon Hospital, Inc (https://ruralhealthdesk.com/hospital/macon-community-hospital-tn/)
+- Peer Award Sizing (2 awards): Min $818,403, Median $1.19M, Max $1.56M
+- Top Verified Awards: Leconte Medical Center (Sevierville): $1.56M (https://ruralhealthdesk.com/hospital/leconte-medical-center-tn/); Hardin Medical Center (Savannah): $818,403 via Hardin County General Hospital (https://ruralhealthdesk.com/hospital/hardin-medical-center-tn/); Macon Community Hospital (Lafayette): $72,727 via Macon Hospital, Inc (https://ruralhealthdesk.com/hospital/macon-community-hospital-tn/)
 
 ### Texas (TX)
 - Agency: Texas HHSC / SORH | Official Portal: https://pfd.hhs.texas.gov/rural-health-transformation-program
@@ -479,8 +479,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 139 tracked (74 independent, 94 CAH, 114 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -32.0%; Median days cash 98.3 days
 - Stated Priorities: rural hospital viability, telehealth and IT, maternal care, chronic disease, and workforce
-- Peer Award Sizing (114 awards): Min $46,433, Median $1.7M, Max $6.7M
-- Top Verified Awards: Fisher County Hospital District (Rotan): $6.7M (https://ruralhealthdesk.com/hospital/fisher-county-hospital-district-tx/); Tyler County Hospital (Woodville): $5.1M via Tyler County Hospital District (https://ruralhealthdesk.com/hospital/tyler-county-hospital-tx/); Kimble Hospital (Junction): $4.9M via Preferred Hospital Leasing Junction, INC. (https://ruralhealthdesk.com/hospital/kimble-hospital-tx/)
+- Peer Award Sizing (114 awards): Min $46,433, Median $1.68M, Max $6.68M
+- Top Verified Awards: Fisher County Hospital District (Rotan): $6.68M (https://ruralhealthdesk.com/hospital/fisher-county-hospital-district-tx/); Tyler County Hospital (Woodville): $5.11M via Tyler County Hospital District (https://ruralhealthdesk.com/hospital/tyler-county-hospital-tx/); Kimble Hospital (Junction): $4.86M via Preferred Hospital Leasing Junction, INC. (https://ruralhealthdesk.com/hospital/kimble-hospital-tx/)
 
 ### Utah (UT)
 - Agency: Utah DHHS | Official Portal: https://dhhs.utah.gov/ruralhealth/
@@ -489,8 +489,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 20 tracked (9 independent, 13 CAH, 3 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -0.4%; Median days cash 244.0 days
 - Stated Priorities: Physical and behavioral prevention, workforce stipends, capital upgrades, value-based care, telehealth, and EHR cybersecurity
-- Peer Award Sizing (2 awards): Min $167,260, Median $1.1M, Max $2.0M
-- Top Verified Awards: Moab Regional Hospital (Moab): $2.0M via Moab Valley Healthcare Inc. (https://ruralhealthdesk.com/hospital/moab-regional-hospital-ut/); Uintah Basin Medical Center (Roosevelt): $1.3M (https://ruralhealthdesk.com/hospital/uintah-basin-medical-center-ut/); Gunnison Valley Hospital (Gunnison): $167,260 (https://ruralhealthdesk.com/hospital/gunnison-valley-hospital-ut/)
+- Peer Award Sizing (2 awards): Min $167,260, Median $1.06M, Max $1.96M
+- Top Verified Awards: Moab Regional Hospital (Moab): $1.96M via Moab Valley Healthcare Inc. (https://ruralhealthdesk.com/hospital/moab-regional-hospital-ut/); Uintah Basin Medical Center (Roosevelt): $1.31M (https://ruralhealthdesk.com/hospital/uintah-basin-medical-center-ut/); Gunnison Valley Hospital (Gunnison): $167,260 (https://ruralhealthdesk.com/hospital/gunnison-valley-hospital-ut/)
 
 ### Vermont (VT)
 - Agency: Vermont AHS | Official Portal: https://healthcarereform.vermont.gov/
@@ -499,8 +499,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 12 tracked (8 independent, 8 CAH, 11 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -22.1%; Median days cash 91.7 days
 - Stated Priorities: All-payer care alignment, clinical residencies, rural maternity care, behavioral health teams, and community aging support
-- Peer Award Sizing (4 awards): Min $348,594, Median $1.6M, Max $2.7M
-- Top Verified Awards: Brattleboro Memorial Hospital (Brattleboro): $8.1M (https://ruralhealthdesk.com/hospital/brattleboro-memorial-hospital-vt/); North Country Hospital and Health Center (Newport): $6.7M via North Country Hospital & Health Center Inc. (https://ruralhealthdesk.com/hospital/north-country-hospital-and-health-center-vt/); Northwestern Medical Center Inc. (Saint Albans): $6.2M via Northwestern Medical Center (https://ruralhealthdesk.com/hospital/northwestern-medical-center-inc-vt/)
+- Peer Award Sizing (4 awards): Min $348,594, Median $1.57M, Max $2.74M
+- Top Verified Awards: Brattleboro Memorial Hospital (Brattleboro): $8.10M (https://ruralhealthdesk.com/hospital/brattleboro-memorial-hospital-vt/); North Country Hospital and Health Center (Newport): $6.68M via North Country Hospital & Health Center Inc. (https://ruralhealthdesk.com/hospital/north-country-hospital-and-health-center-vt/); Northwestern Medical Center Inc. (Saint Albans): $6.16M via Northwestern Medical Center (https://ruralhealthdesk.com/hospital/northwestern-medical-center-inc-vt/)
 
 ### Virginia (VA)
 - Agency: Virginia VDH / VHHA | Official Portal: https://www.vdh.virginia.gov/
@@ -526,8 +526,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 27 tracked (7 independent, 21 CAH, 14 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -11.9%; Median days cash 94.7 days
 - Stated Priorities: Rural hospital stabilization, substance use and behavioral health services, EMS modernization, and telehealth expansion
-- Peer Award Sizing (14 awards): Min $338,191, Median $431,500, Max $6.1M
-- Top Verified Awards: Minnie Hamilton Health System (Grantsville): $6.1M via Minnie Hamilton Health Care Center, Inc. (https://ruralhealthdesk.com/hospital/minnie-hamilton-health-system-wv/); Sistersville General Hospital (Sistersville): $2.6M via Marietta Memorial Hospital of Tyler County INC (https://ruralhealthdesk.com/hospital/sistersville-general-hospital-wv/); Valley Health War Memorial Hospital (Berkeley Springs): $2.4M via War Memorial Hospital, INC. (https://ruralhealthdesk.com/hospital/valley-health-war-memorial-hospital-wv/)
+- Peer Award Sizing (14 awards): Min $338,191, Median $431,500, Max $6.07M
+- Top Verified Awards: Minnie Hamilton Health System (Grantsville): $6.07M via Minnie Hamilton Health Care Center, Inc. (https://ruralhealthdesk.com/hospital/minnie-hamilton-health-system-wv/); Sistersville General Hospital (Sistersville): $2.63M via Marietta Memorial Hospital of Tyler County INC (https://ruralhealthdesk.com/hospital/sistersville-general-hospital-wv/); Valley Health War Memorial Hospital (Berkeley Springs): $2.37M via War Memorial Hospital, INC. (https://ruralhealthdesk.com/hospital/valley-health-war-memorial-hospital-wv/)
 
 ### Wisconsin (WI)
 - Agency: Wisconsin DHS | Official Portal: https://www.dhs.wisconsin.gov/rhtp/index.htm
@@ -536,8 +536,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 72 tracked (20 independent, 58 CAH, 21 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -0.9%; Median days cash 254.7 days
 - Stated Priorities: Clinical workforce and community health worker upskilling, shared rural digital care infrastructure, and Tribal health grants
-- Peer Award Sizing (19 awards): Min $61,484, Median $1.0M, Max $2.2M
-- Top Verified Awards: Upland Hills Health (Dodgeville): $2.2M via Upland Hills Health Inc. (https://ruralhealthdesk.com/hospital/upland-hills-health-wi/); Door County Medical Center (Sturgeon Bay): $1.6M via Door County Memorial Hospital Foundation Inc. (https://ruralhealthdesk.com/hospital/door-county-medical-center-wi/); St. Croix Regional Medical Center (Saint Croix Falls): $1.6M (https://ruralhealthdesk.com/hospital/st-croix-regional-medical-center-wi/)
+- Peer Award Sizing (19 awards): Min $61,484, Median $1.00M, Max $2.15M
+- Top Verified Awards: Upland Hills Health (Dodgeville): $2.15M via Upland Hills Health Inc. (https://ruralhealthdesk.com/hospital/upland-hills-health-wi/); Door County Medical Center (Sturgeon Bay): $1.61M via Door County Memorial Hospital Foundation Inc. (https://ruralhealthdesk.com/hospital/door-county-medical-center-wi/); St. Croix Regional Medical Center (Saint Croix Falls): $1.57M (https://ruralhealthdesk.com/hospital/st-croix-regional-medical-center-wi/)
 
 ### Wyoming (WY)
 - Agency: Wyoming Department of Health | Official Portal: https://health.wyo.gov/admin/rural-health-transformation-program/
@@ -546,8 +546,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 21 tracked (14 independent, 19 CAH, 17 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -17.3%; Median days cash 131.8 days
 - Stated Priorities: Frontier hospital stabilization, EMS and trauma care, telehealth expansion, and clinical workforce retention
-- Peer Award Sizing (17 awards): Min $1.0M, Median $3.8M, Max $7.8M
-- Top Verified Awards: Johnson County Healthcare Center (Buffalo): $7.8M via Johnson County Hospital District (https://ruralhealthdesk.com/hospital/johnson-county-healthcare-center-wy/); Memorial Hospital of Carbon County (Rawlins): $5.8M (https://ruralhealthdesk.com/hospital/memorial-hospital-of-carbon-county-wy/); South Lincoln Medical Center - CAH (Kemmerer): $5.8M via South Lincoln Hospital District (https://ruralhealthdesk.com/hospital/south-lincoln-medical-center-cah-wy/)
+- Peer Award Sizing (17 awards): Min $1.00M, Median $3.85M, Max $7.80M
+- Top Verified Awards: Johnson County Healthcare Center (Buffalo): $7.80M via Johnson County Hospital District (https://ruralhealthdesk.com/hospital/johnson-county-healthcare-center-wy/); Memorial Hospital of Carbon County (Rawlins): $5.75M (https://ruralhealthdesk.com/hospital/memorial-hospital-of-carbon-county-wy/); South Lincoln Medical Center - CAH (Kemmerer): $5.75M via South Lincoln Hospital District (https://ruralhealthdesk.com/hospital/south-lincoln-medical-center-cah-wy/)
 
 ## 4. Top 25 Verified Facility-Level Rural Hospital Awards Nationwide
 | Rank | Hospital | City, State | CCN | Named Legal Recipient | Total Verified Award | Awards | Spend-By | Profile URL |
@@ -557,26 +557,26 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 | 3 | Sharon Hospital | Sharon, CT | 070004 | Vassar Health Connecticut, Inc. | $13.1M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/sharon-hospital-ct/ |
 | 4 | Gritman Medical Center | Moscow, ID | 131327 | Gritman Medical Center | $11.7M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/gritman-medical-center-id/ |
 | 5 | Calhoun-Liberty Hospital | Blountstown, FL | 101304 | Calhoun-Liberty Hospital | $11.2M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/calhoun-liberty-hospital-fl/ |
-| 6 | Steele Memorial Medical Center | Salmon, ID | 131305 | Steele Memorial Medical Center | $9.8M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/steele-memorial-medical-center-id/ |
-| 7 | Newberry County Memorial Hospital | Newberry, SC | 420053 | Newberry County Memorial Hospital | $9.7M | 11 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/newberry-county-memorial-hospital-sc/ |
-| 8 | Wayne County Hospital | Corydon, IA | 161358 | Wayne County Hospital | $8.5M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/wayne-county-hospital-ia/ |
-| 9 | Brattleboro Memorial Hospital | Brattleboro, VT | 470011 | Brattleboro Memorial Hospital | $8.1M | 13 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/brattleboro-memorial-hospital-vt/ |
-| 10 | San Luis Valley Regional Medical Center | Alamosa, CO | 060008 | Lutheran Hospital Association of the San Luis Valley dba San Luis Valley Health (Regional Medical Center) | $7.9M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/san-luis-valley-regional-medical-center-co/ |
-| 11 | Johnson County Healthcare Center | Buffalo, WY | 531308 | Johnson County Hospital District | $7.8M | 2 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/johnson-county-healthcare-center-wy/ |
-| 12 | Middle Park Medical Center | Kremmling, CO | 061318 | Kremmling Memorial Hospital District, dba Middle Park Health | $7.7M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/ |
-| 13 | CentraCare Health System - Sauk Centre | Sauk Centre, MN | 241368 | CentraCare Health System | $7.7M | 5 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/centracare-health-system-sauk-centre-mn/ |
-| 14 | Greenwood Leflore Hospital | Greenwood, MS | 250099 | University of Mississippi Medical Center Greenwood Hospital | $7.3M | 2 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/greenwood-leflore-hospital-ms/ |
-| 15 | Norton Sound Regional Hospital | Nome, AK | 021308 | Norton Sound Health Corp. | $7.2M | 8 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/norton-sound-regional-hospital-ak/ |
-| 16 | Fisher County Hospital District | Rotan, TX | 451313 | Fisher County Hospital District | $6.7M | 7 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/fisher-county-hospital-district-tx/ |
-| 17 | North Country Hospital and Health Center | Newport, VT | 471304 | North Country Hospital & Health Center Inc. | $6.7M | 7 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/north-country-hospital-and-health-center-vt/ |
-| 18 | Benewah Community Hospital | Saint Maries, ID | 131317 | Benewah Community Hospital | $6.6M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/benewah-community-hospital-id/ |
-| 19 | Mobridge Regional Hospital - CAH | Mobridge, SD | 431325 | Mobridge Regional Hospital | $6.4M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/mobridge-regional-hospital-cah-sd/ |
-| 20 | Yukon-Kuskokwim Delta Regional Hospital | Bethel, AK | 020018 | Yukon-Kuskokwim Health Corp. | $6.3M | 4 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/yukon-kuskokwim-delta-reg-hospital-ak/ |
-| 21 | Northwestern Medical Center Inc. | Saint Albans, VT | 470024 | Northwestern Medical Center | $6.2M | 6 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/northwestern-medical-center-inc-vt/ |
-| 22 | Harrison County Hospital | Corydon, IN | 151331 | Harrison County Hospital | $6.1M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/harrison-county-hospital-in/ |
-| 23 | Minnie Hamilton Health System | Grantsville, WV | 511303 | Minnie Hamilton Health Care Center, Inc. | $6.1M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/minnie-hamilton-health-system-wv/ |
-| 24 | Melissa Memorial Hospital | Holyoke, CO | 061305 | East Phillips County Hospital | $5.9M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/melissa-memorial-hospital-co/ |
-| 25 | Bonner General Hospital | Sandpoint, ID | 131328 | Bonner General Hospital, Inc. | $5.8M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/bonner-general-hospital-id/ |
+| 6 | Steele Memorial Medical Center | Salmon, ID | 131305 | Steele Memorial Medical Center | $9.77M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/steele-memorial-medical-center-id/ |
+| 7 | Newberry County Memorial Hospital | Newberry, SC | 420053 | Newberry County Memorial Hospital | $9.71M | 11 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/newberry-county-memorial-hospital-sc/ |
+| 8 | Wayne County Hospital | Corydon, IA | 161358 | Wayne County Hospital | $8.46M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/wayne-county-hospital-ia/ |
+| 9 | Brattleboro Memorial Hospital | Brattleboro, VT | 470011 | Brattleboro Memorial Hospital | $8.10M | 13 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/brattleboro-memorial-hospital-vt/ |
+| 10 | San Luis Valley Regional Medical Center | Alamosa, CO | 060008 | Lutheran Hospital Association of the San Luis Valley dba San Luis Valley Health (Regional Medical Center) | $7.89M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/san-luis-valley-regional-medical-center-co/ |
+| 11 | Johnson County Healthcare Center | Buffalo, WY | 531308 | Johnson County Hospital District | $7.80M | 2 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/johnson-county-healthcare-center-wy/ |
+| 12 | Middle Park Medical Center | Kremmling, CO | 061318 | Kremmling Memorial Hospital District, dba Middle Park Health | $7.75M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/ |
+| 13 | CentraCare Health System - Sauk Centre | Sauk Centre, MN | 241368 | CentraCare Health System | $7.69M | 5 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/centracare-health-system-sauk-centre-mn/ |
+| 14 | Greenwood Leflore Hospital | Greenwood, MS | 250099 | University of Mississippi Medical Center Greenwood Hospital | $7.32M | 2 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/greenwood-leflore-hospital-ms/ |
+| 15 | Norton Sound Regional Hospital | Nome, AK | 021308 | Norton Sound Health Corp. | $7.23M | 8 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/norton-sound-regional-hospital-ak/ |
+| 16 | Fisher County Hospital District | Rotan, TX | 451313 | Fisher County Hospital District | $6.68M | 7 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/fisher-county-hospital-district-tx/ |
+| 17 | North Country Hospital and Health Center | Newport, VT | 471304 | North Country Hospital & Health Center Inc. | $6.68M | 7 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/north-country-hospital-and-health-center-vt/ |
+| 18 | Benewah Community Hospital | Saint Maries, ID | 131317 | Benewah Community Hospital | $6.64M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/benewah-community-hospital-id/ |
+| 19 | Mobridge Regional Hospital - CAH | Mobridge, SD | 431325 | Mobridge Regional Hospital | $6.38M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/mobridge-regional-hospital-cah-sd/ |
+| 20 | Yukon-Kuskokwim Delta Regional Hospital | Bethel, AK | 020018 | Yukon-Kuskokwim Health Corp. | $6.34M | 4 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/yukon-kuskokwim-delta-reg-hospital-ak/ |
+| 21 | Northwestern Medical Center Inc. | Saint Albans, VT | 470024 | Northwestern Medical Center | $6.16M | 6 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/northwestern-medical-center-inc-vt/ |
+| 22 | Harrison County Hospital | Corydon, IN | 151331 | Harrison County Hospital | $6.09M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/harrison-county-hospital-in/ |
+| 23 | Minnie Hamilton Health System | Grantsville, WV | 511303 | Minnie Hamilton Health Care Center, Inc. | $6.07M | 3 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/minnie-hamilton-health-system-wv/ |
+| 24 | Melissa Memorial Hospital | Holyoke, CO | 061305 | East Phillips County Hospital | $5.86M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/melissa-memorial-hospital-co/ |
+| 25 | Bonner General Hospital | Sandpoint, ID | 131328 | Bonner General Hospital, Inc. | $5.80M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/bonner-general-hospital-id/ |
 
 ## 5. Federal Statutory Caps, Single Audit Thresholds & Eligible Programs
 - RHTP Statutory & CMS Guidance Caps (P.L. 119-21, Sec. 71401): Statute limits state-level administrative costs to 10 percent (42 U.S.C. 1397ee(h)). CMS program guidance limits Category B direct healthcare provider payments to 15 percent, Category J minor building alterations (requiring CMS prior approval) and clinical equipment replacement to 20 percent, and full EHR replacement to 5 percent where a HITECH-era EHR was in place on September 1, 2025. Major renovations, building expansions, ground-up construction, broadband infrastructure, supplanting existing funds, and 2 CFR 200.216 restricted telecom equipment are barred.
