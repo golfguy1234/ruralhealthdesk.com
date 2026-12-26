@@ -7,7 +7,7 @@ Checked December 2026. Zero public prices are published; fees are discussed priv
 ## National Verified Snapshot (6,816-Organization Safety Net & 2027 Deadlines)
 - Rural healthcare safety-net coverage: 6,816 public organizations covering 19,542 facilities and sites (3,482 funded organizations, $11.96B disclosed recent funding, 2,159 organizations at $1,000,000+ Single Audit exposure)
 - Verified 2027 rural grant deadlines catalog: 95 active and upcoming 2027 deadlines (54 state RHTP entries across all 50 states plus 41 federal NOFOs across HRSA, USDA, SAMHSA, IHS, CDC, FCC, and ASPR; 6 open confirmed, 81 forecasts, 8 rolling)
-- Rural hospitals: 1,839 across 50 US states (860 independent, 1,384 Critical Access Hospitals)
+- Rural hospitals: 1,839 across 50 US states (858 independent, 1,384 Critical Access Hospitals)
 - Federally Qualified Health Centers (FQHCs): 1,542 organizations across 11,136 clinic sites (1,289 funded, 1,187 at $1,000,000+ Single Audit exposure)
 - Institutional Rural Health Clinics (RHCs): 2,449 organizations across 5,581 CMS clinics (622 independent or group, 1,827 provider-based; 444 non-hospital-linked funded)
 - Rural community safety-net grantees: 986 funded organizations (330 behavioral health/CMHC, 197 county public health, 149 rural EMS, 310 tribal/IHS health; 356 at $1,000,000+ Single Audit exposure)
@@ -58,7 +58,7 @@ Checked December 2026. Zero public prices are published; fees are discussed priv
 - [Kansas](https://ruralhealthdesk.com/rhtp-guide/kansas/): $225.9M Year 2 pool via Kansas KDHE (59 independent hospitals)
 - [Georgia](https://ruralhealthdesk.com/rhtp-guide/georgia/): $221.7M Year 2 pool via Georgia DCH (22 independent hospitals)
 - [Nebraska](https://ruralhealthdesk.com/rhtp-guide/nebraska/): $219.2M Year 2 pool via Nebraska DHHS (51 independent hospitals)
-- [Missouri](https://ruralhealthdesk.com/rhtp-guide/missouri/): $218.6M Year 2 pool via Missouri DSS (24 independent hospitals)
+- [Missouri](https://ruralhealthdesk.com/rhtp-guide/missouri/): $218.6M Year 2 pool via Missouri DSS (23 independent hospitals)
 - [North Carolina](https://ruralhealthdesk.com/rhtp-guide/north-carolina/): $216.8M Year 2 pool via North Carolina DHHS (3 independent hospitals)
 
 ## URL Patterns for Direct Retrieval

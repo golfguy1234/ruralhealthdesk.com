@@ -132,7 +132,7 @@
   ],
   "summary": {
     "total_hospitals": 1839,
-    "independent_hospitals": 860,
+    "independent_hospitals": 858,
     "cah_hospitals": 1384,
     "awarded_hospitals": 763,
     "million_plus_awarded_hospitals": 397,
@@ -141,7 +141,7 @@
     "states_count": 50,
     "states_with_published_hospital_awards": 36,
     "total_facility_award_records": 1379,
-    "total_facility_awards_usd": 1216367841.6099994,
+    "total_facility_awards_usd": 1216156098.6099994,
     "total_y1_alloc_m": 9999.5,
     "total_y2_alloc_m": 9999.2,
     "total_oblig_m": 20000,
@@ -154,7 +154,7 @@
     "universe_total_organizations": 6816,
     "universe_total_facilities_and_sites": 19542,
     "universe_funded_organizations": 3482,
-    "universe_disclosed_funding_usd": 11956245192.65,
+    "universe_disclosed_funding_usd": 11956033449.65,
     "universe_single_audit_1m_organizations": 2159,
     "mcp_api_version": "2.2.0",
     "mcp_tools_count": 26,
@@ -212,7 +212,7 @@
     },
     {
       "q": "How many rural hospitals are tracked on ruralhealthdesk.com?",
-      "a": "Rural Health Desk tracks 1,839 rural hospitals across 50 US states, including 860 independent (non-system) facilities."
+      "a": "Rural Health Desk tracks 1,839 rural hospitals across 50 US states, including 858 independent (non-system) facilities."
     },
     {
       "q": "What is the Rural Health Transformation Program (RHTP)?",
@@ -521,7 +521,7 @@
         "count": 24,
         "min_usd": 237015,
         "median_usd": 2137352,
-        "max_usd": 7747490
+        "max_usd": 7259898
       },
       "top_awarded_hospitals": [
         {
@@ -536,7 +536,7 @@
           "name": "Middle Park Medical Center",
           "named_recipient": "Kremmling Memorial Hospital District, dba Middle Park Health",
           "city": "Kremmling",
-          "amount_usd": 7747490,
+          "amount_usd": 7259898,
           "program_label": "State RHTP Year 1 Grant Award",
           "url": "https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/"
         },
@@ -1390,7 +1390,7 @@
       "focus": "Rural provider technology modernization, care-gap closure initiatives, and regional psychiatric emergency access",
       "state_food_rule": "",
       "total_hospitals": 54,
-      "independent_hospitals": 23,
+      "independent_hospitals": 22,
       "cah_count": 29,
       "awarded_hospitals_count": 24,
       "median_operating_margin_pct": -9.6,
@@ -1448,7 +1448,7 @@
       "focus": "ToRCH Care regional hubs, multi-payer rural hospital stabilization, and a unified rural digital data backbone",
       "state_food_rule": "",
       "total_hospitals": 48,
-      "independent_hospitals": 24,
+      "independent_hospitals": 23,
       "cah_count": 35,
       "awarded_hospitals_count": 13,
       "median_operating_margin_pct": -14.8,
@@ -2903,20 +2903,6 @@
       "url": "https://ruralhealthdesk.com/hospital/johnson-county-healthcare-center-wy/"
     },
     {
-      "ccn": "061318",
-      "name": "Middle Park Medical Center",
-      "named_recipient": "Kremmling Memorial Hospital District, dba Middle Park Health",
-      "city": "Kremmling",
-      "state": "CO",
-      "is_cah": true,
-      "is_independent": true,
-      "total_verified_awards_usd": 7747490,
-      "award_count": 1,
-      "primary_program": "State RHTP Year 1 Grant Award",
-      "spend_by": "",
-      "url": "https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/"
-    },
-    {
       "ccn": "241368",
       "name": "CentraCare Health System - Sauk Centre",
       "named_recipient": "CentraCare Health System",
@@ -2943,6 +2929,20 @@
       "primary_program": "Mississippi RHTP Psychiatric Emergency Services (EmPATH)",
       "spend_by": "",
       "url": "https://ruralhealthdesk.com/hospital/greenwood-leflore-hospital-ms/"
+    },
+    {
+      "ccn": "061318",
+      "name": "Middle Park Medical Center",
+      "named_recipient": "Kremmling Memorial Hospital District, dba Middle Park Health",
+      "city": "Kremmling",
+      "state": "CO",
+      "is_cah": true,
+      "is_independent": true,
+      "total_verified_awards_usd": 7259898,
+      "award_count": 1,
+      "primary_program": "State RHTP Year 1 Grant Award",
+      "spend_by": "",
+      "url": "https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/"
     },
     {
       "ccn": "021308",

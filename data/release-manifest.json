@@ -9,7 +9,7 @@
   "counts": {
     "states": 50,
     "hospitals": 1839,
-    "independent_hospitals": 859,
+    "independent_hospitals": 858,
     "cah_hospitals": 1384,
     "awarded_hospitals": 763,
     "parent_system_only_hospitals": 20,
@@ -38,16 +38,16 @@
   },
   "files": {
     "src/data/rhd-public-data.json": {
-      "bytes": 33133562,
+      "bytes": 33666400,
       "rows": 1839,
       "format": "json",
-      "sha256": "2ec57e02cbebcb624f59dd361a23c9b85c015ccb590b965461dabd1baed58f27"
+      "sha256": "4bd3c612d992052ce6e38713231428a47c2e9bc75a4ac6661ccd3dbe3be3ceb6"
     },
     "public/data/lookup-index.json": {
       "bytes": 746264,
       "rows": 1839,
       "format": "json",
-      "sha256": "980024f62ac4f2b72c27440272574d6a9297d0f348b6d10de2ffc8e699c93321"
+      "sha256": "5e8b3dd70f11c3704080949bb8e6b29d180c2c0d0aa3fe21eaf5ecf7f284272f"
     },
     "public/rhtp/rhtp-50-state-summary.csv": {
       "bytes": 6960,
@@ -56,10 +56,10 @@
       "sha256": "dcae496f006489d7e41268ca44b16e403485a62d95da62871e0feaef08b78266"
     },
     "public/data/rural-hospitals-benchmark.csv": {
-      "bytes": 595451,
+      "bytes": 595465,
       "rows": 1839,
       "format": "csv",
-      "sha256": "2ac1ee138f83760bc6600e19d310d460a2ff44e4860ad80e176d4cdb2954489c"
+      "sha256": "0c15ec7f6781e1f7825c3bc2d45cfe2b4cdd4875de23af0f03755d1876c45df1"
     },
     "public/data/rhtp-award-actions.csv": {
       "bytes": 651415,

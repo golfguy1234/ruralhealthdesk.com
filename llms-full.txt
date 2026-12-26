@@ -11,7 +11,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Community safety-net grantees: 986 funded organizations (330 behavioral health/CMHC, 197 county public health, 149 rural EMS, 310 tribal/IHS health; $2.86B, 356 at $1,000,000+ Single Audit exposure)
 - States covered: 50
 - Total tracked rural hospitals: 1,839
-- Independent (non-system) rural hospitals: 860
+- Independent (non-system) rural hospitals: 858
 - Critical Access Hospitals: 1,384
 - Complete indexable hospital profiles: 962
 - Hospitals with verified facility-level public awards: 738 across 36 states (1,379 non-system awards totaling $1.22B)
@@ -47,8 +47,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 | Massachusetts | MA | Massachusetts EOHHS | 162.0 | 158.4 | 320.4 | 0.2 | 99.9% | September 30, 2027 | 0 | 0 | https://ruralhealthdesk.com/rhtp-guide/massachusetts/ |
 | Michigan | MI | Michigan MDHHS | 173.1 | 170.6 | 343.7 | 0.8 | 99.8% | September 30, 2027 | 16 | 0 | https://ruralhealthdesk.com/rhtp-guide/michigan/ |
 | Minnesota | MN | Minnesota MDH | 193.1 | 190.8 | 383.9 | 2.4 | 99.4% | September 30, 2027 | 39 | 51 | https://ruralhealthdesk.com/rhtp-guide/minnesota/ |
-| Mississippi | MS | Mississippi MSDH | 205.4 | 203.9 | 410.6 | 1.6 | 99.6% | September 30, 2027 | 23 | 24 | https://ruralhealthdesk.com/rhtp-guide/mississippi/ |
-| Missouri | MO | Missouri DSS | 216.3 | 218.6 | 434.8 | 16.4 | 96.2% | September 30, 2027 | 24 | 13 | https://ruralhealthdesk.com/rhtp-guide/missouri/ |
+| Mississippi | MS | Mississippi MSDH | 205.4 | 203.9 | 410.6 | 1.6 | 99.6% | September 30, 2027 | 22 | 24 | https://ruralhealthdesk.com/rhtp-guide/mississippi/ |
+| Missouri | MO | Missouri DSS | 216.3 | 218.6 | 434.8 | 16.4 | 96.2% | September 30, 2027 | 23 | 13 | https://ruralhealthdesk.com/rhtp-guide/missouri/ |
 | Montana | MT | Montana DPHHS | 233.5 | 239.7 | 473.2 | 8.3 | 98.2% | September 30, 2027 | 35 | 0 | https://ruralhealthdesk.com/rhtp-guide/montana/ |
 | Nebraska | NE | Nebraska DHHS | 218.5 | 219.2 | 437.8 | 10.1 | 97.7% | September 30, 2027 | 51 | 34 | https://ruralhealthdesk.com/rhtp-guide/nebraska/ |
 | Nevada | NV | Nevada DHHS | 179.9 | 182.4 | 362.3 | 2.3 | 99.4% | September 30, 2027 | 8 | 13 | https://ruralhealthdesk.com/rhtp-guide/nevada/ |
@@ -130,8 +130,8 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Hospitals & Deadline: 42 tracked (29 independent, 32 CAH, 29 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -11.4%; Median days cash 137.6 days
 - Stated Priorities: Frontier access, regional health network expansion, and value-based care readiness
-- Peer Award Sizing (24 awards): Min $237,015, Median $2.14M, Max $7.75M
-- Top Verified Awards: San Luis Valley Regional Medical Center (Alamosa): $7.89M via Lutheran Hospital Association of the San Luis Valley dba San Luis Valley Health (Regional Medical Center) (https://ruralhealthdesk.com/hospital/san-luis-valley-regional-medical-center-co/); Middle Park Medical Center (Kremmling): $7.75M via Kremmling Memorial Hospital District, dba Middle Park Health (https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/); Gunnison Valley Hospital (Gunnison): $4.53M (https://ruralhealthdesk.com/hospital/gunnison-valley-hospital-co/)
+- Peer Award Sizing (24 awards): Min $237,015, Median $2.14M, Max $7.26M
+- Top Verified Awards: San Luis Valley Regional Medical Center (Alamosa): $7.89M via Lutheran Hospital Association of the San Luis Valley dba San Luis Valley Health (Regional Medical Center) (https://ruralhealthdesk.com/hospital/san-luis-valley-regional-medical-center-co/); Middle Park Medical Center (Kremmling): $7.26M via Kremmling Memorial Hospital District, dba Middle Park Health (https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/); Gunnison Valley Hospital (Gunnison): $4.53M (https://ruralhealthdesk.com/hospital/gunnison-valley-hospital-co/)
 
 ### Connecticut (CT)
 - Agency: Connecticut DSS | Official Portal: https://portal.ct.gov/dss/rural-health-transformation-program
@@ -298,7 +298,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Agency: Mississippi MSDH | Official Portal: https://mississippirhtp.com/
 - Guide: https://ruralhealthdesk.com/rhtp-guide/mississippi/
 - Allocations & Outlays: Year 1 $205.4M, Year 2 $203.9M, Obligated $410.6M, Reported Outlaid $1.6M (99.6% undrawn)
-- Hospitals & Deadline: 54 tracked (23 independent, 29 CAH, 24 awarded) | Year 1 spend-by September 30, 2027
+- Hospitals & Deadline: 54 tracked (22 independent, 29 CAH, 24 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -9.6%; Median days cash 113.1 days
 - Stated Priorities: Rural provider technology modernization, care-gap closure initiatives, and regional psychiatric emergency access
 - Peer Award Sizing (6 awards): Min $115,742, Median $408,697, Max $830,000
@@ -308,7 +308,7 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 - Agency: Missouri DSS | Official Portal: https://dss.mo.gov/mhd/rural-health
 - Guide: https://ruralhealthdesk.com/rhtp-guide/missouri/
 - Allocations & Outlays: Year 1 $216.3M, Year 2 $218.6M, Obligated $434.8M, Reported Outlaid $16.4M (96.2% undrawn)
-- Hospitals & Deadline: 48 tracked (24 independent, 35 CAH, 13 awarded) | Year 1 spend-by September 30, 2027
+- Hospitals & Deadline: 48 tracked (23 independent, 35 CAH, 13 awarded) | Year 1 spend-by September 30, 2027
 - CMS Financial Benchmarks: Median operating margin -14.8%; Median days cash 77.8 days
 - Stated Priorities: ToRCH Care regional hubs, multi-payer rural hospital stabilization, and a unified rural digital data backbone
 - Peer Award Sizing (6 awards): Min $1.70M, Median $2.03M, Max $2.34M
@@ -563,9 +563,9 @@ Governance and accuracy notes: Rural Health Desk publishes institutional funding
 | 9 | Brattleboro Memorial Hospital | Brattleboro, VT | 470011 | Brattleboro Memorial Hospital | $8.10M | 13 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/brattleboro-memorial-hospital-vt/ |
 | 10 | San Luis Valley Regional Medical Center | Alamosa, CO | 060008 | Lutheran Hospital Association of the San Luis Valley dba San Luis Valley Health (Regional Medical Center) | $7.89M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/san-luis-valley-regional-medical-center-co/ |
 | 11 | Johnson County Healthcare Center | Buffalo, WY | 531308 | Johnson County Hospital District | $7.80M | 2 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/johnson-county-healthcare-center-wy/ |
-| 12 | Middle Park Medical Center | Kremmling, CO | 061318 | Kremmling Memorial Hospital District, dba Middle Park Health | $7.75M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/ |
-| 13 | CentraCare Health System - Sauk Centre | Sauk Centre, MN | 241368 | CentraCare Health System | $7.69M | 5 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/centracare-health-system-sauk-centre-mn/ |
-| 14 | Greenwood Leflore Hospital | Greenwood, MS | 250099 | University of Mississippi Medical Center Greenwood Hospital | $7.32M | 2 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/greenwood-leflore-hospital-ms/ |
+| 12 | CentraCare Health System - Sauk Centre | Sauk Centre, MN | 241368 | CentraCare Health System | $7.69M | 5 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/centracare-health-system-sauk-centre-mn/ |
+| 13 | Greenwood Leflore Hospital | Greenwood, MS | 250099 | University of Mississippi Medical Center Greenwood Hospital | $7.32M | 2 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/greenwood-leflore-hospital-ms/ |
+| 14 | Middle Park Medical Center | Kremmling, CO | 061318 | Kremmling Memorial Hospital District, dba Middle Park Health | $7.26M | 1 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/middle-park-medical-center-co/ |
 | 15 | Norton Sound Regional Hospital | Nome, AK | 021308 | Norton Sound Health Corp. | $7.23M | 8 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/norton-sound-regional-hospital-ak/ |
 | 16 | Fisher County Hospital District | Rotan, TX | 451313 | Fisher County Hospital District | $6.68M | 7 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/fisher-county-hospital-district-tx/ |
 | 17 | North Country Hospital and Health Center | Newport, VT | 471304 | North Country Hospital & Health Center Inc. | $6.68M | 7 | Confirm in executed agreement | https://ruralhealthdesk.com/hospital/north-country-hospital-and-health-center-vt/ |

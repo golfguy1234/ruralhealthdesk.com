@@ -17,7 +17,7 @@
   "national_totals": {
     "states_count": 50,
     "total_hospitals": 1839,
-    "independent_hospitals": 860,
+    "independent_hospitals": 858,
     "cah_hospitals": 1384,
     "awarded_hospitals": 763,
     "indexable_profiles": 962,
@@ -224,7 +224,7 @@
         "count": 24,
         "min_usd": 237015,
         "median_usd": 2137352,
-        "max_usd": 7747490
+        "max_usd": 7259898
       }
     },
     {
@@ -808,7 +808,7 @@
       "barred_rules": "Under P.L. 119-21 (Sec. 71401), CMS RHTP program terms, and 2 CFR Part 200: new ground-up construction, supplanting existing funding sources, and prohibited telecom vendors (2 CFR 200.216) are barred. Program budget-period caps limit full EHR replacement to 5 percent, state administrative costs to 10 percent, direct provider payments to 15 percent, and facility renovations or infrastructure to 20 percent.",
       "state_food_rule": "",
       "total_hospitals": 54,
-      "independent_hospitals": 23,
+      "independent_hospitals": 22,
       "cah_count": 29,
       "awarded_hospitals_count": 24,
       "median_operating_margin_pct": -9.6,
@@ -841,7 +841,7 @@
       "barred_rules": "Under P.L. 119-21 (Sec. 71401), CMS RHTP program terms, and 2 CFR Part 200: new ground-up construction, supplanting existing funding sources, and prohibited telecom vendors (2 CFR 200.216) are barred. Program budget-period caps limit full EHR replacement to 5 percent, state administrative costs to 10 percent, direct provider payments to 15 percent, and facility renovations or infrastructure to 20 percent.",
       "state_food_rule": "",
       "total_hospitals": 48,
-      "independent_hospitals": 24,
+      "independent_hospitals": 23,
       "cah_count": 35,
       "awarded_hospitals_count": 13,
       "median_operating_margin_pct": -14.8,
