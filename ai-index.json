@@ -47,6 +47,10 @@
     "rest_eligibility_check": "https://api.ruralhealthdesk.com/v1/eligibility-check",
     "rest_budget_shift_check": "https://api.ruralhealthdesk.com/v1/budget-shift-check",
     "rest_admin_cap_check": "https://api.ruralhealthdesk.com/v1/admin-cap-check",
+    "rest_state_vouchers": "https://api.ruralhealthdesk.com/v1/state-vouchers",
+    "rest_stress_index": "https://api.ruralhealthdesk.com/v1/stress-index",
+    "rest_cpa_market": "https://api.ruralhealthdesk.com/v1/cpa-market",
+    "watchlist_state_rules": "https://ruralhealthdesk.com/watchlists/state-rules/",
     "rest_state_benchmark": "https://api.ruralhealthdesk.com/v1/states/{code}/benchmark",
     "rest_national_benchmarks": "https://api.ruralhealthdesk.com/v1/national-benchmarks",
     "rest_hospital_quality_capital": "https://api.ruralhealthdesk.com/v1/hospitals/{ccn}/quality-capital",
@@ -90,6 +94,10 @@
     {
       "title": "15 percent De Minimis Indirect vs. 10 percent RHTP Admin Cap Modeler",
       "url": "https://ruralhealthdesk.com/tools/admin-cap-modeler/"
+    },
+    {
+      "title": "CAH 101 percent Medicare Worksheet A-8 Grant Offset Calculator",
+      "url": "https://ruralhealthdesk.com/tools/worksheet-a8-calculator/"
     },
     {
       "title": "23-Item CPA Single Audit PBC Readiness Checklist",
@@ -164,10 +172,10 @@
     "dataset_sha256": "a4060fe4e2cc62ceee130d8e4bc7d276c5cb904717ed7d8982a84366dea9e613",
     "corrections_applied_count": 9,
     "mcp_api_version": "3.1.0",
-    "mcp_tools_count": 26,
-    "mcp_resources_count": 6,
+    "mcp_tools_count": 31,
+    "mcp_resources_count": 7,
     "mcp_prompts_count": 5,
-    "parquet_tables_count": 11,
+    "parquet_tables_count": 14,
     "rulebook_release_id": "2026-12-24-rulebook-v1",
     "rulebook_sha256": "37d5c9d1df4db335b098140009a5288846c5a17d475903bff59a5a6b49182a86",
     "rulebook_total_rules": 77,
