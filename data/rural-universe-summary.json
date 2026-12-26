@@ -20,7 +20,7 @@
       "disclosed_funding_usd": 1216156099.0,
       "single_audit_1m_count": 397,
       "states_represented": 47,
-      "independent_count": 859,
+      "independent_count": 858,
       "cah_count": 1384,
       "funded_states_count": 37
     },
@@ -1250,7 +1250,7 @@
       "total_single_audit_1m_count": 42,
       "rural_hospitals": {
         "org_count": 48,
-        "independent_count": 24,
+        "independent_count": 23,
         "cah_count": 35,
         "funded_org_count": 13,
         "disclosed_funding_usd": 23998684.0,
@@ -1340,7 +1340,7 @@
       "total_single_audit_1m_count": 43,
       "rural_hospitals": {
         "org_count": 54,
-        "independent_count": 23,
+        "independent_count": 22,
         "cah_count": 29,
         "funded_org_count": 24,
         "disclosed_funding_usd": 31180546.0,
