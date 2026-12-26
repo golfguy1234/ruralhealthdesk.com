@@ -52,10 +52,14 @@
     "rest_hospital_quality_capital": "https://api.ruralhealthdesk.com/v1/hospitals/{ccn}/quality-capital",
     "rest_hospital_service_lines": "https://api.ruralhealthdesk.com/v1/hospitals/{ccn}/service-lines",
     "rest_multi_grant_match": "https://api.ruralhealthdesk.com/v1/multi-grant-match",
+    "rest_health": "https://api.ruralhealthdesk.com/v1/health",
+    "rest_corrections": "https://api.ruralhealthdesk.com/v1/corrections",
     "rest_changelog": "https://api.ruralhealthdesk.com/v1/changelog",
     "rest_openapi_json": "https://api.ruralhealthdesk.com/v1/openapi.json",
     "mcp_well_known": "https://api.ruralhealthdesk.com/.well-known/mcp.json",
     "mcp_streamable_http": "https://api.ruralhealthdesk.com/mcp",
+    "live_compliance_os": "https://app.ruralhealthdesk.com",
+    "cpa_command_center": "https://app.ruralhealthdesk.com/portfolio",
     "sitemap_xml": "https://ruralhealthdesk.com/sitemap.xml"
   },
   "tools": [
@@ -156,8 +160,13 @@
     "universe_funded_organizations": 3482,
     "universe_disclosed_funding_usd": 11956033449.65,
     "universe_single_audit_1m_organizations": 2159,
-    "mcp_api_version": "2.2.0",
+    "release_id": "2026-12-26-batch56",
+    "dataset_sha256": "a4060fe4e2cc62ceee130d8e4bc7d276c5cb904717ed7d8982a84366dea9e613",
+    "corrections_applied_count": 9,
+    "mcp_api_version": "2.3.0",
     "mcp_tools_count": 26,
+    "mcp_resources_count": 6,
+    "mcp_prompts_count": 5,
     "parquet_tables_count": 11,
     "rulebook_release_id": "2026-12-24-rulebook-v1",
     "rulebook_sha256": "37d5c9d1df4db335b098140009a5288846c5a17d475903bff59a5a6b49182a86",
@@ -256,7 +265,7 @@
     },
     {
       "q": "Where can analysts download the 50-state RHTP dataset or query the read-only API?",
-      "a": "Free CC BY 4.0 CSV, JSON, and 11 Apache Parquet datasets covering 6,816 rural healthcare safety-net organizations (19,542 sites), 95 verified active 2027 rural grant deadlines, and 77 plain-English grant compliance rules are published with no personal contact data at https://ruralhealthdesk.com/open-data/ and https://github.com/rural-health-desk/rural-health-open-data. Live read-only REST and 26-tool Streamable HTTP MCP endpoints run without an API key at https://api.ruralhealthdesk.com (/v1/summary, /v1/universe/summary, /v1/organizations, /v1/organizations/{id}/match-grants, /v1/deadlines, /v1/rulebook, /v1/rulebook/evaluate, /v1/states/{code}/ecosystem, /v1/states/{code}/rfa-brief, /v1/organizations/audit-exposure, /v1/hospitals, /v1/compare, /v1/openapi.json, and POST /mcp)."
+      "a": "Free CC BY 4.0 CSV, JSON, and 11 Apache Parquet datasets covering 6,816 rural healthcare safety-net organizations (19,542 sites), 95 verified active 2027 rural grant deadlines, 77 plain-English grant compliance rules, and 9 applied documentary corrections are published with no personal contact data at https://ruralhealthdesk.com/open-data/ and https://github.com/rural-health-desk/rural-health-open-data. Live read-only REST (v2.3.0, release 2026-12-26-batch56) and 26-tool, 6-resource Streamable HTTP MCP endpoints run without an API key at https://api.ruralhealthdesk.com (/v1/health, /v1/summary, /v1/universe/summary, /v1/organizations, /v1/organizations/{id}/match-grants, /v1/deadlines, /v1/rulebook, /v1/rulebook/evaluate, /v1/states/{code}/ecosystem, /v1/states/{code}/rfa-brief, /v1/organizations/audit-exposure, /v1/hospitals, /v1/compare, /v1/corrections, /v1/openapi.json, and POST /mcp)."
     }
   ],
   "states": [

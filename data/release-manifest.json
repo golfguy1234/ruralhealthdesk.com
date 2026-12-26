@@ -50,10 +50,10 @@
       "sha256": "2ed65046b2113a428080f5e005b8eca82f62f0c0f0137c422a1d920d3a24e803"
     },
     "public/data/lookup-index.json": {
-      "bytes": 746265,
+      "bytes": 746369,
       "rows": 1839,
       "format": "json",
-      "sha256": "a6232a88eef6abee2bad448fe4cfef273d995b11ff3c868a33dc369dfca28225"
+      "sha256": "f53caa575dc080d2d23d240438c5b8af0d2b6ef8cf1bcb8230e999c0e6e860d6"
     },
     "public/rhtp/rhtp-50-state-summary.csv": {
       "bytes": 6960,
@@ -74,10 +74,10 @@
       "sha256": "f9babfa28775f96b55065ffc9d2c98b5821436ba39b56b3719978309a0a66dcf"
     },
     "public/data/state-signals.json": {
-      "bytes": 189020,
+      "bytes": 185370,
       "rows": 204,
       "format": "json",
-      "sha256": "6f090d3e4c10d0064be68ffa7822a9d66c9265aaca63ac6be1bcf747f6fdf39b"
+      "sha256": "eb513533b48a7aff28320ae95d28d96335b3830eb59194fcafa47b9023b75d31"
     },
     "public/data/rhd-worker-snapshot.json": {
       "bytes": 2990174,
