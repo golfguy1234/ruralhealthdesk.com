@@ -163,7 +163,7 @@
     "release_id": "2026-12-26-batch56",
     "dataset_sha256": "a4060fe4e2cc62ceee130d8e4bc7d276c5cb904717ed7d8982a84366dea9e613",
     "corrections_applied_count": 9,
-    "mcp_api_version": "2.3.0",
+    "mcp_api_version": "3.1.0",
     "mcp_tools_count": 26,
     "mcp_resources_count": 6,
     "mcp_prompts_count": 5,
@@ -265,7 +265,7 @@
     },
     {
       "q": "Where can analysts download the 50-state RHTP dataset or query the read-only API?",
-      "a": "Free CC BY 4.0 CSV, JSON, and 11 Apache Parquet datasets covering 6,816 rural healthcare safety-net organizations (19,542 sites), 95 verified active 2027 rural grant deadlines, 77 plain-English grant compliance rules, and 9 applied documentary corrections are published with no personal contact data at https://ruralhealthdesk.com/open-data/ and https://github.com/rural-health-desk/rural-health-open-data. Live read-only REST (v2.3.0, release 2026-12-26-batch56) and 26-tool, 6-resource Streamable HTTP MCP endpoints run without an API key at https://api.ruralhealthdesk.com (/v1/health, /v1/summary, /v1/universe/summary, /v1/organizations, /v1/organizations/{id}/match-grants, /v1/deadlines, /v1/rulebook, /v1/rulebook/evaluate, /v1/states/{code}/ecosystem, /v1/states/{code}/rfa-brief, /v1/organizations/audit-exposure, /v1/hospitals, /v1/compare, /v1/corrections, /v1/openapi.json, and POST /mcp)."
+      "a": "Free CC BY 4.0 CSV, JSON, and 14 Apache Parquet datasets covering 6,816 rural healthcare safety-net organizations (19,542 sites), 50-of-50 verified state RHTP compliance rules, 1,838 hospital stress diagnostics, 117 CPA firms, 95 verified active 2027 rural grant deadlines, 77 plain-English grant compliance rules, and 9 applied documentary corrections are published with no personal contact data at https://ruralhealthdesk.com/open-data/ and https://github.com/rural-health-desk/rural-health-open-data. Live read-only REST (v3.1.0, release 2026-12-26-batch56, 45 OpenAPI paths) and 31-tool, 7-resource Streamable HTTP MCP endpoints run without an API key at https://api.ruralhealthdesk.com (/v1/health, /v1/summary, /v1/universe/summary, /v1/organizations, /v1/organizations/{id}/match-grants, /v1/deadlines, /v1/rulebook, /v1/rulebook/evaluate, /v1/state-vouchers, /v1/stress-index, /v1/cpa-market, /v1/states/{code}/ecosystem, /v1/states/{code}/rfa-brief, /v1/organizations/audit-exposure, /v1/hospitals, /v1/compare, /v1/corrections, /v1/openapi.json, and POST /mcp)."
     }
   ],
   "states": [
