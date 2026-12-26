@@ -720,7 +720,7 @@
           "named_recipient": "Morgan Medical Center",
           "city": "Madison",
           "amount_usd": 2750000,
-          "program_label": "Georgia GREAT Health Year 1: 1 / AHEAD Model Pre-Implementation 5 / Workforce Retention",
+          "program_label": "Georgia GREAT Health Year 1 (Workforce Retention)",
           "url": "https://ruralhealthdesk.com/hospital/morgan-medical-center-ga/"
         },
         {
@@ -728,7 +728,7 @@
           "named_recipient": "Hospital Authority of Stephens County",
           "city": "Toccoa",
           "amount_usd": 2750000,
-          "program_label": "Georgia GREAT Health Year 1: 1 / AHEAD Model Pre-Implementation 5 / Workforce Retention",
+          "program_label": "Georgia GREAT Health Year 1 (Workforce Retention)",
           "url": "https://ruralhealthdesk.com/hospital/stephens-county-hospital-ga/"
         },
         {
@@ -736,7 +736,7 @@
           "named_recipient": "Union General Hospital",
           "city": "Blairsville",
           "amount_usd": 2750000,
-          "program_label": "Georgia GREAT Health Year 1: 1 / AHEAD Model Pre-Implementation 5 / Workforce Retention",
+          "program_label": "Georgia GREAT Health Year 1 (Workforce Retention)",
           "url": "https://ruralhealthdesk.com/hospital/union-general-hospital-ga/"
         }
       ]
@@ -2937,7 +2937,7 @@
       "city": "Greenwood",
       "state": "MS",
       "is_cah": false,
-      "is_independent": true,
+      "is_independent": false,
       "total_verified_awards_usd": 7320032,
       "award_count": 2,
       "primary_program": "Mississippi RHTP Psychiatric Emergency Services (EmPATH)",
